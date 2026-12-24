@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 36,
+  "total": 37,
   "categories": [
     {
       "id": "official",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 4
+      "count": 5
     },
     {
       "id": "benchmarks",
@@ -401,6 +401,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Murmur",
+      "slug": "murmur",
+      "url": "https://github.com/mattmartinez/Murmur",
+      "description": "Local background dictation application for Linux Wayland written in pure Blood, with PipeWire audio capture, Wayland UI, and Whisper and Parakeet speech recognition.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mattmartinez",
+        "repo": "Murmur"
       }
     },
     {
