@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 36,
+  "total": 37,
   "categories": [
     {
       "id": "official",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 4
+      "count": 5
     },
     {
       "id": "benchmarks",
@@ -401,6 +401,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "retina",
+      "slug": "retina",
+      "url": "https://github.com/BenGFly/retina",
+      "description": "GPU path tracer for animated films, written in Blood with GLSL shaders.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "BenGFly",
+        "repo": "retina"
       }
     },
     {
