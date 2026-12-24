@@ -77,6 +77,7 @@ The README is the human-readable source catalog. `blood.json` is the generated m
 ## Editor & IDE
 
 - [Editor Support](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - Official index of Blood syntax grammars and editor integrations for TextMate-compatible editors, Zed, Neovim, and Tree-sitter.
+- [ij-blood](https://github.com/jonnyzzz/ij-blood) - Blood language support for IntelliJ IDEA, Android Studio and other IntelliJ-based IDEs, with highlighting, completion, rename and compiler errors.
 - [Tree-sitter Grammar Mirror](https://github.com/anomalyco/tree-sitter-blood) - Generated parser mirror used by editor integrations that need a directly compilable Tree-sitter grammar.
 
 ## Command-Line Tools
