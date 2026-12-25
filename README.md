@@ -116,7 +116,10 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bfd](https://github.com/anomalyco/blood/blob/dev/apps/bfd/README.md) - fd-compatible file finder with build steps, a flag reference, and documented differences from fd.
 - [bgrep](https://github.com/anomalyco/blood/blob/dev/apps/bgrep/README.md) - ripgrep-compatible code searcher with install options, a flag reference, and documented limits.
 - [bjq](https://github.com/anomalyco/blood/blob/dev/apps/bjq/README.md) - jq-compatible JSON processor with documented limits, differences from jq, and conformance and benchmark commands.
+- [blood-hadolint](https://github.com/yuseferi/blood-hadolint) - Dockerfile linter with 51 of hadolint's rules, written in Blood, with documented limits and differences.
 - [blood-load](https://github.com/yuseferi/blood-load) - HTTP load tester written in Blood that reports requests per second, latency percentiles, and errors, with documented limits and a comparison with wrk and oha.
+- [blood-lychee](https://github.com/yuseferi/blood-lychee) - Finds broken links between files and headings in Markdown, a port of lychee's offline mode, written in Blood, with documented limits and differences.
+- [blood-watchexec](https://github.com/yuseferi/blood-watchexec) - Runs a command again whenever files change, a partial port of watchexec, written in Blood, with documented limits and differences.
 
 ## Examples & Demos
 

@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 38,
+  "total": 41,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 6
+      "count": 9
     },
     {
       "id": "examples",
@@ -376,6 +376,20 @@
       }
     },
     {
+      "name": "blood-hadolint",
+      "slug": "blood-hadolint",
+      "url": "https://github.com/yuseferi/blood-hadolint",
+      "description": "Dockerfile linter with 51 of hadolint's rules, written in Blood, with documented limits and differences.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "yuseferi",
+        "repo": "blood-hadolint"
+      }
+    },
+    {
       "name": "blood-load",
       "slug": "blood-load",
       "url": "https://github.com/yuseferi/blood-load",
@@ -387,6 +401,34 @@
       "github": {
         "owner": "yuseferi",
         "repo": "blood-load"
+      }
+    },
+    {
+      "name": "blood-lychee",
+      "slug": "blood-lychee",
+      "url": "https://github.com/yuseferi/blood-lychee",
+      "description": "Finds broken links between files and headings in Markdown, a port of lychee's offline mode, written in Blood, with documented limits and differences.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "yuseferi",
+        "repo": "blood-lychee"
+      }
+    },
+    {
+      "name": "blood-watchexec",
+      "slug": "blood-watchexec",
+      "url": "https://github.com/yuseferi/blood-watchexec",
+      "description": "Runs a command again whenever files change, a partial port of watchexec, written in Blood, with documented limits and differences.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "yuseferi",
+        "repo": "blood-watchexec"
       }
     },
     {
