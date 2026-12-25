@@ -94,6 +94,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Effects Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/effects.md) - How `needs`, `fails`, `provide`, services, and layers make side effects explicit and tests deterministic.
 - [Ownership Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/ownership.md) - Blood's lifetime-free ownership model, borrowing modes, linear types, views, and cloning rules.
 - [Packages Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/packages.md) - How manifests, workspaces, dependencies, capabilities, and the first-party package inventory fit together.
+- [Publish a Blood Package](https://hol.org/blood-lang/guides/publish-a-package) - Step-by-step guide to publishing a Blood package from a Git repository.
 
 ## Compiler & Toolchain
 
