@@ -118,7 +118,7 @@ pub fn claim_body(author: str, targets: Vec<Target>) -> str {
 }
 
 /// What this pull request changed in the list. Empty when it left the list alone.
-priv fn readme_patch(repository: str, number: u64) -> str needs { std.sys.Process, std.sys.Env } fails { NoAnswer } {
+pub fn readme_patch(repository: str, number: u64) -> str needs { std.sys.Process, std.sys.Env } fails { NoAnswer } {
     for file in github_list("/repos/$repository/pulls/$number/files", 30)? {
         if text_at(file, "filename") != Option.Some("README.md") { continue }
         let .Some(patch) = text_at(file, "patch") else { fail NoAnswer { why: "GitHub gave no README change for PR #$number" } }

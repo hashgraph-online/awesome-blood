@@ -111,6 +111,7 @@ test "each job that can write has only the rights it needs" {
         let nightly = std.sys.Fs.read_text(".github/workflows/scan-catalog.yml")?
         assert !nightly.contains("github.token") && !nightly.contains("secrets.")
         assert rights("claim-notice.yml", "notify")? == "contents=read pull-requests=write"
+        assert rights("guard-extension-guide.yml", "send")? == "contents=read pull-requests=write"
         // The job that tries a new scanner on projects can write nothing.
         assert rights("update-scanner.yml", "try")? == "contents=read"
         assert rights("update-scanner.yml", "merge")? == "actions=write contents=write pull-requests=write statuses=read"
@@ -133,7 +134,7 @@ test "each job that can write has only the rights it needs" {
             }
         }
     }
-    assert std.text.join(names, " ") == "audit-links.yml catalog-quality.yml claim-notice.yml contribution-gate.yml require-repo-star.yml scan-catalog.yml scan-contributions.yml update-blood.yml update-index.yml update-scanner.yml"
+    assert std.text.join(names, " ") == "audit-links.yml catalog-quality.yml claim-notice.yml contribution-gate.yml guard-extension-guide.yml require-repo-star.yml scan-catalog.yml scan-contributions.yml update-blood.yml update-index.yml update-scanner.yml"
 }
 
 test "GitHub settings files are read" {
