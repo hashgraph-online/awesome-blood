@@ -99,6 +99,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 ## Standard Library & Packages
 
 - [batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, ported from Ratatui.
+- [Blood Native](https://github.com/erkamyaman/blood-native) - Early-alpha library for iOS and Android apps in Blood, drawn with native views through React Native's Fabric renderer and run with Expo.
 - [First-Party Packages](https://github.com/anomalyco/blood/blob/dev/pkg/README.md) - Inventory of official packages for UI, databases, networking, data formats, compression, media, math, testing, and systems integration.
 - [Spatter](https://github.com/rvcas/spatter) - A Drizzle-like type-safe SQL query builder for Blood.
 - [Standard Library](https://github.com/anomalyco/blood/blob/dev/std/README.md) - Core standard library source and layout for collections, text, math, compression, host services, concurrency, runtime, and testing.
