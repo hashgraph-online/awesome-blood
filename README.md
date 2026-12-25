@@ -99,6 +99,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 - [Blood Coding-Agent Skill](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - Official agent instructions and checked examples for writing, testing, and shipping Blood code.
 - [Compiler Source](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Self-hosting Blood compiler implementation with a pipeline map covering parsing, checking, ownership, code generation, linking, diagnostics, linting, and LSP.
+- [paint2blood](https://github.com/haalp/paint2blood) - Ports pure Python, Go, TypeScript, and Rust functions to Blood, compares both versions on sampled inputs, and benchmarks them.
 
 ## Standard Library & Packages
 
