@@ -116,6 +116,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bfd](https://github.com/anomalyco/blood/blob/dev/apps/bfd/README.md) - fd-compatible file finder with build steps, a flag reference, and documented differences from fd.
 - [bgrep](https://github.com/anomalyco/blood/blob/dev/apps/bgrep/README.md) - ripgrep-compatible code searcher with install options, a flag reference, and documented limits.
 - [bjq](https://github.com/anomalyco/blood/blob/dev/apps/bjq/README.md) - jq-compatible JSON processor with documented limits, differences from jq, and conformance and benchmark commands.
+- [Omashop](https://github.com/ferdousbhai/omashop) - Native desktop shopping app and JSON CLI for Linux (Vulkan) and macOS (Metal) with visual search across Shopify Global Catalog, local price alerts, and libcurl TLS.
 
 ## Examples & Demos
 
