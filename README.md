@@ -116,6 +116,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bfd](https://github.com/anomalyco/blood/blob/dev/apps/bfd/README.md) - fd-compatible file finder with build steps, a flag reference, and documented differences from fd.
 - [bgrep](https://github.com/anomalyco/blood/blob/dev/apps/bgrep/README.md) - ripgrep-compatible code searcher with install options, a flag reference, and documented limits.
 - [bjq](https://github.com/anomalyco/blood/blob/dev/apps/bjq/README.md) - jq-compatible JSON processor with documented limits, differences from jq, and conformance and benchmark commands.
+- [Sanguine](https://github.com/sanguine-blood/sanguine) - Terminal coding agent harness written natively in Blood.
 
 ## Examples & Demos
 
