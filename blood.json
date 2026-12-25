@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 37,
+  "total": 38,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 5
+      "count": 6
     },
     {
       "id": "examples",
@@ -373,6 +373,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "blood-load",
+      "slug": "blood-load",
+      "url": "https://github.com/yuseferi/blood-load",
+      "description": "HTTP load tester written in Blood that reports requests per second, latency percentiles, and errors, with documented limits and a comparison with wrk and oha.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "yuseferi",
+        "repo": "blood-load"
       }
     },
     {
