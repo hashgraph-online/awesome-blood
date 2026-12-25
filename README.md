@@ -34,7 +34,7 @@
   &nbsp;·&nbsp;
   <a href="#contributing">Add a resource</a>
   &nbsp;·&nbsp;
-  <a href="https://hol.org/blood-lang/claim?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=blood&amp;utm_content=claim_quick_link">Claim your listing</a>
+  <a href="https://hol.org/guard/blood?claim=&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=blood&amp;utm_content=claim_quick_link">Claim your listing</a>
 </p>
 
 > [!WARNING]
@@ -165,7 +165,7 @@ A new entry shows up in the HOL registry within a few minutes of its merge. A li
 
 If you maintain a listed project, you can claim its page on HOL. It is free.
 
-1. Open the [claim page](https://hol.org/blood-lang/claim?utm_source=github&utm_medium=readme&utm_campaign=blood&utm_content=claim_section) and enter your repository.
+1. Open the [claim page](https://hol.org/guard/blood?claim=&utm_source=github&utm_medium=readme&utm_campaign=blood&utm_content=claim_section) and enter your repository.
 2. Sign in with GitHub so HOL can check your access. Admins and maintainers are verified at once. People with write access or merged pull requests go to a manual review.
 3. Manage it from [your Blood projects](https://hol.org/guard/blood?utm_source=github&utm_medium=readme&utm_campaign=blood&utm_content=claim_section): add images and editors, launch it, write a post and see visitor numbers.
 

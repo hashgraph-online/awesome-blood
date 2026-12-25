@@ -3,7 +3,7 @@
 namespace awesome_blood
 
 pub const CLAIM_MARKER: str = "<!-- hol-claim-notice -->"
-pub const CLAIM_PAGE: str = "https://hol.org/blood-lang/claim"
+pub const CLAIM_PAGE: str = "https://hol.org/guard/blood"
 const CAMPAIGN: str = "utm_source=github&utm_medium=pr_comment&utm_campaign=blood_claim&utm_content=merge_notice"
 const REGISTRY_PAGE: str = "https://hol.org/registry/blood-lang"
 const GUARD_PAGE: str = "https://hol.org/guard/install?utm_source=github&utm_medium=pr_comment&utm_campaign=blood_claim&utm_content=guard"
