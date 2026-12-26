@@ -108,6 +108,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 ## Standard Library & Packages
 
 - [batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, ported from Ratatui.
+- [Blood2D](https://github.com/sapatevaibhav/blood2D) - Code-first Android 2D game framework in Blood with Aseprite decoding, sprite batching, SDF text, saves, Vulkan/GLES 3.0 rendering, and AAudio sound.
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - A Discord library for Blood.
 - [bloodywasm](https://github.com/ilyasakin/bloodywasm) - Blood WebAssembly 1.0 and WASI Preview 1 runtime with native CLI, C ABI, and zero-import Wasm-in-Wasm build.
 - [blxl](https://github.com/Kyza/blxl) - JPEG XL codec in Blood, with decoder, encoder, command-line tools and a WebAssembly converter.
