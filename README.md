@@ -30,7 +30,7 @@
 <p align="center">
   <a href="https://hol.org/blood-lang?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=blood&amp;utm_content=search"><strong>Search the registry on HOL</strong></a>
   &nbsp;·&nbsp;
-  <a href="#start-here">Start here</a>
+  <a href="https://github.com/hashgraph-online/blood-scanner"><strong>Scan a Blood project</strong></a>
   &nbsp;·&nbsp;
   <a href="#contributing">Add a resource</a>
   &nbsp;·&nbsp;
@@ -39,6 +39,10 @@
 
 > [!WARNING]
 > **Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0.** The ownership checker has known gaps. The cryptography and TLS are unaudited. **Do not use them in production.** Review the upstream security policy and release notes before experimenting.
+
+| Choosing a package? | Maintaining one? |
+| --- | --- |
+| [Browse the HOL Blood registry](#registry--catalog-data). Select **Scanned**, filter by platform, bookmark a shortlist, then open a project to read reviews or ask a question. | [Run Blood Scanner locally](https://github.com/hashgraph-online/blood-scanner#install) or [add it to pull requests](https://github.com/hashgraph-online/blood-scanner#github-action). Check dependency pins, shell commands and native code before you merge. |
 
 ## Contents
 
@@ -68,6 +72,7 @@
 | Get an overview and install Blood | [Official](#official) |
 | Learn syntax, ownership, and effects | [Documentation](#documentation) |
 | Read or run working programs | [Examples & Demos](#examples--demos) |
+| See what a source scan covers | [Walk through a scan report](#scans-and-scores) |
 | Find a library for your project | [Standard Library & Packages](#standard-library--packages) |
 | Set up your editor | [Editor & IDE](#editor--ide) |
 | Give a coding agent the official Blood instructions | [Compiler & Toolchain](#compiler--toolchain) |
@@ -103,8 +108,10 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 ## Standard Library & Packages
 
 - [batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, ported from Ratatui.
+- [blxl](https://github.com/Kyza/blxl) - JPEG XL codec in Blood, with decoder, encoder, command-line tools and a WebAssembly converter.
 - [First-Party Packages](https://github.com/anomalyco/blood/blob/dev/pkg/README.md) - Inventory of official packages for UI, databases, networking, data formats, compression, media, math, testing, and systems integration.
 - [Heme](https://github.com/carlosxfelipe/heme) - FastAPI-inspired HTTP API framework for Blood with compile-time OpenAPI 3.1 schemas and Scalar docs.
+- [hemocharts](https://github.com/fcaravaca/hemocharts) - Data visualization library for Blood with 35 chart types and a zero-dependency core.
 - [Spatter](https://github.com/rvcas/spatter) - A Drizzle-like type-safe SQL query builder for Blood.
 - [Standard Library](https://github.com/anomalyco/blood/blob/dev/std/README.md) - Core standard library source and layout for collections, text, math, compression, host services, concurrency, runtime, and testing.
 - [UI Package](https://github.com/anomalyco/blood/blob/dev/pkg/ui/README.md) - Native GPU UI library with layout, text, controls, accessibility, animation, desktop, mobile, and browser hosts.
@@ -112,6 +119,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 ## Editor & IDE
 
 - [Editor Support](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - Official index of Blood syntax grammars and editor integrations for TextMate-compatible editors, Zed, Neovim, and Tree-sitter.
+- [ij-blood](https://github.com/jonnyzzz/ij-blood) - Blood language support for IntelliJ IDEA, Android Studio and other IntelliJ-based IDEs, with highlighting, completion, rename and compiler errors.
 - [Tree-sitter Grammar Mirror](https://github.com/anomalyco/tree-sitter-blood) - Generated parser mirror used by editor integrations that need a directly compilable Tree-sitter grammar.
 
 ## Command-Line Tools
@@ -127,9 +135,11 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 ## Examples & Demos
 
+- [BloodMesh](https://github.com/saahiyo/BloodMesh) - Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly.
 - [EasyRacer Examples](https://github.com/anomalyco/blood/tree/dev/examples/easyracer) - Fifteen structured-concurrency scenarios implemented with Blood tasks, cancellation, and HTTP.
 - [Everyday API Benchmark Apps](https://github.com/anomalyco/blood/blob/dev/bench/everyday/README.md) - Three offline-tested applications demonstrating ETL, a Todo backend, and webhook ingress with SQLite and HTTP.
 - [Examples Index](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - Curated index of starter programs, standalone examples, and benchmark applications with build instructions.
+- [Muoi](https://github.com/louishuyng/muoi) - Open-source keyboard launcher for macOS written in Blood, a small Raycast alternative for apps, files, clipboard, notes and extensions.
 - [Murmur](https://github.com/mattmartinez/Murmur) - Local background dictation application for Linux Wayland written in pure Blood, with PipeWire audio capture, Wayland UI, and Whisper and Parakeet speech recognition.
 - [Starter Examples](https://github.com/anomalyco/blood/tree/dev/skills/blood/examples) - Checked small programs covering output, CLI parsing, I/O, maps, sorting, typed failures, derives, structs, and generics.
 
@@ -156,6 +166,8 @@ Independent articles are context, not canonical documentation. Prefer the offici
 
 ## Registry & Catalog Data
 
+Search the registry by task, compare scan results and save projects. Sign in to upvote a project, post a review or join its discussion.
+
 | Where | What it is for |
 | --- | --- |
 | [HOL Blood registry](https://hol.org/blood-lang?utm_source=github&utm_medium=readme&utm_campaign=blood&utm_content=catalog_data) | Search and filter Blood resources in the browser. |
@@ -179,7 +191,11 @@ A claim shows who maintains the project. It is not a review of the code, and an 
 
 ## Scans and Scores
 
-HOL scans the GitHub projects on this list every night with [`blood-scanner`](https://github.com/hashgraph-online/blood-scanner), which reads the files and never runs them. Each result has a score from 0 to 100, a grade and the list of findings. It covers one commit and describes what the scanner can see, so a high score is not proof that a project is safe.
+HOL runs [Blood Scanner](https://github.com/hashgraph-online/blood-scanner) nightly on the GitHub projects in this list. It reads the source without running the project.
+
+**Reading a report.** Search for `pkg/csv` in the [HOL Blood registry](#registry--catalog-data) and follow its score to the full report. Check the commit against the version you plan to use. Read the findings and what the code can reach, then compare earlier scans to see what changed.
+
+The score from 0 to 100 describes one scan. Even a perfect score cannot establish that a project is safe. The star rating comes from reader reviews and does not affect the scan.
 
 **Add the badge.** The trust page of your project has a badge ready to copy. It follows the newest scan and looks like this, where `YOUR-LISTING` is the last part of your listing's address:
 
