@@ -139,7 +139,7 @@ Use `safety.notes` for concise, resource-specific cautions. For most early ecosy
 
 The validator is offline. It checks JSON Schema constraints plus Awesome Blood URL policy, UTF-8 byte-order marks, surrounding whitespace, single-sentence summaries, duplicate maintainer and link entries, ordered version bounds, and copyable-command hygiene.
 
-It is written in Blood. From a clone of this repository, with [Blood](https://github.com/anomalyco/blood) 0.0.22 installed:
+It is written in Blood. From a clone of this repository, with [Blood](https://github.com/anomalyco/blood) 0.0.23 installed:
 
 ```bash
 blood run --release awesome_blood.main -- manifest validate /path/to/your/project/blood-resource.json
