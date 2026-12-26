@@ -193,7 +193,7 @@ Contributions are welcome. Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) befo
 
 1. Add one line to the right section of this README, in alphabetical order: `- [Name](https://address) - One factual sentence.`
 2. Open a pull request that changes only `README.md`. The checks run there and say what to fix.
-3. Star this repository. Every pull request author must do this before merge.
+3. Star this repository and [blood-scanner](https://github.com/hashgraph-online/blood-scanner), which checks each listed project. Every pull request author must do this before merge.
 
 Working with a coding agent? Point it at the [`list-my-project` skill](.agents/skills/list-my-project/SKILL.md).
 

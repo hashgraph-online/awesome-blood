@@ -58,16 +58,18 @@ layer FakeGitHub(how: str): std.sys.Process {
         else if path == "/repos/fork/list/contents/README.md?ref=$HEAD" { file_json(if has(how, "broken") { "# Nothing\n" } else { head_list }) }
         else if path == "/repos/fork/list/contents/blood.json?ref=$HEAD" { file_json(if has(how, "stale") { "{}\n" } else { index_of(head_list) }) }
         else if path.contains("/statuses?") {
-            if has(how, "set") { "[{\"context\":\"Other\",\"state\":\"failure\"},{\"context\":\"$GATE_CONTEXT\",\"state\":\"success\",\"description\":\"Catalog contribution requirements passed\"},{\"context\":\"$STAR_CONTEXT\",\"state\":\"success\"}]" } else { "[]" }
+            if has(how, "set") { "[{\"context\":\"Other\",\"state\":\"failure\"},{\"context\":\"$GATE_CONTEXT\",\"state\":\"success\",\"description\":\"Catalog contribution requirements passed\"},{\"context\":\"$STAR_CONTEXT\",\"state\":\"success\",\"description\":\"Pull request author stars both repositories\"}]" } else { "[]" }
         } else if path.contains("/issues/7/comments") {
             if has(how, "planted") { "[{\"id\":4,\"user\":{\"login\":\"Person\"},\"body\":\"$COMMENT_MARKER\"}]" }
             else if has(how, "ours") { "[{\"id\":4,\"user\":{\"login\":\"Person\"},\"body\":\"$COMMENT_MARKER\"},{\"id\":5,\"user\":{\"login\":\"github-actions[bot]\"},\"body\":\"$COMMENT_MARKER old\"}]" }
             else { "[]" }
         } else if path.contains("/stargazers") {
             if has(how, "bot") || has(how, "limited") { return bad }
-            if has(how, "starred") { "[{\"login\":\"other\"},{\"starred_at\":\"x\",\"user\":{\"login\":\"PERSON\"}}]" } else { "[{\"login\":\"other\"}]" }
+            if has(how, "list-only") && path.contains("blood-scanner") { "[{\"login\":\"other\"}]" }
+            else if has(how, "starred") { "[{\"login\":\"other\"},{\"starred_at\":\"x\",\"user\":{\"login\":\"PERSON\"}}]" } else { "[{\"login\":\"other\"}]" }
         } else if path.starts_with("/users/Person/starred") {
-            if has(how, "starred") { "[{\"full_name\":\"Owner/List\"}]" } else { "[]" }
+            if has(how, "list-only") { "[{\"full_name\":\"Owner/List\"}]" }
+            else if has(how, "starred") { "[{\"full_name\":\"Hashgraph-Online/Blood-Scanner\"},{\"full_name\":\"Owner/List\"}]" } else { "[]" }
         } else { return bad }
         std.sys.Output { status: std.sys.Exit.Code { code: 0 }, stdout: body, stderr: "" }
     }
@@ -231,6 +233,18 @@ test "a star is found in either list" {
     assert own.contains("trying the public list") && own.contains("for PR #7: success")
     let (_, neither) = told("limited", "", ["stars", "check"])
     assert neither.contains("for PR #7: failure")
+}
+
+test "a star on the list alone is not enough" {
+    for how in ["starred list-only", "limited starred list-only"] {
+        let (code, text) = told(how, "", ["stars", "check"])
+        assert code == 0 && text.contains("for PR #7: failure") && !text.contains("success")
+    }
+}
+
+test "a result with an older explanation is written again" {
+    let (_, text) = told("set", "", ["stars", "check"])
+    assert text.contains("Published $STAR_CONTEXT for PR #7: failure")
 }
 
 test "an app needs no star and a changed pull request gets no status" {

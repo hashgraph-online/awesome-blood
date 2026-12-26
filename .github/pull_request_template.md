@@ -1,6 +1,6 @@
 ## Listing
 
-- [ ] I have starred this repository. This is required before the pull request can merge.
+- [ ] I have starred this repository and [blood-scanner](https://github.com/hashgraph-online/blood-scanner). Both are required before the pull request can merge.
 - [ ] This resource concerns Anomaly's Blood (`anomalyco/blood` / `blood-lang.org`), not an unrelated project named Blood.
 - [ ] I used the canonical HTTPS destination and checked alphabetical placement.
 
