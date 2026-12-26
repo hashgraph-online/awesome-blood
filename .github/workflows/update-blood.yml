@@ -62,7 +62,7 @@ jobs:
           set -euo pipefail
           gh release download "v$NEW" --repo anomalyco/blood --pattern SHA256SUMS.txt --dir "$RUNNER_TEMP"
           gh release verify-asset "v$NEW" "$RUNNER_TEMP/SHA256SUMS.txt" --repo anomalyco/blood
-          git grep -lF "$OLD" -- '*.md' workspace.blood .github/actions/setup-blood | xargs sed -i "s/\b${OLD//./[.]}\b/$NEW/g"
+          git grep -lF "$OLD" -- '*.md' workspace.blood .github/actions/setup-blood | xargs sed -i -E "s/(^|[^0-9.])${OLD//./[.]}\b/\1$NEW/g"
           for platform in linux-x86_64 linux-arm64 macos-arm64; do
             sum=$(grep -E " [ *]blood-${NEW//./[.]}-$platform[.]tar[.]gz\$" "$RUNNER_TEMP/SHA256SUMS.txt" | cut -d ' ' -f 1)
             [[ "$sum" =~ ^[0-9a-f]{64}$ ]]

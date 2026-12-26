@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 37,
+  "total": 46,
   "categories": [
     {
       "id": "official",
@@ -23,22 +23,22 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 5
+      "count": 8
     },
     {
       "id": "editors",
       "title": "Editor & IDE",
-      "count": 2
+      "count": 3
     },
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 5
+      "count": 8
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 4
+      "count": 6
     },
     {
       "id": "benchmarks",
@@ -222,6 +222,20 @@
       }
     },
     {
+      "name": "blxl",
+      "slug": "blxl",
+      "url": "https://github.com/Kyza/blxl",
+      "description": "JPEG XL codec in Blood, with decoder, encoder, command-line tools and a WebAssembly converter.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Kyza",
+        "repo": "blxl"
+      }
+    },
+    {
       "name": "First-Party Packages",
       "slug": "first-party-packages",
       "url": "https://github.com/anomalyco/blood/blob/dev/pkg/README.md",
@@ -233,6 +247,34 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Heme",
+      "slug": "heme",
+      "url": "https://github.com/carlosxfelipe/heme",
+      "description": "FastAPI-inspired HTTP API framework for Blood with compile-time OpenAPI 3.1 schemas and Scalar docs.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "carlosxfelipe",
+        "repo": "heme"
+      }
+    },
+    {
+      "name": "hemocharts",
+      "slug": "hemocharts",
+      "url": "https://github.com/fcaravaca/hemocharts",
+      "description": "Data visualization library for Blood with 35 chart types and a zero-dependency core.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "fcaravaca",
+        "repo": "hemocharts"
       }
     },
     {
@@ -289,6 +331,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "ij-blood",
+      "slug": "ij-blood",
+      "url": "https://github.com/jonnyzzz/ij-blood",
+      "description": "Blood language support for IntelliJ IDEA, Android Studio and other IntelliJ-based IDEs, with highlighting, completion, rename and compiler errors.",
+      "category": "editors",
+      "section": "Editor & IDE",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jonnyzzz",
+        "repo": "ij-blood"
       }
     },
     {
@@ -376,6 +432,62 @@
       }
     },
     {
+      "name": "blood-scanner",
+      "slug": "blood-scanner",
+      "url": "https://github.com/hashgraph-online/blood-scanner",
+      "description": "Static security scanner and trust-scoring CLI for Blood projects, written in Blood itself.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "hashgraph-online",
+        "repo": "blood-scanner"
+      }
+    },
+    {
+      "name": "bloodreq",
+      "slug": "bloodreq",
+      "url": "https://github.com/sn41lz/bloodreq",
+      "description": "Native HTTP/REST/GraphQL client, .http and Postman v2.1 collection runner, concurrent load tester, and embedded local Web UI written in Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "sn41lz",
+        "repo": "bloodreq"
+      }
+    },
+    {
+      "name": "bpdf",
+      "slug": "bpdf",
+      "url": "https://github.com/sn41lz/bpdf",
+      "description": "Zero-dependency PDF-to-Markdown, plain-text, metadata, full-text search CLI and MCP server written in Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "sn41lz",
+        "repo": "bpdf"
+      }
+    },
+    {
+      "name": "BloodMesh",
+      "slug": "bloodmesh",
+      "url": "https://github.com/saahiyo/BloodMesh",
+      "description": "Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "saahiyo",
+        "repo": "BloodMesh"
+      }
+    },
+    {
       "name": "EasyRacer Examples",
       "slug": "easyracer-examples",
       "url": "https://github.com/anomalyco/blood/tree/dev/examples/easyracer",
@@ -415,6 +527,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Muoi",
+      "slug": "muoi",
+      "url": "https://github.com/louishuyng/muoi",
+      "description": "Open-source keyboard launcher for macOS written in Blood, a small Raycast alternative for apps, files, clipboard, notes and extensions.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "louishuyng",
+        "repo": "muoi"
       }
     },
     {
