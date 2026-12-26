@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 41,
+  "total": 46,
   "categories": [
     {
       "id": "official",
@@ -23,12 +23,12 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 6
+      "count": 8
     },
     {
       "id": "editors",
       "title": "Editor & IDE",
-      "count": 2
+      "count": 3
     },
     {
       "id": "cli-tools",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 4
+      "count": 6
     },
     {
       "id": "benchmarks",
@@ -222,6 +222,20 @@
       }
     },
     {
+      "name": "blxl",
+      "slug": "blxl",
+      "url": "https://github.com/Kyza/blxl",
+      "description": "JPEG XL codec in Blood, with decoder, encoder, command-line tools and a WebAssembly converter.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Kyza",
+        "repo": "blxl"
+      }
+    },
+    {
       "name": "First-Party Packages",
       "slug": "first-party-packages",
       "url": "https://github.com/anomalyco/blood/blob/dev/pkg/README.md",
@@ -247,6 +261,20 @@
       "github": {
         "owner": "carlosxfelipe",
         "repo": "heme"
+      }
+    },
+    {
+      "name": "hemocharts",
+      "slug": "hemocharts",
+      "url": "https://github.com/fcaravaca/hemocharts",
+      "description": "Data visualization library for Blood with 35 chart types and a zero-dependency core.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "fcaravaca",
+        "repo": "hemocharts"
       }
     },
     {
@@ -303,6 +331,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "ij-blood",
+      "slug": "ij-blood",
+      "url": "https://github.com/jonnyzzz/ij-blood",
+      "description": "Blood language support for IntelliJ IDEA, Android Studio and other IntelliJ-based IDEs, with highlighting, completion, rename and compiler errors.",
+      "category": "editors",
+      "section": "Editor & IDE",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jonnyzzz",
+        "repo": "ij-blood"
       }
     },
     {
@@ -432,6 +474,20 @@
       }
     },
     {
+      "name": "BloodMesh",
+      "slug": "bloodmesh",
+      "url": "https://github.com/saahiyo/BloodMesh",
+      "description": "Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "saahiyo",
+        "repo": "BloodMesh"
+      }
+    },
+    {
       "name": "EasyRacer Examples",
       "slug": "easyracer-examples",
       "url": "https://github.com/anomalyco/blood/tree/dev/examples/easyracer",
@@ -471,6 +527,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Muoi",
+      "slug": "muoi",
+      "url": "https://github.com/louishuyng/muoi",
+      "description": "Open-source keyboard launcher for macOS written in Blood, a small Raycast alternative for apps, files, clipboard, notes and extensions.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "louishuyng",
+        "repo": "muoi"
       }
     },
     {
