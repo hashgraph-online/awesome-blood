@@ -97,7 +97,7 @@ test "only projects that a change adds count" {
 
 test "the notice links the project and speaks to its owner" {
     let mine = claim_body("Acme", scan_targets(["https://github.com/acme/tool"]))
-    assert mine.starts_with("$CLAIM_MARKER\n") && mine.contains("Congrats @Acme, your Blood project has been merged")
+    assert mine.starts_with("$CLAIM_MARKER\n") && mine.contains("Congrats @Acme, your Blood project has been merged") && mine.contains("It appears in the [HOL Blood registry]")
     assert mine.contains("https://hol.org/guard/blood?repository=acme/tool&utm_source=github&utm_medium=pr_comment")
     assert mine.contains("https://hol.org/registry/blood-lang/repository/acme/tool?utm_source=github&utm_medium=pr_comment")
     assert mine.contains("scan badge") && mine.contains("does not change its scan result")
@@ -106,6 +106,6 @@ test "the notice links the project and speaks to its owner" {
     assert claim_at > 0 && guard_at > claim_at
     assert !mine.contains("@acme: this")
     let both = claim_body("Person", scan_targets(["https://github.com/acme/tool", "https://github.com/acme/two"]))
-    assert both.contains("your Blood projects have been merged") && both.contains("@acme: this pull request listed your repository")
+    assert both.contains("your Blood projects have been merged") && both.contains("They appear in the [HOL Blood registry]") && both.contains("@acme: this pull request listed your repository")
     assert both.contains("`acme/two`")
 }

@@ -84,6 +84,11 @@ test "a failed scan or report is told and never sent as a result" {
     }
 }
 
+test "only an error on the receiver's side is worth another try" {
+    for status in ["no answer", "500", "502", "503", "504", "520"] { assert is_passing_error(status) }
+    for status in ["", "5", "201", "400", "403", "409", "413"] { assert !is_passing_error(status) }
+}
+
 test "a changed scan list is refused before anything is sent" {
     for pair in [
         ("\"owner\": \"example\"", "\"owner\": \"example/x\""),

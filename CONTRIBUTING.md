@@ -107,7 +107,7 @@ Include in the pull request body:
 - why the resource is authoritative, substantive, or otherwise useful;
 - how you verified that it concerns Anomaly's Blood and is publicly accessible.
 
-Every pull request author must star this repository and [blood-scanner](https://github.com/hashgraph-online/blood-scanner), the scanner that checks each listed project, before merge. The `Repository Star Requirement` status is automated and names the repository that still needs a star. It is refreshed about every 15 minutes. GitHub automation accounts are exempt because they cannot star repositories.
+Every pull request author must star this repository and [blood-scanner](https://github.com/hashgraph-online/blood-scanner), the scanner that checks each listed project, before merge. The `Repository Star Requirement` status is automated and names the repository that still needs a star. It is refreshed about every 15 minutes. GitHub automation accounts are exempt because they cannot star repositories. When your profile is private, GitHub hides your star on blood-scanner, so only the star on this repository is checked.
 
 Trusted catalog automation also publishes a `Blood Contribution Gate` status and an idempotent pull-request comment. That workflow uses `pull_request_target` for write access, checks out only the default branch, and treats fork README content as inert data. It never executes contributor code. The `Blood Claim Notice` workflow follows the same rule and posts one claim link after a merge.
 
