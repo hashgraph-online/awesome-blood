@@ -5,6 +5,7 @@
 namespace awesome_blood
 
 const CATALOG_SCANS_SCHEMA: str = "blood-catalog-scans.v1"
+const QUEUE_SCHEMA: str = "hol.blood-scan-queue.v1"
 const BODY_SCHEMA: str = "hol.blood-scan-report.v1"
 const INTAKE: str = "https://hol.org/api/blood/scan-reports"
 /// The size limit of the receiver.
@@ -52,6 +53,12 @@ priv fn index_targets(body: str) -> Vec<Target> fails { Unread } {
     scan_targets(urls[..])
 }
 
+/// A package folder of the Blood compiler. Those share one version and compiler pin, which the
+/// scanner's first-party profile knows.
+pub fn is_official(at: FolderScan) -> bool {
+    at.target.owner.lower() == "anomalyco" && at.target.repo.lower() == "blood" && !at.path.is_empty()
+}
+
 /// Scans one folder of a clone and keeps the scanner's report as it was written.
 priv fn scan_folder(at: FolderScan, scanner: str, clone: str, tool_commit: str, output: str) -> str needs { std.sys.Process, std.sys.Env, std.sys.Fs } fails { Unread } {
     let place = if at.path.is_empty() { clone.clone() } else { "$clone/${at.path}" }
@@ -61,7 +68,17 @@ priv fn scan_folder(at: FolderScan, scanner: str, clone: str, tool_commit: str, 
         words.push(at.path.clone())
     }
     // 1 is a scan that found something and 3 a scan that could not read everything.
-    let .Some(report) = alone(scanner, words, SCAN_LIMIT_NS, [0, 1, 3]) else { return "not-scanned" }
+    let codes: [u8; 3] = [0, 1, 3]
+    let first: Option<str> = .None
+    if is_official(at) {
+        let own = words.clone()
+        own.push("--profile")
+        own.push("first-party")
+        // The scanner refuses this for a folder outside the compiler's workspace, such as an example.
+        first = alone(scanner, own, SCAN_LIMIT_NS, codes)
+    }
+    let found = if first is .Some(_) { first } else { alone(scanner, words, SCAN_LIMIT_NS, codes) }
+    let .Some(report) = found else { return "not-scanned" }
     if report.len() + 1000 > MAX_BODY_BYTES { return "too-large" }
     let v = try { std.json.Value.parse(report)? } catch { _ => return "not-scanned" }
     if (try read_record(v, at.commit)) is .Err(_) { return "not-scanned" }
@@ -222,4 +239,38 @@ pub fn catalog_report(words: [str]) -> u8 needs { std.sys.Fs, std.sys.Stdio, std
     }
     say("$sent report(s) ${if dry_run { "ready" } else { "sent" }}, $failures failed.")
     if failures > 0 || sent == 0 { 1 } else { 0 }
+}
+
+/// The listed projects in the receiver's answer, as an index that `catalog scan` reads. An
+/// answer can only choose from the list, so it cannot send the scan anywhere else.
+pub fn requested_index(answer: str, listed: Vec<Target>) -> Option<str> fails { Unread } {
+    let v = try { std.json.Value.parse(answer)? } catch { _ => fail Unread { why: "the answer of hol.org is not JSON" } }
+    if text_at(v, "schema") != Option.Some(QUEUE_SCHEMA) { fail Unread { why: "the answer of hol.org has an unsupported schema" } }
+    let .Some(items) = items_of(value_at(v, "repositories")) else { fail Unread { why: "the answer of hol.org has no repositories" } }
+    let asked: Vec<str> = []
+    for item in items { if item is .Str(name) { asked.push(std.text.lower(name)) } }
+    let rows: Vec<Json> = []
+    for t in listed {
+        if asked.contains(std.text.lower("${t.owner}/${t.repo}")) { rows.push(Json.Object([("url", text("https://github.com/${t.owner}/${t.repo}"))])) }
+    }
+    if rows.is_empty() { return .None }
+    .Some(render(Json.Object([("resources", Json.List(rows))])))
+}
+
+/// Asks hol.org which owners want a new scan. Writes an index of those projects, or no file
+/// when nobody asked.
+pub fn catalog_requests(words: [str]) -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Process, std.sys.Env } fails { Usage, Unread } {
+    let options = Options.parse(words, ["--index", "--output-json"], [])?
+    let output = options.value("--output-json") ?? ""
+    if !options.operands.is_empty() || !output.starts_with("/") { fail Usage { why: "catalog requests needs --output-json with a full path" } }
+    if !env_text("ACTIONS_ID_TOKEN_REQUEST_URL").starts_with("https://") { fail Unread { why: "requests are read only from GitHub Actions" } }
+    let listed = index_targets(read_file(options.value("--index") ?? "blood.json")?)?
+    let body = "{\"schema\":\"$QUEUE_SCHEMA\"}"
+    let .Some(token) = token_for(body) else { fail Unread { why: "GitHub gave no token" } }
+    let .Some(answer) = curl(token, ["--fail", "--request", "POST", "--header", "Content-Type: application/json", "--data-binary", body, "--url", INTAKE.clone()]) else { fail Unread { why: "hol.org did not answer" } }
+    if requested_index(answer, listed)? is .Some(index) {
+        write_report(output, index)?
+        say("New scans were asked for.")
+    } else { say("No new scan was asked for.") }
+    0
 }
