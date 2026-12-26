@@ -1,21 +1,25 @@
 name: Scan the listed Blood projects
 
-# SECURITY BOUNDARY: project files are untrusted. The two jobs keep what they touch apart:
+# SECURITY BOUNDARY: project files are untrusted. The jobs keep what they touch apart:
 #
-#   scan    has no token to send anything; it clones each listed project and reads it as
-#           text with a released scanner whose digest is pinned below
-#   report  never sees a project; it checks the scan list and each report, then sends them
-#           to hol.org, each with a token that GitHub signs for that one report
+#   requests  asks hol.org which owners want a new scan; the answer can only pick listed projects
+#   scan      has no token to send anything; it clones each listed project and reads it as
+#             text with a released scanner whose digest is pinned in .github/actions/blood-scanner
+#   report    never sees a project; it checks the scan list and each report, then sends them
+#             to hol.org, each with a token that GitHub signs for that one report
 
 on:
   schedule:
     - cron: "23 5 * * *"
+    # Looks for owners who asked for a new scan.
+    - cron: "8,38 * * * *"
   # A new scanner release or a changed list is scanned at once.
   push:
     branches:
       - main
     paths:
       - blood.json
+      - .github/actions/blood-scanner/**
       - .github/workflows/scan-catalog.yml
   workflow_dispatch:
 
@@ -26,8 +30,49 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  requests:
+    name: Look for requested scans
+    if: github.event.schedule == '8,38 * * * *'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+    outputs:
+      found: ${{ steps.ask.outputs.found }}
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Build the list's tools
+        id: tools
+        uses: ./.github/actions/blood-tools
+
+      - name: Ask which projects to scan
+        id: ask
+        env:
+          PROGRAM: ${{ steps.tools.outputs.program }}
+        run: |
+          "$PROGRAM" catalog requests --output-json "$RUNNER_TEMP/requests/index.json"
+          [ ! -f "$RUNNER_TEMP/requests/index.json" ] || echo "found=true" >> "$GITHUB_OUTPUT"
+
+      - name: Upload the projects to scan
+        if: steps.ask.outputs.found == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: blood-scan-requests
+          path: ${{ runner.temp }}/requests
+          retention-days: 7
+
   scan:
-    name: Scan every listed package
+    name: Scan the listed packages
+    needs: requests
+    # Every project, or only the requested ones when the run was started to look for requests.
+    if: ${{ !cancelled() && (needs.requests.result == 'skipped' || needs.requests.outputs.found == 'true') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     permissions:
@@ -45,21 +90,27 @@ jobs:
         uses: ./.github/actions/blood-tools
 
       - name: Install the released scanner
-        env:
-          SCANNER_URL: https://github.com/hashgraph-online/blood-scanner/releases/download/v0.2.1/blood-scanner-linux-x86_64
-          SCANNER_SHA256: "c17b3c9670c4e1f71e7066bc74beff8e64fdc604ac393a75ec933cf018fe4aec"
-        run: |
-          curl --proto '=https' -fsSL --retry 3 -o "$RUNNER_TEMP/blood-scanner" "$SCANNER_URL"
-          echo "$SCANNER_SHA256  $RUNNER_TEMP/blood-scanner" | sha256sum -c -
-          chmod +x "$RUNNER_TEMP/blood-scanner"
-          mkdir "$RUNNER_TEMP/projects"
+        id: scanner
+        uses: ./.github/actions/blood-scanner
+
+      - name: Make a folder for the projects
+        run: mkdir "$RUNNER_TEMP/projects"
+
+      - name: Download the projects to scan
+        if: needs.requests.outputs.found == 'true'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: blood-scan-requests
+          path: ${{ runner.temp }}/requests
 
       - name: Scan each project as text
         env:
+          INDEX: ${{ needs.requests.outputs.found == 'true' && format('{0}/requests/index.json', runner.temp) || 'blood.json' }}
           PROGRAM: ${{ steps.tools.outputs.program }}
-          SCANNER_COMMIT: 56fa50dae8820f465ac64408a747bc38c332e3db
+          SCANNER: ${{ steps.scanner.outputs.program }}
+          SCANNER_COMMIT: ${{ steps.scanner.outputs.commit }}
         run: |
-          "$PROGRAM" catalog scan --scanner "$RUNNER_TEMP/blood-scanner" --tool-commit "$SCANNER_COMMIT" \
+          "$PROGRAM" catalog scan --scanner "$SCANNER" --tool-commit "$SCANNER_COMMIT" --index "$INDEX" \
             --work-dir "$RUNNER_TEMP/projects" --output-dir "$RUNNER_TEMP/reports"
 
       - name: Upload the reports
@@ -72,6 +123,7 @@ jobs:
   report:
     name: Send the reports to hol.org
     needs: scan
+    if: ${{ !cancelled() && needs.scan.result == 'success' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:
