@@ -26,6 +26,9 @@ layer FakeCatalog(how: str): std.sys.Process {
         } else if cmd.program == "curl" && line.contains("--url https://token.test/?v=1&audience=hol-blood-scan-report%3A") {
             if !vars.contains("REPORT_TOKEN=$RUN_TOKEN") || how == "tokenless" { return no }
             "{\"value\":\"one-use\"}"
+        } else if cmd.program == "curl" && line.contains("hol.blood-scan-queue.v1") && line.ends_with("--url https://hol.org/api/blood/scan-reports") {
+            if !vars.contains("REPORT_TOKEN=one-use") || how == "refused" { return no }
+            if how == "asked" { "{\"schema\":\"hol.blood-scan-queue.v1\",\"repositories\":[\"Example/One\",\"example/other\"]}" } else { "{\"schema\":\"hol.blood-scan-queue.v1\",\"repositories\":[]}" }
         } else if cmd.program == "curl" && line.ends_with("--url https://hol.org/api/blood/scan-reports") {
             if !vars.contains("REPORT_TOKEN=one-use") || !line.contains("--data-binary @/work/body.json") { return no }
             if how == "refused" { "403" } else if how == "known" { "409" } else { "201" }
@@ -81,6 +84,11 @@ test "a failed scan or report is told and never sent as a result" {
     }
 }
 
+test "only an error on the receiver's side is worth another try" {
+    for status in ["no answer", "500", "502", "503", "504", "520"] { assert is_passing_error(status) }
+    for status in ["", "5", "201", "400", "403", "409", "413"] { assert !is_passing_error(status) }
+}
+
 test "a changed scan list is refused before anything is sent" {
     for pair in [
         ("\"owner\": \"example\"", "\"owner\": \"example/x\""),
@@ -115,4 +123,23 @@ test "official packages are scanned with the first-party profile" {
     assert plain.contains("2 of 2 folder(s) scanned.") && plain.contains("\"profile\":\"default\"")
     let (_, _, other) = sweep("", ("", ""))
     assert !other.contains("first-party")
+}
+
+/// Asks for the requests and gives the exit code with the index that was written.
+fn queue(how: str) -> (u8, str) {
+    provide { std.sys.MemFs, std.sys.Stdio.Capture, std.sys.Clock.Fixed, std.sys.Env.Test, FakeCatalog(how) } {
+        let _w = try std.sys.write_text("blood.json", INDEX)
+        std.sys.Env.Test.set("ACTIONS_ID_TOKEN_REQUEST_URL", "https://token.test/?v=1")
+        std.sys.Env.Test.set("ACTIONS_ID_TOKEN_REQUEST_TOKEN", RUN_TOKEN)
+        let code = answer(["catalog", "requests", "--output-json", "/asked/index.json"])
+        (code, try { std.sys.Fs.read_text("/asked/index.json")? } catch { _ => "no file" })
+    }
+}
+
+test "only listed projects are taken from the requests" {
+    let (code, index) = queue("asked")
+    assert code == 0 && index.contains("https://github.com/example/one") && !index.contains("other")
+    assert queue("") == (0, "no file")
+    assert queue("refused") == (1, "no file")
+    assert queue("tokenless") == (1, "no file")
 }
