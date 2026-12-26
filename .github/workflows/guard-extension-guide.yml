@@ -1,0 +1,66 @@
+name: Guard Extension Guide
+
+# SECURITY BOUNDARY: this workflow uses pull_request_target so it can comment on
+# pull requests that came from forks. It checks out and builds only the default
+# branch, and reads the pull request through the GitHub API as inert data.
+
+on:
+  pull_request_target:
+    types:
+      - opened
+      # Ticking the box on an existing pull request edits its text.
+      - edited
+      - reopened
+  schedule:
+    # Catches a request whose event was missed. A pull request gets one guide only.
+    - cron: "43 4 * * *"
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: "Pull request number; leave empty to look at every open one"
+        required: false
+        type: string
+      dry_run:
+        description: "Only say what would be posted"
+        required: false
+        default: false
+        type: boolean
+
+permissions: {}
+
+concurrency:
+  # One run per pull request, so two quick edits cannot both post the guide.
+  group: guard-extension-guide-${{ github.event.pull_request.number || inputs.pr_number || 'sweep' }}
+  cancel-in-progress: false
+
+jobs:
+  send:
+    name: Send the requested guide
+    if: >-
+      github.event_name != 'pull_request_target' ||
+      (contains(github.event.pull_request.body, 'guard-extension-guide:v1') &&
+      (github.event.action != 'edited' || github.event.changes.body))
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      # Pull request comments need this scope; issues: write returns HTTP 403.
+      pull-requests: write
+    steps:
+      - name: Check out the list
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Build the list's tools
+        id: tools
+        uses: ./.github/actions/blood-tools
+
+      - name: Send the guide
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr_number }}
+          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+          PROGRAM: ${{ steps.tools.outputs.program }}
+        run: '"$PROGRAM" guides send --pr-number "$PR_NUMBER" ${DRY_RUN:+"$DRY_RUN"}'

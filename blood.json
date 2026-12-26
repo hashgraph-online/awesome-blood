@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 37,
+  "total": 41,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 5
+      "count": 6
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 5
+      "count": 8
     },
     {
       "id": "examples",
@@ -236,6 +236,20 @@
       }
     },
     {
+      "name": "Heme",
+      "slug": "heme",
+      "url": "https://github.com/carlosxfelipe/heme",
+      "description": "FastAPI-inspired HTTP API framework for Blood with compile-time OpenAPI 3.1 schemas and Scalar docs.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "carlosxfelipe",
+        "repo": "heme"
+      }
+    },
+    {
       "name": "Spatter",
       "slug": "spatter",
       "url": "https://github.com/rvcas/spatter",
@@ -373,6 +387,48 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "blood-scanner",
+      "slug": "blood-scanner",
+      "url": "https://github.com/hashgraph-online/blood-scanner",
+      "description": "Static security scanner and trust-scoring CLI for Blood projects, written in Blood itself.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "hashgraph-online",
+        "repo": "blood-scanner"
+      }
+    },
+    {
+      "name": "bloodreq",
+      "slug": "bloodreq",
+      "url": "https://github.com/sn41lz/bloodreq",
+      "description": "Native HTTP/REST/GraphQL client, .http and Postman v2.1 collection runner, concurrent load tester, and embedded local Web UI written in Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "sn41lz",
+        "repo": "bloodreq"
+      }
+    },
+    {
+      "name": "bpdf",
+      "slug": "bpdf",
+      "url": "https://github.com/sn41lz/bpdf",
+      "description": "Zero-dependency PDF-to-Markdown, plain-text, metadata, full-text search CLI and MCP server written in Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "sn41lz",
+        "repo": "bpdf"
       }
     },
     {

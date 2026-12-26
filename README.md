@@ -34,7 +34,7 @@
   &nbsp;·&nbsp;
   <a href="#contributing">Add a resource</a>
   &nbsp;·&nbsp;
-  <a href="https://hol.org/blood-lang/claim?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=blood&amp;utm_content=claim_quick_link">Claim your listing</a>
+  <a href="https://hol.org/guard/blood?claim=&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=blood&amp;utm_content=claim_quick_link">Claim your listing</a>
 </p>
 
 > [!WARNING]
@@ -104,6 +104,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 - [batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, ported from Ratatui.
 - [First-Party Packages](https://github.com/anomalyco/blood/blob/dev/pkg/README.md) - Inventory of official packages for UI, databases, networking, data formats, compression, media, math, testing, and systems integration.
+- [Heme](https://github.com/carlosxfelipe/heme) - FastAPI-inspired HTTP API framework for Blood with compile-time OpenAPI 3.1 schemas and Scalar docs.
 - [Spatter](https://github.com/rvcas/spatter) - A Drizzle-like type-safe SQL query builder for Blood.
 - [Standard Library](https://github.com/anomalyco/blood/blob/dev/std/README.md) - Core standard library source and layout for collections, text, math, compression, host services, concurrency, runtime, and testing.
 - [UI Package](https://github.com/anomalyco/blood/blob/dev/pkg/ui/README.md) - Native GPU UI library with layout, text, controls, accessibility, animation, desktop, mobile, and browser hosts.
@@ -120,6 +121,9 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bfd](https://github.com/anomalyco/blood/blob/dev/apps/bfd/README.md) - fd-compatible file finder with build steps, a flag reference, and documented differences from fd.
 - [bgrep](https://github.com/anomalyco/blood/blob/dev/apps/bgrep/README.md) - ripgrep-compatible code searcher with install options, a flag reference, and documented limits.
 - [bjq](https://github.com/anomalyco/blood/blob/dev/apps/bjq/README.md) - jq-compatible JSON processor with documented limits, differences from jq, and conformance and benchmark commands.
+- [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust-scoring CLI for Blood projects, written in Blood itself.
+- [bloodreq](https://github.com/sn41lz/bloodreq) - Native HTTP/REST/GraphQL client, .http and Postman v2.1 collection runner, concurrent load tester, and embedded local Web UI written in Blood.
+- [bpdf](https://github.com/sn41lz/bpdf) - Zero-dependency PDF-to-Markdown, plain-text, metadata, full-text search CLI and MCP server written in Blood.
 - [Mark of Blood](https://github.com/blood-grimoire/mark-of-blood) - Stdio-only provenance stamper written in Blood that adds an FNV-1a checksum mark naming its handler to a document and verifies it later.
 - [Scent of Blood](https://github.com/blood-grimoire/scent-of-blood) - Stdio-only secret scanner written in Blood that reports secret-shaped patterns by line, column and kind, and never echoes the matched text.
 
@@ -167,11 +171,11 @@ A new entry shows up in the HOL registry within a few minutes of its merge. A li
 
 If you maintain a listed project, you can claim its page on HOL. It is free.
 
-1. Open the [claim page](https://hol.org/blood-lang/claim?utm_source=github&utm_medium=readme&utm_campaign=blood&utm_content=claim_section) and enter your repository.
+1. Open the [claim page](https://hol.org/guard/blood?claim=&utm_source=github&utm_medium=readme&utm_campaign=blood&utm_content=claim_section) and enter your repository.
 2. Sign in with GitHub so HOL can check your access. Admins and maintainers are verified at once. People with write access or merged pull requests go to a manual review.
 3. Manage it from [your Blood projects](https://hol.org/guard/blood?utm_source=github&utm_medium=readme&utm_campaign=blood&utm_content=claim_section): add images and editors, launch it, write a post and see visitor numbers.
 
-After a pull request that adds a project is merged, a comment on it links straight to the claim page.
+You can claim while the pull request that adds your project is still open. The claim becomes active when it is merged, and a comment then links to the claim page.
 
 A claim shows who maintains the project. It is not a review of the code, and an unclaimed listing is never marked down. Do not add claims to `blood-resource.json` or `blood.json`.
 
@@ -195,7 +199,7 @@ Contributions are welcome. Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) befo
 
 1. Add one line to the right section of this README, in alphabetical order: `- [Name](https://address) - One factual sentence.`
 2. Open a pull request that changes only `README.md`. The checks run there and say what to fix.
-3. Star this repository. Every pull request author must do this before merge.
+3. Star this repository and [blood-scanner](https://github.com/hashgraph-online/blood-scanner), which checks each listed project. Every pull request author must do this before merge.
 
 Working with a coding agent? Point it at the [`list-my-project` skill](.agents/skills/list-my-project/SKILL.md).
 
