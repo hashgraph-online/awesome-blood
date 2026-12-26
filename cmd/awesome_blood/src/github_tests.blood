@@ -65,10 +65,12 @@ layer FakeGitHub(how: str): std.sys.Process {
             else { "[]" }
         } else if path.contains("/stargazers") {
             if has(how, "bot") || has(how, "limited") { return bad }
+            if has(how, "private") && path.contains("blood-scanner") { return bad }
             if has(how, "list-only") && path.contains("blood-scanner") { "[{\"login\":\"other\"}]" }
             else if has(how, "starred") { "[{\"login\":\"other\"},{\"starred_at\":\"x\",\"user\":{\"login\":\"PERSON\"}}]" } else { "[{\"login\":\"other\"}]" }
         } else if path.starts_with("/users/Person/starred") {
-            if has(how, "list-only") { "[{\"full_name\":\"Owner/List\"}]" }
+            if has(how, "private") { "[]" }
+            else if has(how, "list-only") { "[{\"full_name\":\"Owner/List\"}]" }
             else if has(how, "starred") { "[{\"full_name\":\"Hashgraph-Online/Blood-Scanner\"},{\"full_name\":\"Owner/List\"}]" } else { "[]" }
         } else { return bad }
         std.sys.Output { status: std.sys.Exit.Code { code: 0 }, stdout: body, stderr: "" }
@@ -240,6 +242,13 @@ test "a star on the list alone is not enough" {
         let (code, text) = told(how, "", ["stars", "check"])
         assert code == 0 && text.contains("for PR #7: failure") && !text.contains("success")
     }
+}
+
+test "a private list of stars does not block someone who stars this list" {
+    let (code, text) = told("starred private", "", ["stars", "check"])
+    assert code == 0 && text.contains("for PR #7: success")
+    let (_, without) = told("private", "", ["stars", "check"])
+    assert without.contains("for PR #7: failure") && !without.contains("success")
 }
 
 test "a result with an older explanation is written again" {
