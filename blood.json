@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 46,
+  "total": 49,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 8
+      "count": 11
     },
     {
       "id": "editors",
@@ -222,6 +222,20 @@
       }
     },
     {
+      "name": "Bloodcord",
+      "slug": "bloodcord",
+      "url": "https://github.com/Logan9312/Bloodcord",
+      "description": "A Discord library for Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Logan9312",
+        "repo": "Bloodcord"
+      }
+    },
+    {
       "name": "blxl",
       "slug": "blxl",
       "url": "https://github.com/Kyza/blxl",
@@ -233,6 +247,20 @@
       "github": {
         "owner": "Kyza",
         "repo": "blxl"
+      }
+    },
+    {
+      "name": "evm",
+      "slug": "evm",
+      "url": "https://github.com/AlifRetro19/blood-evm",
+      "description": "Read-only EVM JSON-RPC client for block number, native balance, and ERC-20 balanceOf over HTTP with exact U256 decimal output and no signing or keys.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "AlifRetro19",
+        "repo": "blood-evm"
       }
     },
     {
@@ -275,6 +303,20 @@
       "github": {
         "owner": "fcaravaca",
         "repo": "hemocharts"
+      }
+    },
+    {
+      "name": "procnet",
+      "slug": "procnet",
+      "url": "https://github.com/ebastos/blood-procnet",
+      "description": "Process and TCP socket introspection for macOS (libproc) and Linux (/proc), in the spirit of gopsutil.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ebastos",
+        "repo": "blood-procnet"
       }
     },
     {
