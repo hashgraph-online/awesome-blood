@@ -91,8 +91,8 @@ pub fn claim_link(t: Target) -> str { "$CLAIM_PAGE?repository=${t.owner}/${t.rep
 /// The words of the comment.
 pub fn claim_body(author: str, targets: Vec<Target>) -> str {
     let out = "$CLAIM_MARKER\n"
-    let what = if targets.len() == 1 { "your Blood project has been merged and is now on awesome-blood" } else { "your Blood projects have been merged and are now on awesome-blood" }
-    out.push("🎉 Congrats @$author, $what! It appears in the [HOL Blood registry]($REGISTRY_PAGE) within a few minutes.\n\n")
+    let what = if targets.len() == 1 { "your Blood project has been merged and is now on awesome-blood! It appears" } else { "your Blood projects have been merged and are now on awesome-blood! They appear" }
+    out.push("🎉 Congrats @$author, $what in the [HOL Blood registry]($REGISTRY_PAGE) within a few minutes.\n\n")
     for t in targets { out.push("- [Open the page of `${t.owner}/${t.repo}`](${listing_link(t)})\n") }
     out.push("\n")
     let named: Vec<str> = [std.text.lower(author)]
