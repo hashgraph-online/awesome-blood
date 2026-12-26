@@ -138,9 +138,12 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bloodkit](https://github.com/ilyasakin/bloodkit) - Virtual Bash shell and in-memory VFS in pure Blood with a native CLI, C ABI, and zero-import WebAssembly build.
 - [bloodreq](https://github.com/sn41lz/bloodreq) - Native HTTP/REST/GraphQL client, .http and Postman v2.1 collection runner, concurrent load tester, and embedded local Web UI written in Blood.
 - [bpdf](https://github.com/sn41lz/bpdf) - Zero-dependency PDF-to-Markdown, plain-text, metadata, full-text search CLI and MCP server written in Blood.
+- [Mark of Blood](https://github.com/blood-grimoire/mark-of-blood) - Stdio-only provenance stamper written in Blood that adds an FNV-1a checksum mark naming its handler to a document and verifies it later.
+- [Scent of Blood](https://github.com/blood-grimoire/scent-of-blood) - Stdio-only secret scanner written in Blood that reports secret-shaped patterns by line, column and kind, and never echoes the matched text.
 
 ## Examples & Demos
 
+- [Blood Grimoire](https://github.com/blood-grimoire/grimoire) - Registry and book of small capability-jailed Blood programs (spells) with tests and receipts, plus an MCP server that lets agents discover and run the cast spells.
 - [blooddoom](https://github.com/ilyasakin/blooddoom) - DOOM .wad engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.
 - [BloodMesh](https://github.com/saahiyo/BloodMesh) - Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly.
 - [EasyRacer Examples](https://github.com/anomalyco/blood/tree/dev/examples/easyracer) - Fifteen structured-concurrency scenarios implemented with Blood tasks, cancellation, and HTTP.
