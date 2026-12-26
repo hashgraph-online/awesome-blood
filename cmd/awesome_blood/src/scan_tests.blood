@@ -182,7 +182,7 @@ test "the comment offers the workflow once and only when it is exact" {
 
 test "the comment ends with the steps after the merge" {
     let said = scan_comment(pull_of([scanned()?], 0), WORKFLOW, RUN)
-    assert said.contains("https://hol.org/blood-lang/claim?repository=example/one&utm_source=github&utm_medium=pr_comment&utm_campaign=agent_handoff&utm_content=pr_open")
+    assert said.contains("https://hol.org/guard/blood?repository=example/one&utm_source=github&utm_medium=pr_comment&utm_campaign=agent_handoff&utm_content=pr_open")
     assert said.contains("**After the merge**") && said.contains("pass this to your user")
     let none = scan_comment(pull_of([], 0), WORKFLOW, RUN)
     assert !none.contains("pass this to your user") && !none.contains("Add the scanner")
