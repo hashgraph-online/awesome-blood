@@ -108,6 +108,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 ## Standard Library & Packages
 
 - [batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, ported from Ratatui.
+- [blood-contrib](https://github.com/yuseferi/blood-contrib) - Community packages for Blood in one repository that takes pull requests.
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - A Discord library for Blood.
 - [bloodywasm](https://github.com/ilyasakin/bloodywasm) - Blood WebAssembly 1.0 and WASI Preview 1 runtime with native CLI, C ABI, and zero-import Wasm-in-Wasm build.
 - [blxl](https://github.com/Kyza/blxl) - JPEG XL codec in Blood, with decoder, encoder, command-line tools and a WebAssembly converter.
@@ -134,7 +135,13 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bfd](https://github.com/anomalyco/blood/blob/dev/apps/bfd/README.md) - fd-compatible file finder with build steps, a flag reference, and documented differences from fd.
 - [bgrep](https://github.com/anomalyco/blood/blob/dev/apps/bgrep/README.md) - ripgrep-compatible code searcher with install options, a flag reference, and documented limits.
 - [bjq](https://github.com/anomalyco/blood/blob/dev/apps/bjq/README.md) - jq-compatible JSON processor with documented limits, differences from jq, and conformance and benchmark commands.
+- [blood-actionlint](https://github.com/yuseferi/blood-actionlint) - Checks GitHub Actions workflow files, a port of actionlint, written in Blood, with documented limits and differences.
+- [blood-hadolint](https://github.com/yuseferi/blood-hadolint) - Dockerfile linter with 51 of hadolint's rules, written in Blood, with documented limits and differences.
+- [blood-load](https://github.com/yuseferi/blood-load) - HTTP load tester written in Blood that reports requests per second, latency percentiles, and errors, with documented limits and a comparison with wrk and oha.
+- [blood-lychee](https://github.com/yuseferi/blood-lychee) - Finds broken links between files and headings in Markdown, a port of lychee's offline mode, written in Blood, with documented limits and differences.
+- [blood-repocheck](https://github.com/yuseferi/blood-repocheck) - Checks workflows, Dockerfiles and Markdown links of a repository in one run, written in Blood, with documented limits and differences.
 - [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust-scoring CLI for Blood projects, written in Blood itself.
+- [blood-watchexec](https://github.com/yuseferi/blood-watchexec) - Runs a command again whenever files change, a partial port of watchexec, written in Blood, with documented limits and differences.
 - [bloodkit](https://github.com/ilyasakin/bloodkit) - Virtual Bash shell and in-memory VFS in pure Blood with a native CLI, C ABI, and zero-import WebAssembly build.
 - [bloodreq](https://github.com/sn41lz/bloodreq) - Native HTTP/REST/GraphQL client, .http and Postman v2.1 collection runner, concurrent load tester, and embedded local Web UI written in Blood.
 - [bpdf](https://github.com/sn41lz/bpdf) - Zero-dependency PDF-to-Markdown, plain-text, metadata, full-text search CLI and MCP server written in Blood.
