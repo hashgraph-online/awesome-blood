@@ -124,6 +124,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust-scoring CLI for Blood projects, written in Blood itself.
 - [bloodreq](https://github.com/sn41lz/bloodreq) - Native HTTP/REST/GraphQL client, .http and Postman v2.1 collection runner, concurrent load tester, and embedded local Web UI written in Blood.
 - [bpdf](https://github.com/sn41lz/bpdf) - Zero-dependency PDF-to-Markdown, plain-text, metadata, full-text search CLI and MCP server written in Blood.
+- [Omashop](https://github.com/ferdousbhai/omashop) - Native desktop shopping app and JSON CLI for Linux (Vulkan) and macOS (Metal) with visual search across Shopify Global Catalog, local price alerts, and libcurl TLS.
 
 ## Examples & Demos
 
