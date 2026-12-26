@@ -2,5 +2,5 @@
 /// keep the catalog healthy.
 Workspace {
     members: ["pkg/blood_resource", "pkg/repo_rules", "cmd/awesome_blood"]
-    toolchain: "0.0.22"
+    toolchain: "0.0.23"
 }
