@@ -1,0 +1,7 @@
+# Every change to main needs an approval from a maintainer.
+* @kantorcodes @internet-dot
+
+# Workflows write these from data they have checked. No owner: no approval needed.
+/blood.json
+/.github/actions/blood-scanner/blood-scan.yml
+/.github/actions/blood-scanner/scanner-release.json
