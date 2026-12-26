@@ -140,6 +140,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Everyday API Benchmark Apps](https://github.com/anomalyco/blood/blob/dev/bench/everyday/README.md) - Three offline-tested applications demonstrating ETL, a Todo backend, and webhook ingress with SQLite and HTTP.
 - [Examples Index](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - Curated index of starter programs, standalone examples, and benchmark applications with build instructions.
 - [Muoi](https://github.com/louishuyng/muoi) - Open-source keyboard launcher for macOS written in Blood, a small Raycast alternative for apps, files, clipboard, notes and extensions.
+- [Murmur](https://github.com/mattmartinez/Murmur) - Local background dictation application for Linux Wayland written in pure Blood, with PipeWire audio capture, Wayland UI, and Whisper and Parakeet speech recognition.
 - [Starter Examples](https://github.com/anomalyco/blood/tree/dev/skills/blood/examples) - Checked small programs covering output, CLI parsing, I/O, maps, sorting, typed failures, derives, structs, and generics.
 
 ## Benchmarks & Verification
