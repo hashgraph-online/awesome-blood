@@ -30,7 +30,7 @@
 <p align="center">
   <a href="https://hol.org/blood-lang?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=blood&amp;utm_content=search"><strong>Search the registry on HOL</strong></a>
   &nbsp;·&nbsp;
-  <a href="#start-here">Start here</a>
+  <a href="https://github.com/hashgraph-online/blood-scanner"><strong>Scan a Blood project</strong></a>
   &nbsp;·&nbsp;
   <a href="#contributing">Add a resource</a>
   &nbsp;·&nbsp;
@@ -39,6 +39,10 @@
 
 > [!WARNING]
 > **Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0.** The ownership checker has known gaps. The cryptography and TLS are unaudited. **Do not use them in production.** Review the upstream security policy and release notes before experimenting.
+
+| Choosing a package? | Maintaining one? |
+| --- | --- |
+| [Browse the HOL Blood registry](#registry--catalog-data). Select **Scanned**, filter by platform, bookmark a shortlist, then open a project to read reviews or ask a question. | [Run Blood Scanner locally](https://github.com/hashgraph-online/blood-scanner#install) or [add it to pull requests](https://github.com/hashgraph-online/blood-scanner#github-action). Check dependency pins, shell commands and native code before you merge. |
 
 ## Contents
 
@@ -68,6 +72,7 @@
 | Get an overview and install Blood | [Official](#official) |
 | Learn syntax, ownership, and effects | [Documentation](#documentation) |
 | Read or run working programs | [Examples & Demos](#examples--demos) |
+| See what a source scan covers | [Walk through a scan report](#scans-and-scores) |
 | Find a library for your project | [Standard Library & Packages](#standard-library--packages) |
 | Set up your editor | [Editor & IDE](#editor--ide) |
 | Give a coding agent the official Blood instructions | [Compiler & Toolchain](#compiler--toolchain) |
@@ -155,6 +160,8 @@ Independent articles are context, not canonical documentation. Prefer the offici
 
 ## Registry & Catalog Data
 
+Search the registry by task, compare scan results and save projects. Sign in to upvote a project, post a review or join its discussion.
+
 | Where | What it is for |
 | --- | --- |
 | [HOL Blood registry](https://hol.org/blood-lang?utm_source=github&utm_medium=readme&utm_campaign=blood&utm_content=catalog_data) | Search and filter Blood resources in the browser. |
@@ -178,7 +185,11 @@ A claim shows who maintains the project. It is not a review of the code, and an 
 
 ## Scans and Scores
 
-HOL scans the GitHub projects on this list every night with [`blood-scanner`](https://github.com/hashgraph-online/blood-scanner), which reads the files and never runs them. Each result has a score from 0 to 100, a grade and the list of findings. It covers one commit and describes what the scanner can see, so a high score is not proof that a project is safe.
+HOL runs [Blood Scanner](https://github.com/hashgraph-online/blood-scanner) nightly on the GitHub projects in this list. It reads the source without running the project.
+
+**Reading a report.** Search for `pkg/csv` in the [HOL Blood registry](#registry--catalog-data) and follow its score to the full report. Check the commit against the version you plan to use. Read the findings and what the code can reach, then compare earlier scans to see what changed.
+
+The score from 0 to 100 describes one scan. Even a perfect score cannot establish that a project is safe. The star rating comes from reader reviews and does not affect the scan.
 
 **Add the badge.** The trust page of your project has a badge ready to copy. It follows the newest scan and looks like this, where `YOUR-LISTING` is the last part of your listing's address:
 
