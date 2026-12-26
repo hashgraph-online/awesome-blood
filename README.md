@@ -127,6 +127,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 ## Examples & Demos
 
+- [Bloodcast](https://github.com/alexeira/bloodcast) - Native screen recorder for macOS and Windows written in Blood that turns clicks into zooms that follow your pointer.
 - [EasyRacer Examples](https://github.com/anomalyco/blood/tree/dev/examples/easyracer) - Fifteen structured-concurrency scenarios implemented with Blood tasks, cancellation, and HTTP.
 - [Everyday API Benchmark Apps](https://github.com/anomalyco/blood/blob/dev/bench/everyday/README.md) - Three offline-tested applications demonstrating ETL, a Todo backend, and webhook ingress with SQLite and HTTP.
 - [Examples Index](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - Curated index of starter programs, standalone examples, and benchmark applications with build instructions.
