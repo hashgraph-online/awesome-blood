@@ -1,0 +1,155 @@
+name: Scan contributed Blood projects
+
+# SECURITY BOUNDARY: this workflow uses pull_request_target so it can show results on
+# pull requests from forks. It never checks out pull-request code. The three jobs keep
+# what they touch apart:
+#
+#   list     reads the open pull requests and writes down which projects they add
+#   scan     has no token and no secret; it clones those projects and reads them as text
+#            with a released scanner whose digest is pinned in .github/actions/blood-scanner
+#   publish  never sees a project; it checks the scan report field by field first
+#
+# The scan is advice for reviewers. It does not decide whether a project is listed.
+
+on:
+  pull_request_target:
+    types:
+      - opened
+      - synchronize
+      - reopened
+  schedule:
+    # Each day every open pull request is scanned again, so a fix in a project shows up.
+    - cron: "47 6 * * *"
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: "Optional open PR number to scan; omit to scan every open PR"
+        required: false
+        type: string
+
+permissions: {}
+
+concurrency:
+  group: blood-project-scan-${{ github.event.pull_request.number || inputs.pr_number || 'all' }}
+  cancel-in-progress: true
+
+jobs:
+  list:
+    name: List the projects of a pull request
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Build the list's tools
+        id: tools
+        uses: ./.github/actions/blood-tools
+
+      - name: Read the pull request as data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr_number }}
+          PROGRAM: ${{ steps.tools.outputs.program }}
+        run: '"$PROGRAM" prs validate --repository "$GITHUB_REPOSITORY" --pr-number "$PR_NUMBER" --output-json "$RUNNER_TEMP/pulls.json"'
+
+      - name: Upload the list
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: blood-scan-list
+          path: ${{ runner.temp }}/pulls.json
+          retention-days: 7
+
+  scan:
+    name: Scan the projects
+    needs: list
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Build the list's tools
+        id: tools
+        uses: ./.github/actions/blood-tools
+
+      - name: Download the list
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: blood-scan-list
+          path: ${{ runner.temp }}/list
+
+      - name: Install the released scanner
+        id: scanner
+        uses: ./.github/actions/blood-scanner
+
+      - name: Make a folder for the projects
+        run: mkdir "$RUNNER_TEMP/projects"
+
+      - name: Scan each project as text
+        env:
+          PROGRAM: ${{ steps.tools.outputs.program }}
+          SCANNER: ${{ steps.scanner.outputs.program }}
+        run: |
+          "$PROGRAM" projects scan --pulls "$RUNNER_TEMP/list/pulls.json" --scanner "$SCANNER" \
+            --work-dir "$RUNNER_TEMP/projects" --output-json "$RUNNER_TEMP/scans.json"
+
+      - name: Upload the results
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: blood-project-scans
+          path: ${{ runner.temp }}/scans.json
+          retention-days: 30
+
+  publish:
+    name: Show the results
+    needs: scan
+    if: always() && !cancelled()
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: write
+      statuses: write
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Build the list's tools
+        id: tools
+        uses: ./.github/actions/blood-tools
+
+      - name: Download the results
+        # Without results the publisher still replaces what an older commit left behind.
+        continue-on-error: true
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: blood-project-scans
+          path: ${{ runner.temp }}/scans
+
+      - name: Publish the status and the comment
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SWEEP_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          FALLBACK_PR_NUMBER: ${{ github.event.pull_request.number }}
+          FALLBACK_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          FALLBACK_AUTHOR: ${{ github.event.pull_request.user.login }}
+          FALLBACK_HEAD_REPOSITORY: ${{ github.event.pull_request.head.repo.full_name }}
+          PROGRAM: ${{ steps.tools.outputs.program }}
+        run: '"$PROGRAM" projects publish --report "$RUNNER_TEMP/scans/scans.json"'
