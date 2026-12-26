@@ -103,6 +103,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 ## Compiler & Toolchain
 
 - [Blood Coding-Agent Skill](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - Official agent instructions and checked examples for writing, testing, and shipping Blood code.
+- [Bloodpack](https://github.com/ananjaemin/bloodpack) - Standalone React Native bundler written in pure Blood.
 - [Compiler Source](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Self-hosting Blood compiler implementation with a pipeline map covering parsing, checking, ownership, code generation, linking, diagnostics, linting, and LSP.
 
 ## Standard Library & Packages
