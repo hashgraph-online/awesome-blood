@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 49,
+  "total": 53,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 11
+      "count": 13
     },
     {
       "id": "editors",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 8
+      "count": 9
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 6
+      "count": 7
     },
     {
       "id": "benchmarks",
@@ -236,6 +236,20 @@
       }
     },
     {
+      "name": "bloodywasm",
+      "slug": "bloodywasm",
+      "url": "https://github.com/ilyasakin/bloodywasm",
+      "description": "Blood WebAssembly 1.0 and WASI Preview 1 runtime with native CLI, C ABI, and zero-import Wasm-in-Wasm build.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ilyasakin",
+        "repo": "bloodywasm"
+      }
+    },
+    {
       "name": "blxl",
       "slug": "blxl",
       "url": "https://github.com/Kyza/blxl",
@@ -247,6 +261,20 @@
       "github": {
         "owner": "Kyza",
         "repo": "blxl"
+      }
+    },
+    {
+      "name": "Czernina",
+      "slug": "czernina",
+      "url": "https://github.com/immannino/czernina",
+      "description": "DuckDB adapter for the Blood `sql` package, using a C shim over `libduckdb`.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "immannino",
+        "repo": "czernina"
       }
     },
     {
@@ -488,6 +516,20 @@
       }
     },
     {
+      "name": "bloodkit",
+      "slug": "bloodkit",
+      "url": "https://github.com/ilyasakin/bloodkit",
+      "description": "Virtual Bash shell and in-memory VFS in pure Blood with a native CLI, C ABI, and zero-import WebAssembly build.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ilyasakin",
+        "repo": "bloodkit"
+      }
+    },
+    {
       "name": "bloodreq",
       "slug": "bloodreq",
       "url": "https://github.com/sn41lz/bloodreq",
@@ -513,6 +555,20 @@
       "github": {
         "owner": "sn41lz",
         "repo": "bpdf"
+      }
+    },
+    {
+      "name": "blooddoom",
+      "slug": "blooddoom",
+      "url": "https://github.com/ilyasakin/blooddoom",
+      "description": "DOOM .wad engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ilyasakin",
+        "repo": "blooddoom"
       }
     },
     {
