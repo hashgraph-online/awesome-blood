@@ -193,17 +193,21 @@ priv fn token_for(body: str) -> Option<str> needs { std.sys.Process, std.sys.Env
     text_at(v, "value")
 }
 
+/// True when a report is worth sending again: no answer at all, or an error on the receiver's
+/// side, such as a restart. A refusal stays a refusal.
+pub fn is_passing_error(status: str) -> bool { status == "no answer" || (status.len() == 3 && status.starts_with("5")) }
+
 /// The HTTP status of the receiver, or "no answer".
 priv fn send(body: str, file: str) -> str needs { std.sys.Process, std.sys.Env, std.sys.Fs } fails { Unread } {
     write_report(file, body)?
     let last = "no answer"
-    for _ in 0..2 {
+    for _ in 0..3 {
         let .Some(token) = token_for(body) else {
             last = "no token"
             continue
         }
         last = curl(token, ["--request", "POST", "--header", "Content-Type: application/json", "--data-binary", "@$file", "--output", "/dev/null", "--write-out", "%{http_code}", "--url", INTAKE.clone()]) ?? "no answer"
-        if last != "no answer" && last != "502" && last != "504" { break }
+        if !is_passing_error(last) { break }
     }
     last
 }
