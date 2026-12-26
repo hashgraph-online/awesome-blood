@@ -32,20 +32,27 @@ priv fn is_repo_word(s: str) -> bool {
     true
 }
 
-/// One scan for each GitHub repository among the changed entries.
-pub fn scan_targets(changed: Vec<Entry>) -> Vec<Json> {
-    let out: Vec<Json> = []
+/// A GitHub repository named by an entry.
+@derive(Eq)
+pub struct Target {
+    pub owner: str,
+    pub repo: str,
+}
+
+/// The GitHub repositories among these addresses, once each. GitHub ignores case in names.
+pub fn scan_targets(urls: [str]) -> Vec<Target> {
+    let out: Vec<Target> = []
     let seen: Vec<str> = []
-    for e in changed {
-        if !e.url.starts_with("https://github.com/") { continue }
+    for url in urls {
+        if !url.starts_with("https://github.com/") { continue }
         let parts: Vec<str> = []
-        let tail = e.url[19..].clone()
+        let tail = url[19..].clone()
         for piece in tail.split("/") { parts.push(piece.clone()) }
         if parts.len() < 2 || !is_repo_word(parts[0]) || !is_repo_word(parts[1]) { continue }
-        let key = "${parts[0]}/${parts[1]}"
+        let key = std.text.lower("${parts[0]}/${parts[1]}")
         if seen.contains(key) { continue }
         seen.push(key)
-        out.push(Json.Object([("owner", text(parts[0])), ("repo", text(parts[1])), ("name", text(e.name))]))
+        out.push(Target { owner: parts[0].clone(), repo: parts[1].clone() })
     }
     out
 }
@@ -67,9 +74,10 @@ pub fn contribution_report(base: str, at: str, catalog: Catalog, changed: Vec<En
         ("changed_entry_count", Json.Int(changed.len())),
         ("changed_entries", Json.List(rows)),
         ("issues", Json.List(faults)),
-        ("scan_matrix", Json.List(scan_targets(changed))),
     ]))
 }
+
+const NO_COMMIT: str = "0000000000000000000000000000000000000000"
 
 pub fn contribution_validate(words: [str]) -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Process, std.sys.Clock } fails { Usage, Unread } {
     let options = Options.parse(words, ["--base-ref", "--readme", "--output-json"], [])?
@@ -77,7 +85,8 @@ pub fn contribution_validate(words: [str]) -> u8 needs { std.sys.Fs, std.sys.Std
     let base = options.value("--base-ref") ?? ""
     let head = read_file(options.value("--readme") ?? "README.md")?
     let catalog = check_catalog(head)
-    let changed: Vec<Entry> = if base.is_empty() { [] } else { changed_entries(readme_at(base)?, head) }
+    // A new branch has no earlier commit. Git writes that as zeros.
+    let changed: Vec<Entry> = if base.is_empty() || base == NO_COMMIT { [] } else { changed_entries(readme_at(base)?, head) }
     if options.value("--output-json") is .Some(path) {
         write_report(path, contribution_report(base, now_text(), catalog, changed))?
     }
