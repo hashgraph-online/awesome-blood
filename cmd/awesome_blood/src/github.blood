@@ -6,7 +6,7 @@ namespace awesome_blood
 const CALL_LIMIT_NS: u64 = 30_000_000_000
 const MAX_ANSWER_BYTES: u64 = 4_194_304
 const MAX_README_BYTES: u64 = 1_048_576
-const PAGE_SIZE: u64 = 100
+pub const PAGE_SIZE: u64 = 100
 
 /// Why GitHub gave no usable answer.
 pub struct NoAnswer { pub why: str }
