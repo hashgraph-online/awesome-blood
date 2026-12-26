@@ -3,7 +3,7 @@
 namespace awesome_blood
 
 pub const CLAIM_MARKER: str = "<!-- hol-claim-notice -->"
-pub const CLAIM_PAGE: str = "https://hol.org/blood-lang/claim"
+pub const CLAIM_PAGE: str = "https://hol.org/guard/blood"
 const CAMPAIGN: str = "utm_source=github&utm_medium=pr_comment&utm_campaign=blood_claim&utm_content=merge_notice"
 const REGISTRY_PAGE: str = "https://hol.org/registry/blood-lang"
 const GUARD_PAGE: str = "https://hol.org/guard/install?utm_source=github&utm_medium=pr_comment&utm_campaign=blood_claim&utm_content=guard"
@@ -91,8 +91,8 @@ pub fn claim_link(t: Target) -> str { "$CLAIM_PAGE?repository=${t.owner}/${t.rep
 /// The words of the comment.
 pub fn claim_body(author: str, targets: Vec<Target>) -> str {
     let out = "$CLAIM_MARKER\n"
-    let what = if targets.len() == 1 { "your Blood project has been merged and is now on awesome-blood" } else { "your Blood projects have been merged and are now on awesome-blood" }
-    out.push("🎉 Congrats @$author, $what! It appears in the [HOL Blood registry]($REGISTRY_PAGE) within a few minutes.\n\n")
+    let what = if targets.len() == 1 { "your Blood project has been merged and is now on awesome-blood! It appears" } else { "your Blood projects have been merged and are now on awesome-blood! They appear" }
+    out.push("🎉 Congrats @$author, $what in the [HOL Blood registry]($REGISTRY_PAGE) within a few minutes.\n\n")
     for t in targets { out.push("- [Open the page of `${t.owner}/${t.repo}`](${listing_link(t)})\n") }
     out.push("\n")
     let named: Vec<str> = [std.text.lower(author)]
@@ -118,7 +118,7 @@ pub fn claim_body(author: str, targets: Vec<Target>) -> str {
 }
 
 /// What this pull request changed in the list. Empty when it left the list alone.
-priv fn readme_patch(repository: str, number: u64) -> str needs { std.sys.Process, std.sys.Env } fails { NoAnswer } {
+pub fn readme_patch(repository: str, number: u64) -> str needs { std.sys.Process, std.sys.Env } fails { NoAnswer } {
     for file in github_list("/repos/$repository/pulls/$number/files", 30)? {
         if text_at(file, "filename") != Option.Some("README.md") { continue }
         let .Some(patch) = text_at(file, "patch") else { fail NoAnswer { why: "GitHub gave no README change for PR #$number" } }
