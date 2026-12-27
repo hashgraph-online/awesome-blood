@@ -1,0 +1,33 @@
+{
+  "schema": "blood-package-version.v1",
+  "repository": "example-org/example",
+  "folder": "../lib",
+  "name": "lib",
+  "kind": "library",
+  "version": "1.2.3",
+  "tag": "v1.2.3",
+  "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "checksum": "blake3:123",
+  "cli_flags": [
+    "--caps",
+    "Fs"
+  ],
+  "native": false,
+  "dependencies": [
+    {
+      "name": "core",
+      "address": "github:example-org/core",
+      "tag": null,
+      "commit": "cccccccccccccccccccccccccccccccccccccccc",
+      "folder": ""
+    }
+  ],
+  "license": "MIT",
+  "blood_version": "0.0.25",
+  "install": "passed",
+  "check": "not-run",
+  "scan": "clear",
+  "report_digest": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "ruleset_digest": "sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+  "checked_at": "2026-12-27T13:00:00Z"
+}

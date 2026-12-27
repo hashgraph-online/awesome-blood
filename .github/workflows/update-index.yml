@@ -2,7 +2,7 @@ name: Update the index
 
 # Rebuilds blood.json from README.md after a merge, so nobody has to edit it by hand.
 #
-#   build  has a read-only token; it writes the index with the list's own tools
+#   build  has a read-only token; it writes the index with the list's tools
 #   merge  runs none of them; it opens one pull request and merges it once the repository's
 #          own required check has passed
 #
@@ -16,8 +16,7 @@ on:
     paths:
       - README.md
       - blood.json
-      - cmd/awesome_blood/src/catalog.blood
-      - cmd/awesome_blood/src/index.blood
+      - .github/actions/blood-scanner/scanner-release.json
       - .github/workflows/update-index.yml
   # Catches a run that GitHub dropped.
   schedule:
@@ -47,7 +46,7 @@ jobs:
           ref: ${{ github.event.repository.default_branch }}
           persist-credentials: false
 
-      - name: Build the list's tools
+      - name: Install the list's tools
         id: tools
         uses: ./.github/actions/blood-tools
 
