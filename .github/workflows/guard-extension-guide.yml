@@ -53,7 +53,7 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
 
-      - name: Build the list's tools
+      - name: Install the list's tools
         id: tools
         uses: ./.github/actions/blood-tools
 

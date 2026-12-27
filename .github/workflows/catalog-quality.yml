@@ -9,12 +9,9 @@ on:
       - "docs/**"
       - "examples/**"
       - "CONTRIBUTING.md"
-      - "cmd/**"
-      - "pkg/**"
-      - "workspace.blood"
-      - "package.lock"
       - ".github/actions/**"
       - ".github/workflows/**"
+      - ".github/workflow-rights.json"
       - ".github/pull_request_template.md"
   push:
     branches: [main]
@@ -25,12 +22,9 @@ on:
       - "docs/**"
       - "examples/**"
       - "CONTRIBUTING.md"
-      - "cmd/**"
-      - "pkg/**"
-      - "workspace.blood"
-      - "package.lock"
       - ".github/actions/**"
       - ".github/workflows/**"
+      - ".github/workflow-rights.json"
       - ".github/pull_request_template.md"
   workflow_dispatch:
 
@@ -53,11 +47,11 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      - name: Build the list's tools
+      - name: Install the list's tools
         id: tools
         uses: ./.github/actions/blood-tools
 
-      - name: Check the list, its index and the manifest example
+      - name: Check the list, its index, the examples and this repository
         env:
           PROGRAM: ${{ steps.tools.outputs.program }}
         run: |
@@ -65,6 +59,8 @@ jobs:
           "$PROGRAM" catalog check README.md
           "$PROGRAM" catalog index --output "$RUNNER_TEMP/blood.json"
           "$PROGRAM" manifest validate examples/blood-resource.example.json
+          "$PROGRAM" versions validate examples/blood-package-version.valid.json
+          "$PROGRAM" repository check
 
       - name: Validate changed catalog entries
         env:
@@ -72,24 +68,3 @@ jobs:
           BASE: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || github.event.before }}
           REPORT_FILE: ${{ runner.temp }}/contribution-validation.json
         run: '"$PROGRAM" contribution validate --base-ref "$BASE" --output-json "$REPORT_FILE"'
-
-  blood:
-    name: Blood tools
-    runs-on: ubuntu-24.04
-    steps:
-      - name: Check out repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-
-      - name: Set up Blood
-        uses: ./.github/actions/setup-blood
-
-      - name: Fetch locked dependencies
-        run: blood pkg fetch
-
-      - name: Type-check
-        run: blood check --all-errors
-
-      - name: Test
-        run: blood test --release
