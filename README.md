@@ -61,6 +61,7 @@
 - [Claim Your Listing](#claim-your-listing)
 - [Scans and Scores](#scans-and-scores)
 - [Contributing](#contributing)
+- [Support This List](#support-this-list)
 - [License](#license)
 
 ---
@@ -261,6 +262,12 @@ Working with a coding agent? Point it at the [`list-my-project` skill](.agents/s
 Authors with a public `blood-resource.json` manifest can link it in the pull request as additional machine-readable metadata.
 
 The trusted automation publishes both the catalog contribution gate and the repository star requirement on the pull request head without executing pull-request code.
+
+## Support This List
+
+HOL maintains this list, its automation and the nightly scans. You can support that work with a monthly donation through [GitHub Sponsors](https://github.com/sponsors/hashgraph-online). Companies can also [become a sponsor](https://hol.org/advertise).
+
+A donation does not add a project to the list, change its position or affect its scan score.
 
 ## License
 
