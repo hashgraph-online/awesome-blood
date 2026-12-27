@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 56,
+  "total": 58,
   "categories": [
     {
       "id": "official",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 9
+      "count": 10
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 7
+      "count": 8
     },
     {
       "id": "benchmarks",
@@ -558,6 +558,20 @@
       }
     },
     {
+      "name": "bloodfetch",
+      "slug": "bloodfetch",
+      "url": "https://github.com/mortezaom/bloodfetch",
+      "description": "System information tool for Windows, macOS, and Linux that prints OS, hardware, and disk details beside the system's logo, with install scripts and build steps.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mortezaom",
+        "repo": "bloodfetch"
+      }
+    },
+    {
       "name": "bloodkit",
       "slug": "bloodkit",
       "url": "https://github.com/ilyasakin/bloodkit",
@@ -695,6 +709,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Vein",
+      "slug": "vein",
+      "url": "https://github.com/goamaan/Vein",
+      "description": "Native macOS file manager written in Blood with split panes, visual disk usage maps and undo history that survives a restart.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "goamaan",
+        "repo": "Vein"
       }
     },
     {
