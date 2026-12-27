@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 53,
+  "total": 56,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 13
+      "count": 16
     },
     {
       "id": "editors",
@@ -306,6 +306,20 @@
       }
     },
     {
+      "name": "graphql-blood",
+      "slug": "graphql-blood",
+      "url": "https://github.com/bl42/graphql-blood",
+      "description": "Experimental GraphQL server library for Blood with typed resolvers, DataLoader batching, and HTTP routing.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "bl42",
+        "repo": "graphql-blood"
+      }
+    },
+    {
       "name": "Heme",
       "slug": "heme",
       "url": "https://github.com/carlosxfelipe/heme",
@@ -334,6 +348,20 @@
       }
     },
     {
+      "name": "partial_json",
+      "slug": "partial-json",
+      "url": "https://github.com/satyakwok/partial_json",
+      "description": "Experimental library that reads JSON while it is still arriving, one chunk at a time.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "satyakwok",
+        "repo": "partial_json"
+      }
+    },
+    {
       "name": "procnet",
       "slug": "procnet",
       "url": "https://github.com/ebastos/blood-procnet",
@@ -345,6 +373,20 @@
       "github": {
         "owner": "ebastos",
         "repo": "blood-procnet"
+      }
+    },
+    {
+      "name": "progress_bar",
+      "slug": "progress-bar",
+      "url": "https://github.com/satyakwok/progress_bar",
+      "description": "Experimental library for progress bars and spinners in the terminal.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "satyakwok",
+        "repo": "progress_bar"
       }
     },
     {
