@@ -56,3 +56,16 @@ jobs:
             if (cd "$dir" && "${clean[@]}" "$bin" "${args[@]:1}" >/dev/null 2>&1 && "${clean[@]}" "$bin" --json pkg info "$name" | jq -e --arg c "$commit" --arg h "$hash" '.source.commit==$c and .source.hash==$h' >/dev/null); then echo "$name $commit passed"; else echo "$name $commit failed"; status=1; fi
           done < commands
           exit "$status"
+      - name: Refuse a changed checksum in an empty project
+        run: |
+          set -euo pipefail
+          bin=$(find "$PWD/compiler" -type f \( -name blood -o -name blood.exe \) -print -quit)
+          IFS=$'\t' read -r commit hash command < commands
+          read -ra args <<< "$command"
+          changed=$(printf 'blake3:%064d' 0)
+          test "$hash" != "$changed"
+          args[${#args[@]}-1]=$changed
+          dir=$(mktemp -d); cd "$dir"
+          printf 'Package { name: "check_install"\n version: "0.1.0" }\n' > package.blood
+          if env -i PATH="$PATH" HOME="$dir" SYSTEMROOT="${SYSTEMROOT:-}" TEMP="$dir" TMP="$dir" BLOOD_PKG_CACHE="$dir/cache" BLOOD_TOOLCHAIN_AUTO=0 GIT_ALLOW_PROTOCOL=https GIT_CONFIG_NOSYSTEM=1 GIT_TERMINAL_PROMPT=0 "$bin" --json "${args[@]:1}" > result.json 2>&1; then exit 1; fi
+          jq -e '.ok == false and (.error | startswith("package hash mismatch"))' result.json
