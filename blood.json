@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 82,
+  "total": 83,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 31
+      "count": 32
     },
     {
       "id": "editors",
@@ -359,6 +359,20 @@
       "github": {
         "owner": "Kyza",
         "repo": "blxl"
+      }
+    },
+    {
+      "name": "bsoup",
+      "slug": "bsoup",
+      "url": "https://github.com/dallas-ng/bsoup",
+      "description": "Port of Python's Beautiful Soup that parses, searches, edits and prints HTML and XML.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "dallas-ng",
+        "repo": "bsoup"
       }
     },
     {
