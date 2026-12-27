@@ -106,6 +106,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Blood Coding-Agent Skill](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - Official agent instructions and checked examples for writing, testing, and shipping Blood code.
 - [Blood Factory](https://github.com/build-on-blood/blood-factory) - Build on Blood pipeline that turns declarative capability specs into compile-gated, byte-reproducible, tested Blood artifacts.
 - [Blood Wasm](https://github.com/build-on-blood/blood-wasm) - WebAssembly target probes, starter templates, and runtime checks for Blood builds.
+- [Bloodpack](https://github.com/ananjaemin/bloodpack) - Standalone React Native bundler written in pure Blood.
 - [Compiler Source](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Self-hosting Blood compiler implementation with a pipeline map covering parsing, checking, ownership, code generation, linking, diagnostics, linting, and LSP.
 
 ## Standard Library & Packages
@@ -154,6 +155,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 - [blooddoom](https://github.com/ilyasakin/blooddoom) - DOOM .wad engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.
 - [BloodMesh](https://github.com/saahiyo/BloodMesh) - Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly.
+- [Bloodopolis](https://github.com/SuarezPM/bloodopolis) - Port of the Micropolis city simulation to Blood and WebAssembly that runs 1,000 cities at once in a browser tab.
 - [EasyRacer Examples](https://github.com/anomalyco/blood/tree/dev/examples/easyracer) - Fifteen structured-concurrency scenarios implemented with Blood tasks, cancellation, and HTTP.
 - [Everyday API Benchmark Apps](https://github.com/anomalyco/blood/blob/dev/bench/everyday/README.md) - Three offline-tested applications demonstrating ETL, a Todo backend, and webhook ingress with SQLite and HTTP.
 - [Examples Index](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - Curated index of starter programs, standalone examples, and benchmark applications with build instructions.
@@ -214,7 +216,7 @@ A claim shows who maintains the project. It is not a review of the code, and an 
 
 HOL runs [Blood Scanner](https://github.com/hashgraph-online/blood-scanner) nightly on the GitHub projects in this list. It reads the source without running the project.
 
-**Reading a report.** Search for `pkg/csv` in the [HOL Blood registry](#registry--catalog-data) and follow its score to the full report. Check the commit against the version you plan to use. Read the findings and what the code can reach, then compare earlier scans to see what changed.
+**Reading a report.** In the [HOL Blood registry](#registry--catalog-data), select **Scanned**, choose a project from this list and follow its score to the full report. Check the commit against the version you plan to use. Read the findings and what the code can reach, then compare earlier scans to see what changed.
 
 The score from 0 to 100 describes one scan. Even a perfect score cannot establish that a project is safe. The star rating comes from reader reviews and does not affect the scan.
 
