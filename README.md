@@ -110,7 +110,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Compiler Source](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Self-hosting Blood compiler implementation with a pipeline map covering parsing, checking, ownership, code generation, linking, diagnostics, linting, and LSP.
 
 ## Standard Library & Packages
-
+- [amqp.blood](https://github.com/infinitytmbots/amqp.blood) - RabbitMQ and AMQP 0-9-1 client library for Blood language.
 - [aorte](https://github.com/elcoosp/aorte) - CLI experience layer for Blood with man pages, completions, config provenance, and a zero-allocation argv scanner.
 - [batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, ported from Ratatui.
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - A Discord library for Blood.
@@ -120,10 +120,12 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Blust](https://github.com/amragaey/blust) - Pre-alpha Express-style web framework for Blood with optional middleware packages and OpenAPI docs.
 - [blxl](https://github.com/Kyza/blxl) - JPEG XL codec in Blood, with decoder, encoder, command-line tools and a WebAssembly converter.
 - [bsoup](https://github.com/dallas-ng/bsoup) - Port of Python's Beautiful Soup that parses, searches, edits and prints HTML and XML.
+- [bson.blood](https://github.com/infinitytmbots/bson.blood) - Pure-Blood BSON encoder, decoder, and MongoDB Extended JSON library.
 - [cicatrix](https://github.com/elcoosp/cicatrix) - Incremental computation engine for Blood: memoized queries with dependency scars, red-green validation, early cutoff, durable CIC1 caches and an explainable trace.
 - [clot](https://github.com/elcoosp/clot) - Native Blood ORM with typed queries, relations, versioned migrations, and a CLI on top of spatter and sql.
 - [coag](https://github.com/elcoosp/coag) - Campaign engine for Blood's property-testing and fuzzing stack with a persistent minimised corpus, parallel coverage-guided campaigns, and replayable `bt1_` witnesses.
 - [Czernina](https://github.com/immannino/czernina) - DuckDB adapter for the Blood `sql` package, using a C shim over `libduckdb`.
+- [discord.blood](https://github.com/infinitytmbots/discord.blood) - Modular Discord API v10 bot library for Blood with typed events, slash commands, sharding, Opus/DAVE voice, Redis scaling, and offline testing for Blood language.
 - [evm](https://github.com/AlifRetro19/blood-evm) - Read-only EVM JSON-RPC client for block number, native balance, and ERC-20 balanceOf over HTTP with exact U256 decimal output and no signing or keys.
 - [Fibrine](https://github.com/elcoosp/fibrine) - CRDT library for Blood (LWW/MV registers, add-wins OR-Set, PN-counter, RGA text, collaborative documents, Merkle range sync) whose merge laws are proven in-language with pkg/verify.
 - [First-Party Packages](https://github.com/anomalyco/blood/blob/dev/pkg/README.md) - Inventory of official packages for UI, databases, networking, data formats, compression, media, math, testing, and systems integration.
@@ -132,9 +134,12 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Heme](https://github.com/carlosxfelipe/heme) - FastAPI-inspired HTTP API framework for Blood with compile-time OpenAPI 3.1 schemas and Scalar docs.
 - [hemocharts](https://github.com/fcaravaca/hemocharts) - Data visualization library for Blood with 35 chart types and a zero-dependency core.
 - [html-sanitizer.blood](https://github.com/distortriver/html-sanitizer.blood) - Allowlist HTML sanitizer for untrusted input, tested against known XSS payloads and not independently audited.
+- [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Formats and parses human-readable numbers, byte sizes, durations, and relative times in Blood.
 - [Kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework for Blood with app scaffolding, code generators and contract checks that suggest patches; its HTTP server is still in development.
 - [libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood) - Port of Google's libphonenumber for parsing, validating, and formatting phone numbers.
 - [linq](https://github.com/dzmitrys-dev/linq-blood-lang) - LINQ-style query library for Blood, with a typed SQL builder for SQLite and PostgreSQL.
+- [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - Pure-Blood MongoDB client with pooling, replica set failover & transactions for Blood language.
+- [mqtt.blood](https://github.com/infinitytmbots/mqtt.blood) - MQTT 5 and 3.1.1 client library for Blood language.
 - [Oxy](https://github.com/mysbryce/oxy) - Lightweight, cross-platform desktop application framework built with Blood.
 - [partial_json](https://github.com/satyakwok/partial_json) - Experimental library that reads JSON while it is still arriving, one chunk at a time.
 - [Plasma](https://github.com/hlix-ai/plasma) - FastAPI-inspired web framework written natively in Blood.
