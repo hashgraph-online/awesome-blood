@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 60,
+  "total": 62,
   "categories": [
     {
       "id": "official",
@@ -18,7 +18,7 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 2
+      "count": 3
     },
     {
       "id": "packages",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 8
+      "count": 9
     },
     {
       "id": "benchmarks",
@@ -191,6 +191,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Bloodpack",
+      "slug": "bloodpack",
+      "url": "https://github.com/ananjaemin/bloodpack",
+      "description": "Standalone React Native bundler written in pure Blood.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ananjaemin",
+        "repo": "bloodpack"
       }
     },
     {
@@ -667,6 +681,20 @@
       "github": {
         "owner": "saahiyo",
         "repo": "BloodMesh"
+      }
+    },
+    {
+      "name": "Bloodopolis",
+      "slug": "bloodopolis",
+      "url": "https://github.com/SuarezPM/bloodopolis",
+      "description": "Port of the Micropolis city simulation to Blood and WebAssembly that runs 1,000 cities at once in a browser tab.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "SuarezPM",
+        "repo": "bloodopolis"
       }
     },
     {
