@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 62,
+  "total": 73,
   "categories": [
     {
       "id": "official",
@@ -13,7 +13,7 @@
     {
       "id": "documentation",
       "title": "Documentation",
-      "count": 5
+      "count": 7
     },
     {
       "id": "toolchain",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 18
+      "count": 25
     },
     {
       "id": "editors",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 10
+      "count": 11
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 9
+      "count": 10
     },
     {
       "id": "benchmarks",
@@ -124,6 +124,20 @@
       }
     },
     {
+      "name": "Bloodhound",
+      "slug": "bloodhound",
+      "url": "https://github.com/dylang/bloodhound",
+      "description": "Syntax highlighting and code explanations for Blood files on GitHub.",
+      "category": "documentation",
+      "section": "Documentation",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "dylang",
+        "repo": "bloodhound"
+      }
+    },
+    {
       "name": "Build Targets",
       "slug": "build-targets",
       "url": "https://github.com/anomalyco/blood/blob/dev/docs/targets.md",
@@ -177,6 +191,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "The Blood Programming Language Guide",
+      "slug": "the-blood-programming-language-guide",
+      "url": "https://github.com/MLgentDev/blood-guide",
+      "description": "Community-maintained web edition of the `blood guide` reference with full-text search, linked chapters, and syntax highlighting.",
+      "category": "documentation",
+      "section": "Documentation",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "MLgentDev",
+        "repo": "blood-guide"
       }
     },
     {
@@ -264,6 +292,20 @@
       }
     },
     {
+      "name": "bloody-impersonate",
+      "slug": "bloody-impersonate",
+      "url": "https://github.com/moxw/bloody-impersonate",
+      "description": "Experimental HTTP client library in pure Blood that reproduces browser TLS and HTTP/2 fingerprints, built on unaudited cryptography.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "moxw",
+        "repo": "bloody-impersonate"
+      }
+    },
+    {
       "name": "bloodywasm",
       "slug": "bloodywasm",
       "url": "https://github.com/ilyasakin/bloodywasm",
@@ -278,6 +320,20 @@
       }
     },
     {
+      "name": "Blust",
+      "slug": "blust",
+      "url": "https://github.com/amragaey/blust",
+      "description": "Pre-alpha Express-style web framework for Blood with optional middleware packages and OpenAPI docs.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "amragaey",
+        "repo": "blust"
+      }
+    },
+    {
       "name": "blxl",
       "slug": "blxl",
       "url": "https://github.com/Kyza/blxl",
@@ -289,6 +345,20 @@
       "github": {
         "owner": "Kyza",
         "repo": "blxl"
+      }
+    },
+    {
+      "name": "coag",
+      "slug": "coag",
+      "url": "https://github.com/elcoosp/coag",
+      "description": "Campaign engine for Blood's property-testing and fuzzing stack with a persistent minimised corpus, parallel coverage-guided campaigns, and replayable `bt1_` witnesses.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "coag"
       }
     },
     {
@@ -320,6 +390,20 @@
       }
     },
     {
+      "name": "Fibrine",
+      "slug": "fibrine",
+      "url": "https://github.com/elcoosp/fibrine",
+      "description": "CRDT library for Blood (LWW/MV registers, add-wins OR-Set, PN-counter, RGA text, collaborative documents, Merkle range sync) whose merge laws are proven in-language with pkg/verify.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "fibrine"
+      }
+    },
+    {
       "name": "First-Party Packages",
       "slug": "first-party-packages",
       "url": "https://github.com/anomalyco/blood/blob/dev/pkg/README.md",
@@ -331,6 +415,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Fletch",
+      "slug": "fletch",
+      "url": "https://github.com/jonathanperis/fletch",
+      "description": "Native 2D/3D game and graphics engine written in Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jonathanperis",
+        "repo": "fletch"
       }
     },
     {
@@ -373,6 +471,20 @@
       "github": {
         "owner": "fcaravaca",
         "repo": "hemocharts"
+      }
+    },
+    {
+      "name": "linq",
+      "slug": "linq",
+      "url": "https://github.com/dzmitrys-dev/linq-blood-lang",
+      "description": "LINQ-style query library for Blood, with a typed SQL builder for SQLite and PostgreSQL.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "dzmitrys-dev",
+        "repo": "linq-blood-lang"
       }
     },
     {
@@ -457,6 +569,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Thrombin",
+      "slug": "thrombin",
+      "url": "https://github.com/elcoosp/thrombin",
+      "description": "Error-handling library for Blood with derive-generated diagnostics, an erased report type, and terminal, JSON and CI renderers.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "thrombin"
       }
     },
     {
@@ -656,6 +782,20 @@
       }
     },
     {
+      "name": "runut",
+      "slug": "runut",
+      "url": "https://github.com/satyakwok/runut",
+      "description": "Finds failed requests in JSON and logfmt logs and groups them by the first problem seen.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "satyakwok",
+        "repo": "runut"
+      }
+    },
+    {
       "name": "blooddoom",
       "slug": "blooddoom",
       "url": "https://github.com/ilyasakin/blooddoom",
@@ -765,6 +905,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Traylit",
+      "slug": "traylit",
+      "url": "https://github.com/PranshuBasak/Traylit",
+      "description": "Windows tray utility written in Blood with tools for images, video, audio, text, and files.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "PranshuBasak",
+        "repo": "Traylit"
       }
     },
     {

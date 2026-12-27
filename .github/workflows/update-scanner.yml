@@ -3,8 +3,8 @@ name: Update the scanner
 # Follows the newest blood-scanner release, so the pin in .github/actions/blood-scanner, and
 # the workflow there that projects can copy, never need an edit by hand.
 #
-#   try    has a read-only token; it checks that GitHub built the new file from the commit it
-#          names, then reads every listed project with it
+#   try    has a read-only token; it checks that GitHub built the new files from the commit they
+#          name, then checks this repository and reads every listed project with them
 #   merge  never sees a project; it opens the pull request and merges it once the repository's
 #          own required check has passed
 
@@ -62,20 +62,33 @@ jobs:
         if: steps.newest.outputs.version != ''
         uses: ./.github/actions/blood-scanner
 
-      - name: GitHub built it from the commit it names
+      - name: Install the list's tools
+        id: tools
+        if: steps.newest.outputs.version != ''
+        uses: ./.github/actions/blood-tools
+
+      - name: GitHub built both from the commit they name
         if: steps.newest.outputs.version != ''
         env:
           COMMIT: ${{ steps.scanner.outputs.commit }}
           GH_TOKEN: ${{ github.token }}
+          PROGRAM: ${{ steps.tools.outputs.program }}
           SCANNER: ${{ steps.scanner.outputs.program }}
         run: |
-          gh attestation verify "$SCANNER" --repo hashgraph-online/blood-scanner --source-digest "$COMMIT" \
-            --signer-workflow hashgraph-online/blood-scanner/.github/workflows/release.yml --deny-self-hosted-runners
+          set -euo pipefail
+          for file in "$SCANNER" "$PROGRAM"; do
+            gh attestation verify "$file" --repo hashgraph-online/blood-scanner --source-digest "$COMMIT" \
+              --signer-workflow hashgraph-online/blood-scanner/.github/workflows/release.yml --deny-self-hosted-runners
+          done
 
-      - name: Build the list's tools
-        id: tools
+      - name: The list and this repository still pass
         if: steps.newest.outputs.version != ''
-        uses: ./.github/actions/blood-tools
+        env:
+          PROGRAM: ${{ steps.tools.outputs.program }}
+        run: |
+          set -euo pipefail
+          "$PROGRAM" catalog check README.md
+          "$PROGRAM" repository check
 
       - name: Every listed project still gets a report
         if: steps.newest.outputs.version != ''
