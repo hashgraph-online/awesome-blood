@@ -168,11 +168,20 @@ test "the comment offers the workflow once and only when it is exact" {
     let said = scan_comment(pull_of([scanned()?], 0), WORKFLOW, RUN)
     assert said.contains("https://github.com/example/one/new/trunk/v2?filename=.github/workflows/blood-scan.yml&value=name%3A%20Blood%20scan%0A")
     assert said.contains("branches%3A%20%5B%22trunk%2Fv2%22%5D%0A") && said.contains(COMMIT)
+    assert said.contains("Add the scanner to your repository (recommended)") && said.contains("optional for listing")
     let has = scanned()?
     has.has_workflow = true
+    // Scanner CI in place is confirmed, so the owner knows the check saw it.
+    let confirmed = scan_comment(pull_of([has], 0), WORKFLOW, RUN)
+    assert confirmed.contains("Scanner CI detected in your repository") && !confirmed.contains("Add the scanner to your repository") && confirmed.contains("Run the scan yourself")
+    // A branch the editor address cannot hold still gets the workflow to copy.
     let unnamed = scanned()?
     unnamed.branch = "a..b"
-    for said in [scan_comment(pull_of([has], 0), WORKFLOW, RUN), scan_comment(pull_of([unnamed], 0), WORKFLOW, RUN), scan_comment(pull_of([scanned()?], 0), "", RUN)] { assert !said.contains("Add the scanner") && said.contains("Run the scan yourself") }
+    let manual = scan_comment(pull_of([unnamed], 0), WORKFLOW, RUN)
+    assert manual.contains("Add the scanner to your repository (recommended)") && manual.contains("Copy the workflow instead") && !manual.contains("/new/")
+    // Without a checked workflow there is nothing safe to offer.
+    let bare = scan_comment(pull_of([scanned()?], 0), "", RUN)
+    assert !bare.contains("Scanner CI") && !bare.contains("Add the scanner") && bare.contains("Run the scan yourself")
     assert checked_workflow(WORKFLOW) == WORKFLOW
     for pair in [(COMMIT, "main"), (" # action-v0.2.4", ""), ("0.2.4", "0.2.4 x"), ("blood-scanner@", "blood-scan@"), ("[main]", "[x]")] {
         assert checked_workflow(std.text.replace(WORKFLOW, pair.0, pair.1)).is_empty()

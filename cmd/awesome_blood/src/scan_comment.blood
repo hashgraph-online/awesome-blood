@@ -112,16 +112,35 @@ priv fn scanner_steps(scanned: Vec<ProjectScan>, workflow: str) -> str {
     for p in scanned { if p.record is .Some(r) { version = r.scanner_version.clone() } }
     let out = "### Run the scan yourself\n\nInstall [`blood-scanner` $version]($INSTALL_PAGE) and run it in a copy of the project:\n\n```bash\n./blood-scanner scan .\n```\n\n"
     out.push("This list scans the default branch of a project. Push your fixes there. Open pull requests are scanned again each day, and this comment is updated.\n\n")
+    if workflow.is_empty() { return out }
+    // A project gets the one-click link only with a branch the editor address can hold;
+    // the rest still get the workflow to copy, so nobody is left without a way in.
     let links: Vec<str> = []
+    let copy_only: u64 = 0
+    let covered: u64 = 0
     for p in scanned {
-        if p.has_workflow || !is_git_ref(p.branch) || workflow.is_empty() || links.len() == MAX_LINKS { continue }
-        links.push("- [Add the scanner to `${p.target.owner}/${p.target.repo}`](${add_link(p, workflow)})\n")
+        if p.has_workflow { covered += 1; continue }
+        if is_git_ref(p.branch) && links.len() < MAX_LINKS {
+            links.push("- [Add the scanner to `${p.target.owner}/${p.target.repo}`](${add_link(p, workflow)})\n")
+        } else {
+            copy_only += 1
+        }
     }
-    if links.is_empty() { return out }
-    out.push("### Add the scanner to your repository (optional)\n\nIt runs the same checks on your own pull requests. It needs no secret and can only read the repository.\n\n")
+    if links.is_empty() && copy_only == 0 {
+        if covered > 0 {
+            out.push("### 🛡️ Scanner CI\n\n✅ Scanner CI detected in your repository. Thanks for keeping it continuously checked.\n\n")
+        }
+        return out
+    }
+    out.push("### 🛡️ Add the scanner to your repository (recommended)\n\nRun the same pinned checks on every push, so a falling score shows in your own pull requests before reviewers see it.\n\n")
+    out.push("- ⚡ **Fixes verified faster.** Your CI checks each change before the list re-scans it.\n")
+    out.push("- 🔒 **Locked down.** `contents: read` only, no secrets, credentials not persisted, every action pinned to a commit SHA.\n\n")
     for l in links { out.push(l) }
-    out.push("\nThe link opens GitHub's editor with `$WORKFLOW_PATH` filled in. Nothing changes until you review the file and commit it. A listing does not need it.\n\n")
+    if !links.is_empty() {
+        out.push("\nThe link opens GitHub's editor with `$WORKFLOW_PATH` filled in. Nothing changes until you review the file and commit it.\n\n")
+    }
     out.push("<details>\n<summary>Copy the workflow instead</summary>\n\n```yaml\n${std.text.trim(workflow)}\n```\n\nChange `main` if your default branch has another name.\n\n</details>\n\n")
+    out.push("<sub>Scanner CI is optional for listing. The list's own scan is what reviewers see.</sub>\n\n")
     out
 }
 
