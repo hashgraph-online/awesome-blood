@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 78,
+  "total": 82,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 27
+      "count": 31
     },
     {
       "id": "editors",
@@ -362,6 +362,34 @@
       }
     },
     {
+      "name": "cicatrix",
+      "slug": "cicatrix",
+      "url": "https://github.com/elcoosp/cicatrix",
+      "description": "Incremental computation engine for Blood: memoized queries with dependency scars, red-green validation, early cutoff, durable CIC1 caches and an explainable trace.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "cicatrix"
+      }
+    },
+    {
+      "name": "clot",
+      "slug": "clot",
+      "url": "https://github.com/elcoosp/clot",
+      "description": "Native Blood ORM with typed queries, relations, versioned migrations, and a CLI on top of spatter and sql.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "clot"
+      }
+    },
+    {
       "name": "coag",
       "slug": "coag",
       "url": "https://github.com/elcoosp/coag",
@@ -516,6 +544,20 @@
       }
     },
     {
+      "name": "Oxy",
+      "slug": "oxy",
+      "url": "https://github.com/mysbryce/oxy",
+      "description": "Lightweight, cross-platform desktop application framework built with Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mysbryce",
+        "repo": "oxy"
+      }
+    },
+    {
       "name": "partial_json",
       "slug": "partial-json",
       "url": "https://github.com/satyakwok/partial_json",
@@ -611,6 +653,20 @@
       "github": {
         "owner": "elcoosp",
         "repo": "thrombin"
+      }
+    },
+    {
+      "name": "trabecule",
+      "slug": "trabecule",
+      "url": "https://github.com/elcoosp/trabecule",
+      "description": "Reference approximate-nearest-neighbour index library for Blood: HNSW, IVF, product quantization, OPQ and snapshot storage.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "trabecule"
       }
     },
     {
