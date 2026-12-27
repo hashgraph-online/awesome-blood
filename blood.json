@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 62,
+  "total": 64,
   "categories": [
     {
       "id": "official",
@@ -13,7 +13,7 @@
     {
       "id": "documentation",
       "title": "Documentation",
-      "count": 5
+      "count": 6
     },
     {
       "id": "toolchain",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 9
+      "count": 10
     },
     {
       "id": "benchmarks",
@@ -121,6 +121,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Bloodhound",
+      "slug": "bloodhound",
+      "url": "https://github.com/dylang/bloodhound",
+      "description": "Syntax highlighting and code explanations for Blood files on GitHub.",
+      "category": "documentation",
+      "section": "Documentation",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "dylang",
+        "repo": "bloodhound"
       }
     },
     {
@@ -765,6 +779,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Traylit",
+      "slug": "traylit",
+      "url": "https://github.com/PranshuBasak/Traylit",
+      "description": "Windows tray utility written in Blood with tools for images, video, audio, text, and files.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "PranshuBasak",
+        "repo": "Traylit"
       }
     },
     {
