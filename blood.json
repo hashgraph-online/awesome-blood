@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 94,
+  "total": 100,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 41
+      "count": 42
     },
     {
       "id": "editors",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 16
+      "count": 19
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 10
+      "count": 12
     },
     {
       "id": "benchmarks",
@@ -740,6 +740,20 @@
       }
     },
     {
+      "name": "Sanguicord",
+      "slug": "sanguicord",
+      "url": "https://github.com/orkuhh/sanguicord",
+      "description": "Modular Discord API v10 library for Blood with typed events, native transport, and interactive offline docs.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "orkuhh",
+        "repo": "sanguicord"
+      }
+    },
+    {
       "name": "Spatter",
       "slug": "spatter",
       "url": "https://github.com/rvcas/spatter",
@@ -936,6 +950,20 @@
       }
     },
     {
+      "name": "biopsy",
+      "slug": "biopsy",
+      "url": "https://github.com/AhmetSIRIM/biopsy",
+      "description": "Inspector for Android APK files with the commands and output of Google's apkanalyzer.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "AhmetSIRIM",
+        "repo": "biopsy"
+      }
+    },
+    {
       "name": "bjq",
       "slug": "bjq",
       "url": "https://github.com/anomalyco/blood/blob/dev/apps/bjq/README.md",
@@ -1062,6 +1090,20 @@
       }
     },
     {
+      "name": "hematoma",
+      "slug": "hematoma",
+      "url": "https://github.com/AhmetSIRIM/hematoma",
+      "description": "Finds memory leaks in Android heap dumps.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "AhmetSIRIM",
+        "repo": "hematoma"
+      }
+    },
+    {
       "name": "Iceblood",
       "slug": "iceblood",
       "url": "https://github.com/nicosuave/iceblood",
@@ -1090,6 +1132,34 @@
       }
     },
     {
+      "name": "tahlil",
+      "slug": "tahlil",
+      "url": "https://github.com/AhmetSIRIM/tahlil",
+      "description": "Checks the Blood version and the locked packages of a project against advisories published on GitHub, and shows what the packages may do.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "AhmetSIRIM",
+        "repo": "tahlil"
+      }
+    },
+    {
+      "name": "Bleedr",
+      "slug": "bleedr",
+      "url": "https://github.com/Dukko/bleedr",
+      "description": "Bleedr — Tinder-swipe RSS reader built in Blood Native for Miniflux, Karakeep, and an AI-agent reading taste MCP server.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Dukko",
+        "repo": "bleedr"
+      }
+    },
+    {
       "name": "blooddoom",
       "slug": "blooddoom",
       "url": "https://github.com/ilyasakin/blooddoom",
@@ -1101,6 +1171,20 @@
       "github": {
         "owner": "ilyasakin",
         "repo": "blooddoom"
+      }
+    },
+    {
+      "name": "Bloodify",
+      "slug": "bloodify",
+      "url": "https://github.com/caionunespn/bloodify",
+      "description": "Music app written in Blood with Blood Native, next to the same app in React Native and measurements of both on one Android phone.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "caionunespn",
+        "repo": "bloodify"
       }
     },
     {
