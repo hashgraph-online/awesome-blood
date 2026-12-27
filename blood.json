@@ -617,7 +617,7 @@
       "name": "Kardio",
       "slug": "kardio",
       "url": "https://github.com/dzmitrys-dev/kardio",
-      "description": "Pre-alpha web framework for Blood with app scaffolding, code generators and contract checks that suggest patches; its HTTP server is still in development.",
+      "description": "Pre-alpha web framework for Blood with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.",
       "category": "packages",
       "section": "Standard Library & Packages",
       "origin": "community",
