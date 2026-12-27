@@ -96,6 +96,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 - [Blood Guides](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md) - Index of the offline `blood guide` reference cards covering syntax, ownership, effects, packages, testing, UI, performance, FFI, and style.
 - [Blood Skills](https://github.com/build-on-blood/blood-skills) - Coding-agent skills from Build on Blood for writing, gating, and verifying Blood projects.
+- [Bloodhound](https://github.com/dylang/bloodhound) - Syntax highlighting and code explanations for Blood files on GitHub.
 - [Build Targets](https://github.com/anomalyco/blood/blob/dev/docs/targets.md) - Supported compilation targets, output kinds, platform prerequisites, and experimental target status.
 - [Effects Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/effects.md) - How `needs`, `fails`, `provide`, services, and layers make side effects explicit and tests deterministic.
 - [Ownership Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/ownership.md) - Blood's lifetime-free ownership model, borrowing modes, linear types, views, and cloning rules.
@@ -161,6 +162,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Examples Index](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - Curated index of starter programs, standalone examples, and benchmark applications with build instructions.
 - [Muoi](https://github.com/louishuyng/muoi) - Open-source keyboard launcher for macOS written in Blood, a small Raycast alternative for apps, files, clipboard, notes and extensions.
 - [Starter Examples](https://github.com/anomalyco/blood/tree/dev/skills/blood/examples) - Checked small programs covering output, CLI parsing, I/O, maps, sorting, typed failures, derives, structs, and generics.
+- [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray utility written in Blood with tools for images, video, audio, text, and files.
 - [Vein](https://github.com/goamaan/Vein) - Native macOS file manager written in Blood with split panes, visual disk usage maps and undo history that survives a restart.
 
 ## Benchmarks & Verification
