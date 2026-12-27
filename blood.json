@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 72,
+  "total": 73,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 24
+      "count": 25
     },
     {
       "id": "editors",
@@ -569,6 +569,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Thrombin",
+      "slug": "thrombin",
+      "url": "https://github.com/elcoosp/thrombin",
+      "description": "Error-handling library for Blood with derive-generated diagnostics, an erased report type, and terminal, JSON and CI renderers.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "thrombin"
       }
     },
     {
