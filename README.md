@@ -162,6 +162,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 ## Benchmarks & Verification
 
+- [Awesome Blood Verified](https://awesome-blood.pages.dev/) - Community CI compatibility matrix running blood check against public Blood repositories on the latest official Linux x86_64 release, with captured diagnostics and open JSON data.
 - [Blood Benchmarks](https://github.com/anomalyco/blood-benchmarks) - Standalone reproducible benchmark repository comparing Blood with Rust, C, C++, Go, Zig, and Rattle, including losses and noise disclosures.
 - [Verification Library](https://github.com/anomalyco/blood/blob/dev/pkg/verify/README.md) - Pure Blood property-based, differential, simulation, model-checking, conformance, refinement, liveness, and concurrency exploration engines.
 - [WebAssembly Benchmarks](https://github.com/anomalyco/blood/blob/dev/bench/wasm/README.md) - Six-workload Blood-versus-Rust freestanding wasm comparison with parity checks, anti-cheat gates, and size accounting.
