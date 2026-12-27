@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 78,
+  "total": 80,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 27
+      "count": 29
     },
     {
       "id": "editors",
@@ -362,6 +362,20 @@
       }
     },
     {
+      "name": "cicatrix",
+      "slug": "cicatrix",
+      "url": "https://github.com/elcoosp/cicatrix",
+      "description": "Incremental computation engine for Blood: memoized queries with dependency scars, red-green validation, early cutoff, durable CIC1 caches and an explainable trace.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "cicatrix"
+      }
+    },
+    {
       "name": "coag",
       "slug": "coag",
       "url": "https://github.com/elcoosp/coag",
@@ -611,6 +625,20 @@
       "github": {
         "owner": "elcoosp",
         "repo": "thrombin"
+      }
+    },
+    {
+      "name": "trabecule",
+      "slug": "trabecule",
+      "url": "https://github.com/elcoosp/trabecule",
+      "description": "Reference approximate-nearest-neighbour index library for Blood: HNSW, IVF, product quantization, OPQ and snapshot storage.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "trabecule"
       }
     },
     {
