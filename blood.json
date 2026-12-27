@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 73,
+  "total": 74,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 25
+      "count": 26
     },
     {
       "id": "editors",
@@ -247,6 +247,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "aorte",
+      "slug": "aorte",
+      "url": "https://github.com/elcoosp/aorte",
+      "description": "CLI experience layer for Blood with man pages, completions, config provenance, and a zero-allocation argv scanner.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "aorte"
       }
     },
     {
