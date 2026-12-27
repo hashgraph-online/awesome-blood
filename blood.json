@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 78,
+  "total": 79,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 27
+      "count": 28
     },
     {
       "id": "editors",
@@ -359,6 +359,20 @@
       "github": {
         "owner": "Kyza",
         "repo": "blxl"
+      }
+    },
+    {
+      "name": "cicatrix",
+      "slug": "cicatrix",
+      "url": "https://github.com/elcoosp/cicatrix",
+      "description": "Incremental computation engine for Blood: memoized queries with dependency scars, red-green validation, early cutoff, durable CIC1 caches and an explainable trace.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "cicatrix"
       }
     },
     {
