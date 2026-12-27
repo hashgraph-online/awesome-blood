@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 73,
+  "total": 88,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 25
+      "count": 35
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 11
+      "count": 16
     },
     {
       "id": "examples",
@@ -250,6 +250,20 @@
       }
     },
     {
+      "name": "aorte",
+      "slug": "aorte",
+      "url": "https://github.com/elcoosp/aorte",
+      "description": "CLI experience layer for Blood with man pages, completions, config provenance, and a zero-allocation argv scanner.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "aorte"
+      }
+    },
+    {
       "name": "batatui",
       "slug": "batatui",
       "url": "https://github.com/orhun/batatui",
@@ -345,6 +359,48 @@
       "github": {
         "owner": "Kyza",
         "repo": "blxl"
+      }
+    },
+    {
+      "name": "bsoup",
+      "slug": "bsoup",
+      "url": "https://github.com/dallas-ng/bsoup",
+      "description": "Port of Python's Beautiful Soup that parses, searches, edits and prints HTML and XML.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "dallas-ng",
+        "repo": "bsoup"
+      }
+    },
+    {
+      "name": "cicatrix",
+      "slug": "cicatrix",
+      "url": "https://github.com/elcoosp/cicatrix",
+      "description": "Incremental computation engine for Blood: memoized queries with dependency scars, red-green validation, early cutoff, durable CIC1 caches and an explainable trace.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "cicatrix"
+      }
+    },
+    {
+      "name": "clot",
+      "slug": "clot",
+      "url": "https://github.com/elcoosp/clot",
+      "description": "Native Blood ORM with typed queries, relations, versioned migrations, and a CLI on top of spatter and sql.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "clot"
       }
     },
     {
@@ -474,6 +530,48 @@
       }
     },
     {
+      "name": "html-sanitizer.blood",
+      "slug": "html-sanitizer-blood",
+      "url": "https://github.com/distortriver/html-sanitizer.blood",
+      "description": "Allowlist HTML sanitizer for untrusted input, tested against known XSS payloads and not independently audited.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "distortriver",
+        "repo": "html-sanitizer.blood"
+      }
+    },
+    {
+      "name": "Kardio",
+      "slug": "kardio",
+      "url": "https://github.com/dzmitrys-dev/kardio",
+      "description": "Pre-alpha web framework for Blood with app scaffolding, code generators and contract checks that suggest patches; its HTTP server is still in development.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "dzmitrys-dev",
+        "repo": "kardio"
+      }
+    },
+    {
+      "name": "libphonenumber.blood",
+      "slug": "libphonenumber-blood",
+      "url": "https://github.com/distortriver/libphonenumber.blood",
+      "description": "Port of Google's libphonenumber for parsing, validating, and formatting phone numbers.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "distortriver",
+        "repo": "libphonenumber.blood"
+      }
+    },
+    {
       "name": "linq",
       "slug": "linq",
       "url": "https://github.com/dzmitrys-dev/linq-blood-lang",
@@ -485,6 +583,20 @@
       "github": {
         "owner": "dzmitrys-dev",
         "repo": "linq-blood-lang"
+      }
+    },
+    {
+      "name": "Oxy",
+      "slug": "oxy",
+      "url": "https://github.com/mysbryce/oxy",
+      "description": "Lightweight, cross-platform desktop application framework built with Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mysbryce",
+        "repo": "oxy"
       }
     },
     {
@@ -572,6 +684,20 @@
       }
     },
     {
+      "name": "telegram-bot.blood",
+      "slug": "telegram-bot-blood",
+      "url": "https://github.com/distortriver/telegram-bot.blood",
+      "description": "Telegram Bot API client generated from the official API description, on Blood's unaudited TLS.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "distortriver",
+        "repo": "telegram-bot.blood"
+      }
+    },
+    {
       "name": "Thrombin",
       "slug": "thrombin",
       "url": "https://github.com/elcoosp/thrombin",
@@ -583,6 +709,20 @@
       "github": {
         "owner": "elcoosp",
         "repo": "thrombin"
+      }
+    },
+    {
+      "name": "trabecule",
+      "slug": "trabecule",
+      "url": "https://github.com/elcoosp/trabecule",
+      "description": "Reference approximate-nearest-neighbour index library for Blood: HNSW, IVF, product quantization, OPQ and snapshot storage.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "trabecule"
       }
     },
     {
@@ -667,6 +807,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "bdupes",
+      "slug": "bdupes",
+      "url": "https://github.com/gonzalogjuka/bdupes",
+      "description": "Read-only finder of files with the same content on Windows, with a ready-made executable and build steps.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "gonzalogjuka",
+        "repo": "bdupes"
       }
     },
     {
@@ -779,6 +933,62 @@
       "github": {
         "owner": "sn41lz",
         "repo": "bpdf"
+      }
+    },
+    {
+      "name": "bport",
+      "slug": "bport",
+      "url": "https://github.com/gonzalogjuka/bport",
+      "description": "Shows which program is using a port on Windows and closes it after asking, with a ready-made executable and build steps.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "gonzalogjuka",
+        "repo": "bport"
+      }
+    },
+    {
+      "name": "bshrink",
+      "slug": "bshrink",
+      "url": "https://github.com/gonzalogjuka/bshrink",
+      "description": "Makes a folder of JPEG photos take less space on Windows without changing the originals, with a ready-made executable and build steps.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "gonzalogjuka",
+        "repo": "bshrink"
+      }
+    },
+    {
+      "name": "bwho",
+      "slug": "bwho",
+      "url": "https://github.com/gonzalogjuka/bwho",
+      "description": "Shows which program is using a file or folder on Windows and closes it after asking, with a ready-made executable and build steps.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "gonzalogjuka",
+        "repo": "bwho"
+      }
+    },
+    {
+      "name": "Iceblood",
+      "slug": "iceblood",
+      "url": "https://github.com/nicosuave/iceblood",
+      "description": "Analytical SQL query engine for Apache Iceberg tables on object storage, written in Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nicosuave",
+        "repo": "iceblood"
       }
     },
     {
