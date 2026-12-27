@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 64,
+  "total": 65,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 18
+      "count": 19
     },
     {
       "id": "editors",
@@ -275,6 +275,20 @@
       "github": {
         "owner": "hlix-ai",
         "repo": "bloody-agents"
+      }
+    },
+    {
+      "name": "bloody-impersonate",
+      "slug": "bloody-impersonate",
+      "url": "https://github.com/moxw/bloody-impersonate",
+      "description": "Experimental HTTP client library in pure Blood that reproduces browser TLS and HTTP/2 fingerprints, built on unaudited cryptography.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "moxw",
+        "repo": "bloody-impersonate"
       }
     },
     {
