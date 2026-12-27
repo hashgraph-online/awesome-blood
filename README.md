@@ -95,6 +95,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 ## Documentation
 
 - [Blood Guides](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md) - Index of the offline `blood guide` reference cards covering syntax, ownership, effects, packages, testing, UI, performance, FFI, and style.
+- [Blood Skills](https://github.com/build-on-blood/blood-skills) - Coding-agent skills from Build on Blood for writing, gating, and verifying Blood projects.
 - [Build Targets](https://github.com/anomalyco/blood/blob/dev/docs/targets.md) - Supported compilation targets, output kinds, platform prerequisites, and experimental target status.
 - [Effects Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/effects.md) - How `needs`, `fails`, `provide`, services, and layers make side effects explicit and tests deterministic.
 - [Ownership Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/ownership.md) - Blood's lifetime-free ownership model, borrowing modes, linear types, views, and cloning rules.
@@ -103,11 +104,14 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 ## Compiler & Toolchain
 
 - [Blood Coding-Agent Skill](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - Official agent instructions and checked examples for writing, testing, and shipping Blood code.
+- [Blood Factory](https://github.com/build-on-blood/blood-factory) - Build on Blood pipeline that turns declarative capability specs into compile-gated, byte-reproducible, tested Blood artifacts.
+- [Blood Wasm](https://github.com/build-on-blood/blood-wasm) - WebAssembly target probes, starter templates, and runtime checks for Blood builds.
 - [Compiler Source](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Self-hosting Blood compiler implementation with a pipeline map covering parsing, checking, ownership, code generation, linking, diagnostics, linting, and LSP.
 
 ## Standard Library & Packages
 
 - [batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, ported from Ratatui.
+- [Blood Cages](https://github.com/build-on-blood/blood-cages) - Drop-in `caps: []` security and policy cages for Blood, compiled as C ABI shared libraries for host languages.
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - A Discord library for Blood.
 - [bloody-agents](https://github.com/hlix-ai/bloody-agents) - Blood-native framework for durable agents, workflows, and graphs that runs the same code natively and on Cloudflare Workers, Vercel, Netlify, and Deno.
 - [bloodywasm](https://github.com/ilyasakin/bloodywasm) - Blood WebAssembly 1.0 and WASI Preview 1 runtime with native CLI, C ABI, and zero-import Wasm-in-Wasm build.
@@ -144,6 +148,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bloodkit](https://github.com/ilyasakin/bloodkit) - Virtual Bash shell and in-memory VFS in pure Blood with a native CLI, C ABI, and zero-import WebAssembly build.
 - [bloodreq](https://github.com/sn41lz/bloodreq) - Native HTTP/REST/GraphQL client, .http and Postman v2.1 collection runner, concurrent load tester, and embedded local Web UI written in Blood.
 - [bpdf](https://github.com/sn41lz/bpdf) - Zero-dependency PDF-to-Markdown, plain-text, metadata, full-text search CLI and MCP server written in Blood.
+- [LeakCheck](https://github.com/build-on-blood/bloodline) - Bloodline tool written in Blood that scans a document for secrets before it goes out and reports line, kind, and column without printing the secret.
 
 ## Examples & Demos
 
@@ -158,7 +163,9 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 ## Benchmarks & Verification
 
+- [Blood Bench](https://github.com/build-on-blood/blood-bench) - Reproducible, hardware-tagged benchmark harness for Blood that requires byte-identical output across implementations before reporting timings.
 - [Blood Benchmarks](https://github.com/anomalyco/blood-benchmarks) - Standalone reproducible benchmark repository comparing Blood with Rust, C, C++, Go, Zig, and Rattle, including losses and noise disclosures.
+- [guardian-tools](https://github.com/build-on-blood/guardian-tools) - Testing tools for safety guardians and saved state, including a Blood sensor-feed fault-rule simulator and a settings-save stress bench.
 - [Verification Library](https://github.com/anomalyco/blood/blob/dev/pkg/verify/README.md) - Pure Blood property-based, differential, simulation, model-checking, conformance, refinement, liveness, and concurrency exploration engines.
 - [WebAssembly Benchmarks](https://github.com/anomalyco/blood/blob/dev/bench/wasm/README.md) - Six-workload Blood-versus-Rust freestanding wasm comparison with parity checks, anti-cheat gates, and size accounting.
 
@@ -171,6 +178,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 ## Articles & Media
 
 - [Ratcast Interview](https://ratcast.fm/episodes/kit-langton) - Kit Langton discusses Blood's design, agent-assisted development workflow, and content-addressed compiler ideas.
+- [State of Blood](https://github.com/build-on-blood/state-of-blood) - Weekly dispatch of the Blood ecosystem from Build on Blood, covering new builds, verified numbers, seals, and listings.
 - [Sulat Hands-On Report](https://news.sulat.com/2026/12/11/blood-language/) - Independent hands-on report covering bgrep behavior, output parity, and early tool performance.
 - [TechMeasured Blood 0.0.19 Overview](https://techmeasured.com/repos/anomaly-blood-language-0-0-19-compiler-source-pre-alpha-what-it-does-limits) - Independent sourced overview of the first public pre-alpha release, performance claims, provenance caveats, and stated limits.
 - [Ziverge Agentic Languages Analysis](https://ziverge.com/blog/does-your-coding-agent-need-its-own-programming-language/) - Independent analysis of Blood and other agent-oriented languages, written before the compiler source release and useful for design context rather than current API details.
