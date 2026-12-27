@@ -52,7 +52,7 @@ Choose the most specific one. Do not add a section.
 
 Entries are alphabetical by name in each section, ignoring upper and lower case.
 
-With Blood 0.0.23 installed you can run the checks:
+With Blood 0.0.25 installed you can run the checks:
 
 ```bash
 blood pkg fetch

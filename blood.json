@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 46,
+  "total": 62,
   "categories": [
     {
       "id": "official",
@@ -18,12 +18,12 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 2
+      "count": 3
     },
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 8
+      "count": 18
     },
     {
       "id": "editors",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 8
+      "count": 10
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 6
+      "count": 9
     },
     {
       "id": "benchmarks",
@@ -194,6 +194,20 @@
       }
     },
     {
+      "name": "Bloodpack",
+      "slug": "bloodpack",
+      "url": "https://github.com/ananjaemin/bloodpack",
+      "description": "Standalone React Native bundler written in pure Blood.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ananjaemin",
+        "repo": "bloodpack"
+      }
+    },
+    {
       "name": "Compiler Source",
       "slug": "compiler-source",
       "url": "https://github.com/anomalyco/blood/blob/dev/compiler/README.md",
@@ -222,6 +236,48 @@
       }
     },
     {
+      "name": "Bloodcord",
+      "slug": "bloodcord",
+      "url": "https://github.com/Logan9312/Bloodcord",
+      "description": "A Discord library for Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Logan9312",
+        "repo": "Bloodcord"
+      }
+    },
+    {
+      "name": "bloody-agents",
+      "slug": "bloody-agents",
+      "url": "https://github.com/hlix-ai/bloody-agents",
+      "description": "Blood-native framework for durable agents, workflows, and graphs that runs the same code natively and on Cloudflare Workers, Vercel, Netlify, and Deno.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "hlix-ai",
+        "repo": "bloody-agents"
+      }
+    },
+    {
+      "name": "bloodywasm",
+      "slug": "bloodywasm",
+      "url": "https://github.com/ilyasakin/bloodywasm",
+      "description": "Blood WebAssembly 1.0 and WASI Preview 1 runtime with native CLI, C ABI, and zero-import Wasm-in-Wasm build.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ilyasakin",
+        "repo": "bloodywasm"
+      }
+    },
+    {
       "name": "blxl",
       "slug": "blxl",
       "url": "https://github.com/Kyza/blxl",
@@ -236,6 +292,34 @@
       }
     },
     {
+      "name": "Czernina",
+      "slug": "czernina",
+      "url": "https://github.com/immannino/czernina",
+      "description": "DuckDB adapter for the Blood `sql` package, using a C shim over `libduckdb`.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "immannino",
+        "repo": "czernina"
+      }
+    },
+    {
+      "name": "evm",
+      "slug": "evm",
+      "url": "https://github.com/AlifRetro19/blood-evm",
+      "description": "Read-only EVM JSON-RPC client for block number, native balance, and ERC-20 balanceOf over HTTP with exact U256 decimal output and no signing or keys.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "AlifRetro19",
+        "repo": "blood-evm"
+      }
+    },
+    {
       "name": "First-Party Packages",
       "slug": "first-party-packages",
       "url": "https://github.com/anomalyco/blood/blob/dev/pkg/README.md",
@@ -247,6 +331,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "graphql-blood",
+      "slug": "graphql-blood",
+      "url": "https://github.com/bl42/graphql-blood",
+      "description": "Experimental GraphQL server library for Blood with typed resolvers, DataLoader batching, and HTTP routing.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "bl42",
+        "repo": "graphql-blood"
       }
     },
     {
@@ -275,6 +373,62 @@
       "github": {
         "owner": "fcaravaca",
         "repo": "hemocharts"
+      }
+    },
+    {
+      "name": "partial_json",
+      "slug": "partial-json",
+      "url": "https://github.com/satyakwok/partial_json",
+      "description": "Experimental library that reads JSON while it is still arriving, one chunk at a time.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "satyakwok",
+        "repo": "partial_json"
+      }
+    },
+    {
+      "name": "Plasma",
+      "slug": "plasma",
+      "url": "https://github.com/hlix-ai/plasma",
+      "description": "FastAPI-inspired web framework written natively in Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "hlix-ai",
+        "repo": "plasma"
+      }
+    },
+    {
+      "name": "procnet",
+      "slug": "procnet",
+      "url": "https://github.com/ebastos/blood-procnet",
+      "description": "Process and TCP socket introspection for macOS (libproc) and Linux (/proc), in the spirit of gopsutil.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ebastos",
+        "repo": "blood-procnet"
+      }
+    },
+    {
+      "name": "progress_bar",
+      "slug": "progress-bar",
+      "url": "https://github.com/satyakwok/progress_bar",
+      "description": "Experimental library for progress bars and spinners in the terminal.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "satyakwok",
+        "repo": "progress_bar"
       }
     },
     {
@@ -446,6 +600,34 @@
       }
     },
     {
+      "name": "bloodfetch",
+      "slug": "bloodfetch",
+      "url": "https://github.com/mortezaom/bloodfetch",
+      "description": "System information tool for Windows, macOS, and Linux that prints OS, hardware, and disk details beside the system's logo, with install scripts and build steps.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mortezaom",
+        "repo": "bloodfetch"
+      }
+    },
+    {
+      "name": "bloodkit",
+      "slug": "bloodkit",
+      "url": "https://github.com/ilyasakin/bloodkit",
+      "description": "Virtual Bash shell and in-memory VFS in pure Blood with a native CLI, C ABI, and zero-import WebAssembly build.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ilyasakin",
+        "repo": "bloodkit"
+      }
+    },
+    {
       "name": "bloodreq",
       "slug": "bloodreq",
       "url": "https://github.com/sn41lz/bloodreq",
@@ -474,6 +656,20 @@
       }
     },
     {
+      "name": "blooddoom",
+      "slug": "blooddoom",
+      "url": "https://github.com/ilyasakin/blooddoom",
+      "description": "DOOM .wad engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ilyasakin",
+        "repo": "blooddoom"
+      }
+    },
+    {
       "name": "BloodMesh",
       "slug": "bloodmesh",
       "url": "https://github.com/saahiyo/BloodMesh",
@@ -485,6 +681,20 @@
       "github": {
         "owner": "saahiyo",
         "repo": "BloodMesh"
+      }
+    },
+    {
+      "name": "Bloodopolis",
+      "slug": "bloodopolis",
+      "url": "https://github.com/SuarezPM/bloodopolis",
+      "description": "Port of the Micropolis city simulation to Blood and WebAssembly that runs 1,000 cities at once in a browser tab.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "SuarezPM",
+        "repo": "bloodopolis"
       }
     },
     {
@@ -555,6 +765,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Vein",
+      "slug": "vein",
+      "url": "https://github.com/goamaan/Vein",
+      "description": "Native macOS file manager written in Blood with split panes, visual disk usage maps and undo history that survives a restart.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "goamaan",
+        "repo": "Vein"
       }
     },
     {

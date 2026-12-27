@@ -115,7 +115,7 @@ A third status, `Blood Contribution Scan`, reports a [scan](https://github.com/h
 
 ## Offline validation
 
-The tools for this list are written in [Blood](https://github.com/anomalyco/blood). Install Blood 0.0.23, then build them once:
+The tools for this list are written in [Blood](https://github.com/anomalyco/blood). Install Blood 0.0.25, then build them once:
 
 ```bash
 blood pkg fetch
