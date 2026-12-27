@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 65,
+  "total": 68,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 19
+      "count": 22
     },
     {
       "id": "editors",
@@ -306,6 +306,20 @@
       }
     },
     {
+      "name": "Blust",
+      "slug": "blust",
+      "url": "https://github.com/amragaey/blust",
+      "description": "Pre-alpha Express-style web framework for Blood with optional middleware packages and OpenAPI docs.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "amragaey",
+        "repo": "blust"
+      }
+    },
+    {
       "name": "blxl",
       "slug": "blxl",
       "url": "https://github.com/Kyza/blxl",
@@ -348,6 +362,20 @@
       }
     },
     {
+      "name": "Fibrine",
+      "slug": "fibrine",
+      "url": "https://github.com/elcoosp/fibrine",
+      "description": "CRDT library for Blood (LWW/MV registers, add-wins OR-Set, PN-counter, RGA text, collaborative documents, Merkle range sync) whose merge laws are proven in-language with pkg/verify.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "fibrine"
+      }
+    },
+    {
       "name": "First-Party Packages",
       "slug": "first-party-packages",
       "url": "https://github.com/anomalyco/blood/blob/dev/pkg/README.md",
@@ -359,6 +387,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Fletch",
+      "slug": "fletch",
+      "url": "https://github.com/jonathanperis/fletch",
+      "description": "Native 2D/3D game and graphics engine written in Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jonathanperis",
+        "repo": "fletch"
       }
     },
     {
