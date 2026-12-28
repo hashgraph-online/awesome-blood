@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 141,
+  "total": 142,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 55
+      "count": 56
     },
     {
       "id": "editors",
@@ -891,6 +891,20 @@
       "github": {
         "owner": "caionunespn",
         "repo": "rubro"
+      }
+    },
+    {
+      "name": "SANG",
+      "slug": "sang",
+      "url": "https://github.com/96Ems/SANG",
+      "description": "Game engine library for 2.5D and 3D games written in Blood, with deterministic fixed-timestep simulation, glTF loading and GPU rendering.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "96Ems",
+        "repo": "SANG"
       }
     },
     {
