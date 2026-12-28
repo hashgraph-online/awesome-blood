@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 143,
+  "total": 147,
   "categories": [
     {
       "id": "official",
@@ -18,12 +18,12 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 4
+      "count": 5
     },
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 56
+      "count": 57
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 37
+      "count": 39
     },
     {
       "id": "examples",
@@ -222,6 +222,20 @@
       }
     },
     {
+      "name": "blood-esp",
+      "slug": "blood-esp",
+      "url": "https://github.com/nskier/blood-esp",
+      "description": "Bare-metal ESP32-C6 (RV32IMAC) toolchain, peripheral access crate, HAL, Wi-Fi/TCP stack, and hardware benchmarks for stock Blood without ESP-IDF or FreeRTOS.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nskier",
+        "repo": "blood-esp"
+      }
+    },
+    {
       "name": "blood-preflight",
       "slug": "blood-preflight",
       "url": "https://github.com/lestercrafton/blood-preflight",
@@ -317,6 +331,20 @@
       "github": {
         "owner": "erkamyaman",
         "repo": "blood-native"
+      }
+    },
+    {
+      "name": "blood-gtk",
+      "slug": "blood-gtk",
+      "url": "https://github.com/nskier/blood-gtk",
+      "description": "GTK4 and Libadwaita bindings, pure-Blood GIR/.ui code generator, and Elm-style declarative UI library for Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nskier",
+        "repo": "blood-gtk"
       }
     },
     {
@@ -1398,6 +1426,20 @@
       }
     },
     {
+      "name": "bpcap",
+      "slug": "bpcap",
+      "url": "https://github.com/sn41lz/bpcap",
+      "description": "Zero-dependency `.pcap` and `.pcapng` streaming network packet analyzer, automated triage CLI, and MCP server written in Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "sn41lz",
+        "repo": "bpcap"
+      }
+    },
+    {
       "name": "bpdf",
       "slug": "bpdf",
       "url": "https://github.com/sn41lz/bpdf",
@@ -1563,6 +1605,20 @@
       "github": {
         "owner": "satyakwok",
         "repo": "runut"
+      }
+    },
+    {
+      "name": "switcher",
+      "slug": "switcher",
+      "url": "https://github.com/theoryzhenkov/repo.switcher",
+      "description": "Keyboard-driven floating switcher for Zellij sessions, windows, projects, and apps on macOS, built on Ghostty and AeroSpace.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "theoryzhenkov",
+        "repo": "repo.switcher"
       }
     },
     {
