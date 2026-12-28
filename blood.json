@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 119,
+  "total": 120,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 28
+      "count": 29
     },
     {
       "id": "examples",
@@ -1199,6 +1199,20 @@
       "github": {
         "owner": "immannino",
         "repo": "boapi"
+      }
+    },
+    {
+      "name": "bouze",
+      "slug": "bouze",
+      "url": "https://github.com/sebastienros/bouze",
+      "description": "Parallel static site generator written in pure Blood with YAML workflows, Liquid templates, Markdown diagrams and MathML, MiniSearch indexing, link checks, and a built-in HTTP server.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "sebastienros",
+        "repo": "bouze"
       }
     },
     {
