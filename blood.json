@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 126,
+  "total": 127,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 29
+      "count": 30
     },
     {
       "id": "examples",
@@ -1311,6 +1311,20 @@
       "github": {
         "owner": "immannino",
         "repo": "bsqlc"
+      }
+    },
+    {
+      "name": "btree",
+      "slug": "btree",
+      "url": "https://github.com/ishaan-jindal/btree",
+      "description": "A tree(1) rewrite in pure Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ishaan-jindal",
+        "repo": "btree"
       }
     },
     {
