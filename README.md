@@ -203,14 +203,17 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bloodkit](https://github.com/ilyasakin/bloodkit) - Virtual Bash shell and in-memory VFS in pure Blood with a native CLI, C ABI, zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages.
 - [bloodpdf](https://github.com/ilyasakin/bloodpdf) - Pure-Blood HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages.
 - [bloodreq](https://github.com/sn41lz/bloodreq) - Native HTTP/REST/GraphQL client, .http and Postman v2.1 collection runner, concurrent load tester, and embedded local Web UI written in Blood.
-- [bloodywasm-optimizer](https://github.com/ilyasakin/bloodywasm-optimizer) - Pure-Blood WebAssembly binary optimizer with a wasm-opt-compatible native CLI, self-hosting zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages.
+- [bloodwall](https://github.com/yanstd888/bloodwall) - Local firewall between a coding agent and the model: secret redaction in tool output, credential-path guard, MCP/skill scan with hash pins, honest cost report, one Blood binary, no telemetry, no network.
+  - [bloodywasm-optimizer](https://github.com/ilyasakin/bloodywasm-optimizer) - Pure-Blood WebAssembly binary optimizer with a wasm-opt-compatible native CLI, self-hosting zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages.
 - [boapi](https://github.com/immannino/boapi) - Spec-first OpenAPI 3.0 and 3.1 to Blood generator producing JSON models, `@derive(http.Api)` servers, typed SDK clients, and breaking-change diffs.
 - [bouze](https://github.com/sebastienros/bouze) - Parallel static site generator written in pure Blood with YAML workflows, Liquid templates, Markdown diagrams and MathML, MiniSearch indexing, link checks, and a built-in HTTP server.
 - [bpdf](https://github.com/sn41lz/bpdf) - Zero-dependency PDF-to-Markdown, plain-text, metadata, full-text search CLI and MCP server written in Blood.
 - [bport](https://github.com/gonzalogjuka/bport) - Shows which program is using a port on Windows and closes it after asking, with a ready-made executable and build steps.
 - [bshrink](https://github.com/gonzalogjuka/bshrink) - Makes a folder of JPEG photos take less space on Windows without changing the originals, with a ready-made executable and build steps.
 - [bsqlc](https://github.com/immannino/bsqlc) - Deterministic SQL-to-Blood code generator and static query vet tool for PostgreSQL, MySQL, and SQLite schemas.
-- [bwho](https://github.com/gonzalogjuka/bwho) - Shows which program is using a file or folder on Windows and closes it after asking, with a ready-made executable and build steps.
+- [bwho](https://github.com/gonzalogjuka/bwho) - Shows which program is using a
+-
+-    file or folder on Windows and closes it after asking, with a ready-made executable and build steps.
 - [hematoma](https://github.com/AhmetSIRIM/hematoma) - Finds memory leaks in Android heap dumps.
 - [hemogram](https://github.com/lucianfialho/hemogram) - Draws a subset of Mermaid-syntax flowcharts as SVG, from the command line or as WebAssembly in the browser.
 - [Iceblood](https://github.com/nicosuave/iceblood) - Analytical SQL query engine for Apache Iceberg tables on object storage, written in Blood.
