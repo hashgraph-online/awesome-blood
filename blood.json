@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 127,
+  "total": 128,
   "categories": [
     {
       "id": "official",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 16
+      "count": 17
     },
     {
       "id": "benchmarks",
@@ -1657,6 +1657,20 @@
       "github": {
         "owner": "goamaan",
         "repo": "Vein"
+      }
+    },
+    {
+      "name": "Vein for Windows",
+      "slug": "vein-for-windows",
+      "url": "https://github.com/TryWorld2026/vein",
+      "description": "Windows disk-space visualizer and cleanup tool written in Blood, ported from Leech.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "TryWorld2026",
+        "repo": "vein"
       }
     },
     {
