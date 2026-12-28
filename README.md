@@ -229,6 +229,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Everyday API Benchmark Apps](https://github.com/anomalyco/blood/blob/dev/bench/everyday/README.md) - Three offline-tested applications demonstrating ETL, a Todo backend, and webhook ingress with SQLite and HTTP.
 - [Examples Index](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - Curated index of starter programs, standalone examples, and benchmark applications with build instructions.
 - [Muoi](https://github.com/louishuyng/muoi) - Open-source keyboard launcher for macOS written in Blood, a small Raycast alternative for apps, files, clipboard, notes and extensions.
+- [Notchularity](https://github.com/kpostaagasi/notchularity) - macOS notch app written in Blood with an Objective-C bridge that puts windows away and brings them back at a chosen time or when an app opens.
 - [Starter Examples](https://github.com/anomalyco/blood/tree/dev/skills/blood/examples) - Checked small programs covering output, CLI parsing, I/O, maps, sorting, typed failures, derives, structs, and generics.
 - [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray utility written in Blood with tools for images, video, audio, text, and files.
 - [Vein](https://github.com/goamaan/Vein) - Native macOS file manager written in Blood with split panes, visual disk usage maps and undo history that survives a restart.
