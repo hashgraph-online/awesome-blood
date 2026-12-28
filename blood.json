@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 153,
+  "total": 155,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 61
+      "count": 62
     },
     {
       "id": "editors",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 17
+      "count": 18
     },
     {
       "id": "benchmarks",
@@ -387,6 +387,20 @@
       "github": {
         "owner": "simciudev",
         "repo": "blood-mail"
+      }
+    },
+    {
+      "name": "blood-mcp-http",
+      "slug": "blood-mcp-http",
+      "url": "https://github.com/lestercrafton/blood-mcp-http",
+      "description": "Zero-capability MCP Streamable HTTP (2025-03-26 to 2026-07-28, stateful & stateless server/discover) engine, linear SessionLease/ResponsePermit core, Draft 2020-12 schema subset (389/389), and loopback bridge in Blood (v0.2.0, pre-alpha on 0.0.21, no TLS).",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lestercrafton",
+        "repo": "blood-mcp-http"
       }
     },
     {
@@ -1867,6 +1881,20 @@
       "github": {
         "owner": "kpostaagasi",
         "repo": "bloodynotch"
+      }
+    },
+    {
+      "name": "Cuelight",
+      "slug": "cuelight",
+      "url": "https://github.com/Chinteyley/Cuelight",
+      "description": "Film studio for macOS written in Blood with an Objective-C and Metal host, where each film is a Blood program that the cue command draws, lights and scores.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Chinteyley",
+        "repo": "Cuelight"
       }
     },
     {
