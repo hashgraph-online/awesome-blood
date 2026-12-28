@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 137,
+  "total": 138,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 54
+      "count": 55
     },
     {
       "id": "editors",
@@ -555,6 +555,20 @@
       "github": {
         "owner": "infinitytmbots",
         "repo": "discord.blood"
+      }
+    },
+    {
+      "name": "discord_rpc",
+      "slug": "discord-rpc",
+      "url": "https://github.com/nntechnn/discord_rpc",
+      "description": "Discord RPC (Discord Rich Presence) client written in Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nntechnn",
+        "repo": "discord_rpc"
       }
     },
     {
