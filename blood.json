@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 126,
+  "total": 129,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 50
+      "count": 51
     },
     {
       "id": "editors",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 29
+      "count": 30
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 16
+      "count": 17
     },
     {
       "id": "benchmarks",
@@ -303,6 +303,20 @@
       "github": {
         "owner": "orhun",
         "repo": "batatui"
+      }
+    },
+    {
+      "name": "Blood Native",
+      "slug": "blood-native",
+      "url": "https://github.com/erkamyaman/blood-native",
+      "description": "Early-alpha library for iOS and Android apps in Blood, drawn with native views through React Native's Fabric renderer and run with Expo.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "erkamyaman",
+        "repo": "blood-native"
       }
     },
     {
@@ -1314,6 +1328,20 @@
       }
     },
     {
+      "name": "btree",
+      "slug": "btree",
+      "url": "https://github.com/ishaan-jindal/btree",
+      "description": "A tree(1) rewrite in pure Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ishaan-jindal",
+        "repo": "btree"
+      }
+    },
+    {
       "name": "bwho",
       "slug": "bwho",
       "url": "https://github.com/gonzalogjuka/bwho",
@@ -1643,6 +1671,20 @@
       "github": {
         "owner": "goamaan",
         "repo": "Vein"
+      }
+    },
+    {
+      "name": "Vein for Windows",
+      "slug": "vein-for-windows",
+      "url": "https://github.com/TryWorld2026/vein",
+      "description": "Windows disk-space visualizer and cleanup tool written in Blood, ported from Leech.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "TryWorld2026",
+        "repo": "vein"
       }
     },
     {
