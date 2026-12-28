@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 137,
+  "total": 141,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 54
+      "count": 55
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 34
+      "count": 36
     },
     {
       "id": "examples",
@@ -43,7 +43,7 @@
     {
       "id": "benchmarks",
       "title": "Benchmarks & Verification",
-      "count": 5
+      "count": 6
     },
     {
       "id": "community",
@@ -555,6 +555,20 @@
       "github": {
         "owner": "infinitytmbots",
         "repo": "discord.blood"
+      }
+    },
+    {
+      "name": "discord_rpc",
+      "slug": "discord-rpc",
+      "url": "https://github.com/nntechnn/discord_rpc",
+      "description": "Discord RPC (Discord Rich Presence) client written in Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nntechnn",
+        "repo": "discord_rpc"
       }
     },
     {
@@ -1216,6 +1230,20 @@
       }
     },
     {
+      "name": "blood-route",
+      "slug": "blood-route",
+      "url": "https://github.com/lestercrafton/blood-route",
+      "description": "Offline Blood CLI that checks whether an agent can reuse a reviewed intent label or needs more evidence, a model or human review.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lestercrafton",
+        "repo": "blood-route"
+      }
+    },
+    {
       "name": "blood-scanner",
       "slug": "blood-scanner",
       "url": "https://github.com/hashgraph-online/blood-scanner",
@@ -1451,6 +1479,20 @@
       "github": {
         "owner": "AhmetSIRIM",
         "repo": "hematoma"
+      }
+    },
+    {
+      "name": "hemodiff",
+      "slug": "hemodiff",
+      "url": "https://github.com/nateships/hemodiff",
+      "description": "Diff tool with a CLI and a GUI for macOS and Linux that compares text, folders, images, PDFs and SQLite files.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nateships",
+        "repo": "hemodiff"
       }
     },
     {
@@ -1811,6 +1853,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood-benchmarks"
+      }
+    },
+    {
+      "name": "Blood ML Lab",
+      "slug": "blood-ml-lab",
+      "url": "https://github.com/AmiraliFirouzi/BLOOD-ML-LAB",
+      "description": "Implements machine learning algorithms from scratch in pure Blood, with tests, plots, and reproducible benchmarks against C, Python, and NumPy.",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "AmiraliFirouzi",
+        "repo": "BLOOD-ML-LAB"
       }
     },
     {
