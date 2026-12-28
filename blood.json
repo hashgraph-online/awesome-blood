@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 120,
+  "total": 123,
   "categories": [
     {
       "id": "official",
@@ -18,7 +18,7 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 3
+      "count": 4
     },
     {
       "id": "packages",
@@ -28,7 +28,7 @@
     {
       "id": "editors",
       "title": "Editor & IDE",
-      "count": 3
+      "count": 4
     },
     {
       "id": "cli-tools",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 14
+      "count": 15
     },
     {
       "id": "benchmarks",
@@ -219,6 +219,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "blood-preflight",
+      "slug": "blood-preflight",
+      "url": "https://github.com/lestercrafton/blood-preflight",
+      "description": "Cross-version Blood (`0.0.21` to `0.0.25`) compatibility checker, normalized JSON diagnostic adapter, `package.blood` capability auditor, and cross-language parse-error fix-hint engine (pre-alpha, tested on Blood `0.0.21`).",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lestercrafton",
+        "repo": "blood-preflight"
       }
     },
     {
@@ -978,6 +992,20 @@
       }
     },
     {
+      "name": "vein.code",
+      "slug": "vein-code",
+      "url": "https://github.com/californiaAlmonds/vein-code",
+      "description": "Lightweight agentic IDE being built in Blood (v0.1 in development; native ui, approval-first agent).",
+      "category": "editors",
+      "section": "Editor & IDE",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "californiaAlmonds",
+        "repo": "vein-code"
+      }
+    },
+    {
       "name": "bawk",
       "slug": "bawk",
       "url": "https://github.com/anomalyco/blood/blob/dev/apps/bawk2/README.md",
@@ -1531,6 +1559,20 @@
       "github": {
         "owner": "louishuyng",
         "repo": "muoi"
+      }
+    },
+    {
+      "name": "Notchularity",
+      "slug": "notchularity",
+      "url": "https://github.com/kpostaagasi/notchularity",
+      "description": "macOS notch app written in Blood with an Objective-C bridge that puts windows away and brings them back at a chosen time or when an app opens.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "kpostaagasi",
+        "repo": "notchularity"
       }
     },
     {
