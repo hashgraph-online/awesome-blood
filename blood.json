@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 105,
+  "total": 108,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 45
+      "count": 46
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 21
+      "count": 22
     },
     {
       "id": "examples",
@@ -43,7 +43,7 @@
     {
       "id": "benchmarks",
       "title": "Benchmarks & Verification",
-      "count": 3
+      "count": 4
     },
     {
       "id": "community",
@@ -712,6 +712,20 @@
       }
     },
     {
+      "name": "Phonehome",
+      "slug": "phonehome",
+      "url": "https://github.com/ebastos/phonehome",
+      "description": "Four independent VoIP packages for parsing SIP messages, extracting PCMU destinations from SDP, framing RTP packets, and converting G.711 audio samples.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ebastos",
+        "repo": "phonehome"
+      }
+    },
+    {
       "name": "Plasma",
       "slug": "plasma",
       "url": "https://github.com/hlix-ai/plasma",
@@ -1216,6 +1230,20 @@
       }
     },
     {
+      "name": "Urubu",
+      "slug": "urubu",
+      "url": "https://github.com/ebastos/urubu",
+      "description": "Finds dead code, duplication, and complex functions in Blood projects and compares changes against a Git revision.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ebastos",
+        "repo": "urubu"
+      }
+    },
+    {
       "name": "Bleedr",
       "slug": "bleedr",
       "url": "https://github.com/Dukko/bleedr",
@@ -1395,6 +1423,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood-benchmarks"
+      }
+    },
+    {
+      "name": "Blood Oath",
+      "slug": "blood-oath",
+      "url": "https://github.com/komplexkonjugat/blood-oath",
+      "description": "Formal contract verifier and zero-dependency dependent-type proof kernel written in Blood that proves linked BIR functions or refutes broken ones with concrete counterexamples, with an independent Lean 4 and nanoda certified core.",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "komplexkonjugat",
+        "repo": "blood-oath"
       }
     },
     {
