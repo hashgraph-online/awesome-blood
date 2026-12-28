@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 142,
+  "total": 143,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 36
+      "count": 37
     },
     {
       "id": "examples",
@@ -1583,7 +1583,7 @@
       "name": "Terminal Launcher MCP",
       "slug": "terminal-launcher-mcp",
       "url": "https://github.com/Vyeche/TerminalLauncher/tree/main/tools/tl-mcp",
-      "description": "Experimental Blood MCP server that lists saved terminal sessions and opens them by name, which can execute configured commands and return terminal output to the agent.",
+      "description": "Experimental Blood MCP server that lists saved terminal sessions and opens them by name, which runs their configured commands and returns the launcher's own messages, not terminal output.",
       "category": "cli-tools",
       "section": "Command-Line Tools",
       "origin": "community",
@@ -1619,6 +1619,20 @@
       "github": {
         "owner": "t0dorakis",
         "repo": "wikid"
+      }
+    },
+    {
+      "name": "zoxblood",
+      "slug": "zoxblood",
+      "url": "https://github.com/isturiz/zoxblood",
+      "description": "Port of zoxide, the cd command that learns which directories you use, written in Blood and sharing zoxide's database.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "isturiz",
+        "repo": "zoxblood"
       }
     },
     {
