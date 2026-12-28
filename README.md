@@ -238,6 +238,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Terminal Launcher MCP](https://github.com/Vyeche/TerminalLauncher/tree/main/tools/tl-mcp) - Experimental Blood MCP server that lists saved terminal sessions and opens them by name, which can execute configured commands and return terminal output to the agent.
 - [Urubu](https://github.com/ebastos/urubu) - Finds dead code, duplication, and complex functions in Blood projects and compares changes against a Git revision.
 - [WikiD](https://github.com/t0dorakis/wikid) - Command-line tool for searching and linting repository Markdown decisions, experiments, and runbooks for coding agents.
+- [zoxblood](https://github.com/isturiz/zoxblood) - Port of zoxide, the cd command that learns which directories you use, written in Blood and sharing zoxide's database.
 
 ## Examples & Demos
 
