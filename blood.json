@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 153,
+  "total": 161,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 61
+      "count": 66
     },
     {
       "id": "editors",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 39
+      "count": 40
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 17
+      "count": 19
     },
     {
       "id": "benchmarks",
@@ -320,6 +320,20 @@
       }
     },
     {
+      "name": "Artery",
+      "slug": "artery",
+      "url": "https://github.com/DavideCarvalho/artery",
+      "description": "Batteries-included framework for Blood, with controllers, an ORM, an HTTP server and auth.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "DavideCarvalho",
+        "repo": "artery"
+      }
+    },
+    {
       "name": "batatui",
       "slug": "batatui",
       "url": "https://github.com/orhun/batatui",
@@ -345,6 +359,20 @@
       "github": {
         "owner": "erkamyaman",
         "repo": "blood-native"
+      }
+    },
+    {
+      "name": "blood-diameter",
+      "slug": "blood-diameter",
+      "url": "https://github.com/hyavari/blood-diameter",
+      "description": "Diameter (RFC 6733) message decoder, encoder and builder for Blood with `caps: []`, lookup by AVP name, and a reproducible benchmark against the Node and Go libraries.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "hyavari",
+        "repo": "blood-diameter"
       }
     },
     {
@@ -390,6 +418,20 @@
       }
     },
     {
+      "name": "blood-mcp-http",
+      "slug": "blood-mcp-http",
+      "url": "https://github.com/lestercrafton/blood-mcp-http",
+      "description": "Zero-capability MCP Streamable HTTP (2025-03-26 to 2026-07-28, stateful & stateless server/discover) engine, linear SessionLease/ResponsePermit core, Draft 2020-12 schema subset (389/389), and loopback bridge in Blood (v0.2.0, pre-alpha on 0.0.21, no TLS).",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lestercrafton",
+        "repo": "blood-mcp-http"
+      }
+    },
+    {
       "name": "blood-meter",
       "slug": "blood-meter",
       "url": "https://github.com/lestercrafton/blood-meter",
@@ -401,6 +443,20 @@
       "github": {
         "owner": "lestercrafton",
         "repo": "blood-meter"
+      }
+    },
+    {
+      "name": "blood-wayland",
+      "slug": "blood-wayland",
+      "url": "https://github.com/Levi1Queda/blood-wayland",
+      "description": "Wayland library and XML protocol scanner written in Blood, for native Linux windows and Wayland servers.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Levi1Queda",
+        "repo": "blood-wayland"
       }
     },
     {
@@ -1146,6 +1202,20 @@
       }
     },
     {
+      "name": "workers-blood",
+      "slug": "workers-blood",
+      "url": "https://github.com/slovakian/workers-blood",
+      "description": "Cloudflare Workers SDK, WIT RPC code generator, and Wasm build CLI rewritten from workers-rs in Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "slovakian",
+        "repo": "workers-blood"
+      }
+    },
+    {
       "name": "Editor Support",
       "slug": "editor-support",
       "url": "https://github.com/anomalyco/blood/blob/dev/editors/README.md",
@@ -1692,6 +1762,20 @@
       }
     },
     {
+      "name": "Switchyard",
+      "slug": "switchyard",
+      "url": "https://github.com/aadct/switchyard",
+      "description": "Loopback TCP/HTTP chaos proxy written in Blood 0.0.25 with a live railway-interlocking web panel (pre-alpha, local-dev only, no TLS).",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "aadct",
+        "repo": "switchyard"
+      }
+    },
+    {
       "name": "tahlil",
       "slug": "tahlil",
       "url": "https://github.com/AhmetSIRIM/tahlil",
@@ -1870,6 +1954,20 @@
       }
     },
     {
+      "name": "Cuelight",
+      "slug": "cuelight",
+      "url": "https://github.com/Chinteyley/Cuelight",
+      "description": "Film studio for macOS written in Blood with an Objective-C and Metal host, where each film is a Blood program that the cue command draws, lights and scores.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Chinteyley",
+        "repo": "Cuelight"
+      }
+    },
+    {
       "name": "EasyRacer Examples",
       "slug": "easyracer-examples",
       "url": "https://github.com/anomalyco/blood/tree/dev/examples/easyracer",
@@ -1937,6 +2035,20 @@
       "github": {
         "owner": "louishuyng",
         "repo": "muoi"
+      }
+    },
+    {
+      "name": "OpenShelf",
+      "slug": "openshelf",
+      "url": "https://github.com/Marusame00/OpenShelf",
+      "description": "Self-hosted media server rewritten entirely in Blood, serving files byte-for-byte over HTTP with Range seeking, per-folder sort memory, a web UI and DLNA discovery.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Marusame00",
+        "repo": "OpenShelf"
       }
     },
     {
