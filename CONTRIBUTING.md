@@ -89,7 +89,7 @@ Avoid:
 
 ## Optional resource manifests
 
-Authors can publish reusable machine-readable metadata in their own resource repository as `blood-resource.json`. The format is defined by the [Blood Resource Manifest Specification](docs/resource-manifest.md), validated by `awesome_blood manifest validate`, and demonstrated in `examples/blood-resource.example.json`.
+Authors can publish reusable machine-readable metadata in their own resource repository as `blood-resource.json`. The format is defined by the [Blood Resource Manifest Specification](docs/resource-manifest.md), validated by `blood-scanner-list manifest validate`, and demonstrated in `examples/blood-resource.example.json`.
 
 A manifest is optional supporting metadata. `README.md` remains the reviewed source catalog, and a manifest does not bypass the quality bar or maintainer review. When a resource has one, include its canonical manifest URL in the pull request body. Maintainers use manifests as descriptive author input only; they do not execute commands from them or treat author-declared maturity, compatibility, or safety fields as verification.
 
@@ -115,19 +115,20 @@ A third status, `Blood Contribution Scan`, reports a [scan](https://github.com/h
 
 ## Offline validation
 
-The tools for this list are written in [Blood](https://github.com/anomalyco/blood). Install Blood 0.0.23, then build them once:
+The checks are commands of `blood-scanner-list`, a program in [blood-scanner](https://github.com/hashgraph-online/blood-scanner). Download the version this repository uses, here for Linux on x86-64. On other systems replace `linux-x86_64` with `linux-arm64` or `macos-arm64`:
 
 ```bash
-blood pkg fetch
-blood build awesome_blood.main --release -o ./dist/awesome_blood
+version=$(jq -r .version .github/actions/blood-scanner/scanner-release.json)
+gh release download "v$version" --repo hashgraph-online/blood-scanner --pattern blood-scanner-list-linux-x86_64 --output dist/blood-scanner-list
+chmod +x dist/blood-scanner-list
 ```
 
 Run the checks before opening a pull request:
 
 ```bash
-./dist/awesome_blood catalog check README.md
-./dist/awesome_blood contribution validate --base-ref origin/main
-./dist/awesome_blood manifest validate examples/blood-resource.example.json
+./dist/blood-scanner-list catalog check README.md
+./dist/blood-scanner-list contribution validate --base-ref origin/main
+./dist/blood-scanner-list manifest validate examples/blood-resource.example.json
 ```
 
 These checks are offline. `contribution validate` reads the base README from your local Git history. In a fresh clone, fetch the base branch first.
@@ -138,25 +139,25 @@ These checks are offline. `contribution validate` reads the base README from you
 git checkout origin/main -- blood.json
 ```
 
-If you changed a tool, also run:
+If you changed a workflow, a schema or an example, also run:
 
 ```bash
-blood check --all-errors
-blood test --release
+./dist/blood-scanner-list repository check
 ```
 
-Without Blood on your machine you can still open a pull request that edits `README.md`. The same checks run there and say what to fix. You can also [fill in a form on HOL](https://hol.org/registry/blood-lang/submit?utm_source=github&utm_medium=docs&utm_campaign=blood&utm_content=contributing_form), which checks the entry and opens the pull request under your GitHub name.
+Without the program you can still open a pull request that edits `README.md`. The same checks run there and say what to fix. You can also [fill in a form on HOL](https://hol.org/registry/blood-lang/submit?utm_source=github&utm_medium=docs&utm_campaign=blood&utm_content=contributing_form), which checks the entry and opens the pull request under your GitHub name.
 
 ## Network-using audits
 
-`awesome_blood links audit` is a scheduled maintainer audit and is not required for ordinary local validation. It asks every address in the list for an answer and writes JSON and Markdown reports. The same weekly run, `awesome_blood projects audit`, asks GitHub which listed projects were archived, moved to another address, or changed their license; it changes no entry. Do not run installers or execute code from linked resources merely to validate a link.
+`blood-scanner-list links audit` is a scheduled maintainer audit and is not required for ordinary local validation. It asks every address in the list for an answer and writes JSON and Markdown reports. The same weekly run, `blood-scanner-list projects audit`, asks GitHub which listed projects were archived, moved to another address, or changed their license; it changes no entry. Do not run installers or execute code from linked resources merely to validate a link.
 
 ## Automation and security rules for maintainers
 
-- Write logic in Blood. Workflows and `action.yml` files only call programs, and one small action installs Blood. A test refuses scripts, inline code in other languages and long shell steps.
+- Write logic in Blood, in [blood-scanner](https://github.com/hashgraph-online/blood-scanner). Workflows and `action.yml` files here only call its released programs. `repository check` refuses scripts, inline code in other languages and long shell steps.
+- List the rights of each job in `.github/workflow-rights.json`. `repository check` compares the two.
 - Keep GitHub Actions pinned to immutable full-length commit SHAs, with the reviewed version in a trailing comment.
 - Keep workflow permissions least-privilege. Start with `permissions: {}` when a workflow does not need repository content access.
-- Never check out fork code in a `pull_request_target` workflow. Build its tools from the default branch and without a cache.
+- Never check out fork code in a `pull_request_target` workflow. Take the pin of its tools from the default branch.
 - Never pass contributor-controlled text to a shell, JavaScript evaluation, or HTML rendering path.
 - Treat report artifacts as untrusted input even when they were generated earlier in the same workflow.
 - Do not add secrets to validation workflows. The automation is designed to use only the ordinary `GITHUB_TOKEN`.
