@@ -1,5 +1,6 @@
 {
   "rights": {
+    "check-installs.yml/install": "",
     "audit-links.yml/audit": "contents=read",
     "catalog-quality.yml/quality": "contents=read",
     "claim-notice.yml/notify": "contents=read pull-requests=write",
@@ -10,6 +11,9 @@
     "scan-catalog.yml/requests": "contents=read id-token=write",
     "scan-catalog.yml/scan": "contents=read",
     "scan-catalog.yml/report": "contents=read id-token=write",
+    "scan-catalog.yml/plan-releases": "contents=read",
+    "scan-catalog.yml/check-releases": "contents=read",
+    "scan-catalog.yml/send-releases": "contents=read id-token=write",
     "scan-contributions.yml/list": "contents=read pull-requests=read",
     "scan-contributions.yml/scan": "contents=read",
     "scan-contributions.yml/publish": "actions=read contents=read pull-requests=write statuses=write",
@@ -19,9 +23,13 @@
     "update-scanner.yml/merge": "actions=write contents=write pull-requests=write statuses=read"
   },
   "withoutToken": [
+    "check-installs.yml/install",
     "scan-catalog.yml/requests",
     "scan-catalog.yml/scan",
     "scan-catalog.yml/report",
+    "scan-catalog.yml/plan-releases",
+    "scan-catalog.yml/check-releases",
+    "scan-catalog.yml/send-releases",
     "scan-contributions.yml/scan"
   ]
 }
