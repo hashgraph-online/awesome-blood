@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 105,
+  "total": 111,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 45
+      "count": 47
     },
     {
       "id": "editors",
@@ -33,17 +33,17 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 21
+      "count": 23
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 12
+      "count": 13
     },
     {
       "id": "benchmarks",
       "title": "Benchmarks & Verification",
-      "count": 3
+      "count": 4
     },
     {
       "id": "community",
@@ -712,6 +712,20 @@
       }
     },
     {
+      "name": "Phonehome",
+      "slug": "phonehome",
+      "url": "https://github.com/ebastos/phonehome",
+      "description": "Four independent VoIP packages for parsing SIP messages, extracting PCMU destinations from SDP, framing RTP packets, and converting G.711 audio samples.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ebastos",
+        "repo": "phonehome"
+      }
+    },
+    {
       "name": "Plasma",
       "slug": "plasma",
       "url": "https://github.com/hlix-ai/plasma",
@@ -751,6 +765,20 @@
       "github": {
         "owner": "satyakwok",
         "repo": "progress_bar"
+      }
+    },
+    {
+      "name": "Rubro",
+      "slug": "rubro",
+      "url": "https://github.com/caionunespn/rubro",
+      "description": "Early alpha UI components for Blood Native apps, copied into the app as source files by a command.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "caionunespn",
+        "repo": "rubro"
       }
     },
     {
@@ -1188,6 +1216,20 @@
       }
     },
     {
+      "name": "Plasmin",
+      "slug": "plasmin",
+      "url": "https://github.com/ebastos/plasmin",
+      "description": "BitTorrent client with a CLI, background daemon, browser UI, Mainline DHT, and a qBittorrent-compatible Web API v2, written in Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ebastos",
+        "repo": "plasmin"
+      }
+    },
+    {
       "name": "runut",
       "slug": "runut",
       "url": "https://github.com/satyakwok/runut",
@@ -1216,6 +1258,20 @@
       }
     },
     {
+      "name": "Urubu",
+      "slug": "urubu",
+      "url": "https://github.com/ebastos/urubu",
+      "description": "Finds dead code, duplication, and complex functions in Blood projects and compares changes against a Git revision.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ebastos",
+        "repo": "urubu"
+      }
+    },
+    {
       "name": "Bleedr",
       "slug": "bleedr",
       "url": "https://github.com/Dukko/bleedr",
@@ -1228,6 +1284,16 @@
         "owner": "Dukko",
         "repo": "bleedr"
       }
+    },
+    {
+      "name": "Blood By Example",
+      "slug": "blood-by-example",
+      "url": "https://bloodbyexample.com/",
+      "description": "Blood by Example is a hands-on tutorial for the Blood programming language, using annotated example programs.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "bloodbyexample.com"
     },
     {
       "name": "blooddoom",
@@ -1395,6 +1461,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood-benchmarks"
+      }
+    },
+    {
+      "name": "Blood Oath",
+      "slug": "blood-oath",
+      "url": "https://github.com/komplexkonjugat/blood-oath",
+      "description": "Formal contract verifier and zero-dependency dependent-type proof kernel written in Blood that proves linked BIR functions or refutes broken ones with concrete counterexamples, with an independent Lean 4 and nanoda certified core.",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "komplexkonjugat",
+        "repo": "blood-oath"
       }
     },
     {
