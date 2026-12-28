@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 118,
+  "total": 129,
   "categories": [
     {
       "id": "official",
@@ -18,32 +18,32 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 3
+      "count": 4
     },
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 49
+      "count": 51
     },
     {
       "id": "editors",
       "title": "Editor & IDE",
-      "count": 3
+      "count": 4
     },
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 27
+      "count": 30
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 14
+      "count": 17
     },
     {
       "id": "benchmarks",
       "title": "Benchmarks & Verification",
-      "count": 4
+      "count": 5
     },
     {
       "id": "community",
@@ -222,6 +222,20 @@
       }
     },
     {
+      "name": "blood-preflight",
+      "slug": "blood-preflight",
+      "url": "https://github.com/lestercrafton/blood-preflight",
+      "description": "Cross-version Blood (`0.0.21` to `0.0.25`) compatibility checker, normalized JSON diagnostic adapter, `package.blood` capability auditor, and cross-language parse-error fix-hint engine (pre-alpha, tested on Blood `0.0.21`).",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lestercrafton",
+        "repo": "blood-preflight"
+      }
+    },
+    {
       "name": "Bloodpack",
       "slug": "bloodpack",
       "url": "https://github.com/ananjaemin/bloodpack",
@@ -292,6 +306,20 @@
       }
     },
     {
+      "name": "Blood Native",
+      "slug": "blood-native",
+      "url": "https://github.com/erkamyaman/blood-native",
+      "description": "Early-alpha library for iOS and Android apps in Blood, drawn with native views through React Native's Fabric renderer and run with Expo.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "erkamyaman",
+        "repo": "blood-native"
+      }
+    },
+    {
       "name": "blood-i18n",
       "slug": "blood-i18n",
       "url": "https://github.com/FernandoX7/blood-i18n",
@@ -317,6 +345,20 @@
       "github": {
         "owner": "simciudev",
         "repo": "blood-mail"
+      }
+    },
+    {
+      "name": "blood-meter",
+      "slug": "blood-meter",
+      "url": "https://github.com/lestercrafton/blood-meter",
+      "description": "Overflow-safe micro-USD/token budget ledger (linear `BudgetTicket`), idempotent-safe retry and circuit-breaker classifier, and JSON Schema Draft 2020-12 validator subset in Blood (pre-alpha, tested on Blood `0.0.21`).",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lestercrafton",
+        "repo": "blood-meter"
       }
     },
     {
@@ -978,6 +1020,20 @@
       }
     },
     {
+      "name": "vein.code",
+      "slug": "vein-code",
+      "url": "https://github.com/californiaAlmonds/vein-code",
+      "description": "Lightweight agentic IDE being built in Blood (v0.1 in development; native ui, approval-first agent).",
+      "category": "editors",
+      "section": "Editor & IDE",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "californiaAlmonds",
+        "repo": "vein-code"
+      }
+    },
+    {
       "name": "bawk",
       "slug": "bawk",
       "url": "https://github.com/anomalyco/blood/blob/dev/apps/bawk2/README.md",
@@ -1031,6 +1087,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "bfff",
+      "slug": "bfff",
+      "url": "https://github.com/ManzoliW/bfff",
+      "description": "Fuzzy file finder and plain-text grep for Linux, a port of the search core of fff, with documented scope limits and a verification script that compares its output with the original.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ManzoliW",
+        "repo": "bfff"
       }
     },
     {
@@ -1188,6 +1258,20 @@
       }
     },
     {
+      "name": "bouze",
+      "slug": "bouze",
+      "url": "https://github.com/sebastienros/bouze",
+      "description": "Parallel static site generator written in pure Blood with YAML workflows, Liquid templates, Markdown diagrams and MathML, MiniSearch indexing, link checks, and a built-in HTTP server.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "sebastienros",
+        "repo": "bouze"
+      }
+    },
+    {
       "name": "bpdf",
       "slug": "bpdf",
       "url": "https://github.com/sn41lz/bpdf",
@@ -1241,6 +1325,20 @@
       "github": {
         "owner": "immannino",
         "repo": "bsqlc"
+      }
+    },
+    {
+      "name": "btree",
+      "slug": "btree",
+      "url": "https://github.com/ishaan-jindal/btree",
+      "description": "A tree(1) rewrite in pure Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ishaan-jindal",
+        "repo": "btree"
       }
     },
     {
@@ -1492,6 +1590,20 @@
       }
     },
     {
+      "name": "Keshi",
+      "slug": "keshi",
+      "url": "https://github.com/cloudyonthemic/keshi",
+      "description": "Push-to-talk dictation app for macOS written in Blood with a small Swift layer, using Apple's on-device speech recognition and language model.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "cloudyonthemic",
+        "repo": "keshi"
+      }
+    },
+    {
       "name": "Muoi",
       "slug": "muoi",
       "url": "https://github.com/louishuyng/muoi",
@@ -1503,6 +1615,20 @@
       "github": {
         "owner": "louishuyng",
         "repo": "muoi"
+      }
+    },
+    {
+      "name": "Notchularity",
+      "slug": "notchularity",
+      "url": "https://github.com/kpostaagasi/notchularity",
+      "description": "macOS notch app written in Blood with an Objective-C bridge that puts windows away and brings them back at a chosen time or when an app opens.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "kpostaagasi",
+        "repo": "notchularity"
       }
     },
     {
@@ -1548,6 +1674,20 @@
       }
     },
     {
+      "name": "Vein for Windows",
+      "slug": "vein-for-windows",
+      "url": "https://github.com/TryWorld2026/vein",
+      "description": "Windows disk-space visualizer and cleanup tool written in Blood, ported from Leech.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "TryWorld2026",
+        "repo": "vein"
+      }
+    },
+    {
       "name": "Blood Benchmarks",
       "slug": "blood-benchmarks",
       "url": "https://github.com/anomalyco/blood-benchmarks",
@@ -1573,6 +1713,20 @@
       "github": {
         "owner": "komplexkonjugat",
         "repo": "blood-oath"
+      }
+    },
+    {
+      "name": "blood-cassette",
+      "slug": "blood-cassette",
+      "url": "https://github.com/lestercrafton/blood-cassette",
+      "description": "Deterministic AI agent eval, linear-type cassette replay, RFC 8785 JCS canonicalization, and 5-class fault-injection harness in Blood (v0.2.0, pre-alpha, tested on Blood `0.0.21`).",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lestercrafton",
+        "repo": "blood-cassette"
       }
     },
     {
