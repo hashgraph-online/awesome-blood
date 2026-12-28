@@ -20,8 +20,16 @@ on:
     paths:
       - blood.json
       - .github/actions/blood-scanner/**
-      - .github/workflows/scan-catalog.yml
   workflow_dispatch:
+    inputs:
+      release_only:
+        description: Check releases without repeating the project scan
+        type: boolean
+        default: false
+      validate_only:
+        description: Check release records without sending them
+        type: boolean
+        default: true
 
 permissions: {}
 
@@ -48,7 +56,7 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
 
-      - name: Build the list's tools
+      - name: Install the list's tools
         id: tools
         uses: ./.github/actions/blood-tools
 
@@ -72,7 +80,7 @@ jobs:
     name: Scan the listed packages
     needs: requests
     # Every project, or only the requested ones when the run was started to look for requests.
-    if: ${{ !cancelled() && (needs.requests.result == 'skipped' || needs.requests.outputs.found == 'true') }}
+    if: ${{ !cancelled() && !inputs.release_only && (needs.requests.result == 'skipped' || needs.requests.outputs.found == 'true') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     permissions:
@@ -85,7 +93,7 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
 
-      - name: Build the list's tools
+      - name: Install the list's tools
         id: tools
         uses: ./.github/actions/blood-tools
 
@@ -137,7 +145,7 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
 
-      - name: Build the list's tools
+      - name: Install the list's tools
         id: tools
         uses: ./.github/actions/blood-tools
 
@@ -151,3 +159,151 @@ jobs:
         env:
           PROGRAM: ${{ steps.tools.outputs.program }}
         run: '"$PROGRAM" catalog report --reports "$RUNNER_TEMP/reports" --work-dir "$RUNNER_TEMP/send"'
+
+  plan-releases:
+    name: List catalog releases
+    needs: requests
+    if: ${{ !cancelled() && (github.event.schedule == '23 5 * * *' || inputs.release_only || needs.requests.outputs.found == 'true') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: tools
+        uses: ./.github/actions/blood-tools
+      - if: needs.requests.outputs.found == 'true'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: blood-scan-requests
+          path: ${{ runner.temp }}/requests
+      - name: Match package names and public tags
+        env:
+          INDEX: ${{ needs.requests.outputs.found == 'true' && format('{0}/requests/index.json', runner.temp) || 'blood.json' }}
+          PROGRAM: ${{ steps.tools.outputs.program }}
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/catalog"
+          "$PROGRAM" packages list --index "$INDEX" --work-dir "$RUNNER_TEMP/catalog" --output-json "$RUNNER_TEMP/packages.json"
+          curl --proto '=https' -fsS --retry 3 https://hol.org/api/v1/blood/release-state -o "$RUNNER_TEMP/stored.json"
+          jq -s 'add' "$RUNNER_TEMP/packages.json" "$RUNNER_TEMP/stored.json" > "$RUNNER_TEMP/state.json"
+          "$PROGRAM" versions list --include-heads --index "$INDEX" --state "$RUNNER_TEMP/state.json" --output-json "$RUNNER_TEMP/plan.json"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-plan
+          path: ${{ runner.temp }}/plan.json
+          retention-days: 2
+
+  check-releases:
+    name: Check release files and installs
+    needs: plan-releases
+    if: ${{ !cancelled() && needs.plan-releases.result == 'success' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        batch: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: tools
+        uses: ./.github/actions/blood-tools
+      - id: scanner
+        uses: ./.github/actions/blood-scanner
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-plan
+          path: ${{ runner.temp }}/plan
+      - name: Install Blood 0.0.25
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          file=blood-0.0.25-linux-x86_64.tar.gz
+          curl --proto '=https' --proto-redir '=https' -fsSL --retry 3 --max-time 300 -o "$file" "https://github.com/anomalyco/blood/releases/download/v0.0.25/$file"
+          echo "0c5e90877eda2a174500dbe02f37b35b0c5e771a7e60919b3eb42cb517fd7e84  $file" | sha256sum -c -
+          mkdir compiler
+          tar -xzf "$file" -C compiler
+      # Update these pins after checking the compiler's install and check behavior.
+      - name: Prepare the current Blood release for replay
+        env:
+          CURRENT: 0.0.25
+          SHA256: 0c5e90877eda2a174500dbe02f37b35b0c5e771a7e60919b3eb42cb517fd7e84
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          echo "REPLAY_VERSION=$CURRENT" >> "$GITHUB_ENV"
+          if [[ "$CURRENT" == 0.0.25 ]]; then exit 0; fi
+          file="blood-$CURRENT-linux-x86_64.tar.gz"
+          curl --proto '=https' --proto-redir '=https' -fsSL --retry 3 --max-time 300 -o "$file" "https://github.com/anomalyco/blood/releases/download/v$CURRENT/$file"
+          echo "$SHA256  $file" | sha256sum -c -
+          mkdir replay
+          tar -xzf "$file" -C replay
+      - name: Scan each commit and repeat the install with its checksum
+        env:
+          BATCH: ${{ matrix.batch }}
+          PROGRAM: ${{ steps.tools.outputs.program }}
+          SCANNER: ${{ steps.scanner.outputs.program }}
+          COMMIT: ${{ steps.scanner.outputs.commit }}
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/projects"
+          blood=$(find "$RUNNER_TEMP/compiler" -maxdepth 2 -type f -name blood -perm -u+x -print -quit)
+          extra=()
+          if [[ "$REPLAY_VERSION" != 0.0.25 ]]; then
+            current=$(find "$RUNNER_TEMP/replay" -maxdepth 2 -type f -name blood -perm -u+x -print -quit)
+            extra=(--also-blood "$current" --also-version "$REPLAY_VERSION")
+          fi
+          jq --argjson i "$BATCH" '.projects |= [to_entries[] | .key as $repo | .value | .versions |= [to_entries[] | select(($repo + .key) % 10 == $i) | .value] | select(.versions | length > 0)]' "$RUNNER_TEMP/plan/plan.json" > "$RUNNER_TEMP/batch.json"
+          "$PROGRAM" versions scan --plan "$RUNNER_TEMP/batch.json" --scanner "$SCANNER" --tool-commit "$COMMIT" \
+            --blood "$blood" "${extra[@]}" --work-dir "$RUNNER_TEMP/projects" --output-dir "$RUNNER_TEMP/results"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-results-${{ matrix.batch }}
+          path: ${{ runner.temp }}/results
+          retention-days: 2
+
+  send-releases:
+    name: Verify and send release records
+    needs: [plan-releases, check-releases]
+    if: ${{ !cancelled() && needs.check-releases.result == 'success' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        batch: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: tools
+        uses: ./.github/actions/blood-tools
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-plan
+          path: ${{ runner.temp }}/plan
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-results-${{ matrix.batch }}
+          path: ${{ runner.temp }}/results
+      - name: Check each record against the original plan
+        env:
+          BATCH: ${{ matrix.batch }}
+          VALIDATE_ONLY: ${{ inputs.validate_only }}
+          PROGRAM: ${{ steps.tools.outputs.program }}
+        run: |
+          set -euo pipefail
+          jq --argjson i "$BATCH" '.projects |= [to_entries[] | .key as $repo | .value | .versions |= [to_entries[] | select(($repo + .key) % 10 == $i) | .value] | select(.versions | length > 0)]' "$RUNNER_TEMP/plan/plan.json" > "$RUNNER_TEMP/batch.json"
+          args=()
+          if [ "$VALIDATE_ONLY" = true ]; then args+=(--dry-run); fi
+          "$PROGRAM" versions report "${args[@]}" --plan "$RUNNER_TEMP/batch.json" \
+            --reports "$RUNNER_TEMP/results" --work-dir "$RUNNER_TEMP/send"
