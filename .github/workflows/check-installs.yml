@@ -1,0 +1,73 @@
+name: Check ten published Blood installs
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            file: blood-0.0.25-linux-x86_64.tar.gz
+            digest: 0c5e90877eda2a174500dbe02f37b35b0c5e771a7e60919b3eb42cb517fd7e84
+          - os: windows-2025
+            file: blood-0.0.25-windows-x86_64.zip
+            digest: 5a1b0c39c73243f5371d05e60f9f9880255f1d8e3b5069a86c4c77f4bf81b914
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Check the Blood release
+        env:
+          FILE: ${{ matrix.file }}
+          DIGEST: ${{ matrix.digest }}
+        run: |
+          set -euo pipefail
+          curl --proto '=https' --proto-redir '=https' -fsSL --retry 3 -o "$FILE" "https://github.com/anomalyco/blood/releases/download/v0.0.25/$FILE"
+          echo "$DIGEST  $FILE" | sha256sum -c -
+          mkdir compiler
+          if [[ $FILE == *.zip ]]; then "$(cygpath -u "$SYSTEMROOT")/System32/tar.exe" -xf "$FILE" -C compiler; else tar -xzf "$FILE" -C compiler; fi
+      - name: Select ten commands with checksums
+        run: |
+          set -euo pipefail
+          curl --proto '=https' -fsS --retry 3 https://hol.org/api/v1/blood/packages/index.json -o index.json
+          jq -er '[.packages[].versions[] | select(.command and (.state=="clear" or .state=="review"))]
+            | .[:10] | select(length==10) | .[]
+            | select(.commit | test("^[0-9a-f]{40}$"))
+            | select(.checksum | test("^blake3:[0-9a-f]{64}$"))
+            | select(.command | test("^blood pkg add github:[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+(@[a-zA-Z0-9_.+-]+| --rev [0-9a-f]{40}) --name [a-zA-Z_][a-zA-Z0-9_.]*( --path [a-zA-Z0-9_./-]+)?( --allow-ffi| --(caps|allow-callback) [a-zA-Z_][a-zA-Z0-9_.,]*)* --hash blake3:[0-9a-f]{64}$"))
+            | .checksum as $hash | select(.command | endswith(" --hash " + $hash)) | [.commit,.checksum,.command] | @tsv' index.json | tr -d '\r' > commands
+          test "$(wc -l < commands)" -eq 10
+      - name: Check installed commits and hashes
+        run: |
+          set -euo pipefail
+          bin=$(find "$PWD/compiler" -type f \( -name blood -o -name blood.exe \) -print -quit)
+          status=0
+          while IFS=$'\t' read -r commit hash command; do
+            read -ra args <<< "$command"
+            name=${command#* --name }; name=${name%% *}
+            home=$(mktemp -d); cache=$(mktemp -d); if [[ $RUNNER_OS == Windows ]]; then home=$(cygpath -w "$home"); cache=$(cygpath -w "$cache"); fi
+            dir=$(mktemp -d); printf 'Package { name: "check_install"\n version: "0.1.0" }\n' > "$dir/package.blood"
+            clean=(env -i PATH="$PATH" HOME="$home" SYSTEMROOT="${SYSTEMROOT:-}" COMSPEC="${COMSPEC:-}" PATHEXT="${PATHEXT:-}" USERPROFILE="$home" TEMP="$cache" TMP="$cache" BLOOD_PKG_CACHE="$cache" BLOOD_TOOLCHAIN_AUTO=0 GIT_ALLOW_PROTOCOL=https GIT_CONFIG_NOSYSTEM=1 GIT_TERMINAL_PROMPT=0)
+            if (cd "$dir" && "${clean[@]}" "$bin" "${args[@]:1}" >install.log 2>&1 && "${clean[@]}" "$bin" --json pkg info "$name" | jq -e --arg c "$commit" --arg h "$hash" '.source.commit==$c and .source.hash==$h' >/dev/null); then echo "$name $commit passed"; else echo "$name $commit failed"; sed -E 's@([A-Za-z]:)?[/\\][^"]+@<path>@g' "$dir/install.log" | head -c 500 | jq -Rs '{diagnostic:.}'; status=1; fi
+          done < commands
+          exit "$status"
+      - name: Refuse a changed checksum in an empty project
+        run: |
+          set -euo pipefail
+          bin=$(find "$PWD/compiler" -type f \( -name blood -o -name blood.exe \) -print -quit)
+          IFS=$'\t' read -r commit hash command < commands
+          read -ra args <<< "$command"
+          changed=$(printf 'blake3:%064d' 0)
+          test "$hash" != "$changed"
+          args[${#args[@]}-1]=$changed
+          home=$(mktemp -d); cache=$(mktemp -d); if [[ $RUNNER_OS == Windows ]]; then home=$(cygpath -w "$home"); cache=$(cygpath -w "$cache"); fi
+          dir=$(mktemp -d); cd "$dir"
+          printf 'Package { name: "check_install"\n version: "0.1.0" }\n' > package.blood
+          if env -i PATH="$PATH" HOME="$home" SYSTEMROOT="${SYSTEMROOT:-}" COMSPEC="${COMSPEC:-}" PATHEXT="${PATHEXT:-}" USERPROFILE="$home" TEMP="$cache" TMP="$cache" BLOOD_PKG_CACHE="$cache" BLOOD_TOOLCHAIN_AUTO=0 GIT_ALLOW_PROTOCOL=https GIT_CONFIG_NOSYSTEM=1 GIT_TERMINAL_PROMPT=0 "$bin" --json "${args[@]:1}" > result.json 2>&1; then exit 1; fi
+          jq -e '.ok == false and (.error | startswith("package hash mismatch"))' result.json

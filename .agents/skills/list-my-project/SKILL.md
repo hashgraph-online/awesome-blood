@@ -52,12 +52,13 @@ Choose the most specific one. Do not add a section.
 
 Entries are alphabetical by name in each section, ignoring upper and lower case.
 
-With Blood 0.0.23 installed you can run the checks:
+You can run the checks with the released program, here for Linux on x86-64. [Offline validation](../../../CONTRIBUTING.md#offline-validation) names the other systems:
 
 ```bash
-blood pkg fetch
-blood build awesome_blood.main --release -o ./dist/awesome_blood
-./dist/awesome_blood catalog check README.md
+version=$(jq -r .version .github/actions/blood-scanner/scanner-release.json)
+gh release download "v$version" --repo hashgraph-online/blood-scanner --pattern blood-scanner-list-linux-x86_64 --output dist/blood-scanner-list
+chmod +x dist/blood-scanner-list
+./dist/blood-scanner-list catalog check README.md
 ```
 
 Without it, compare your line with its neighbours. The same checks run on the pull request.

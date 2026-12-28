@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Blood package version",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "repository", "folder", "name", "kind", "version", "tag", "commit",
+    "checksum", "cli_flags", "native", "dependencies", "license", "blood_version",
+    "install", "check", "scan", "report_digest", "ruleset_digest", "checked_at"
+  ],
+  "properties": {
+    "schema": { "const": "blood-package-version.v1" },
+    "repository": { "type": "string", "maxLength": 140, "pattern": "^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9_][A-Za-z0-9._-]{0,99}$" },
+    "folder": { "type": "string", "maxLength": 256, "pattern": "^([A-Za-z0-9_][A-Za-z0-9._-]*(/[A-Za-z0-9_][A-Za-z0-9._-]*)*)?$" },
+    "name": { "type": "string", "maxLength": 128, "pattern": "^[A-Za-z_][A-Za-z0-9_.-]*$" },
+    "kind": { "enum": ["library", "program"] },
+    "version": { "type": "string", "maxLength": 128, "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]*$" },
+    "tag": { "type": ["string", "null"], "maxLength": 200, "pattern": "^[A-Za-z0-9_][A-Za-z0-9._+-]*$" },
+    "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+    "checksum": { "type": ["string", "null"], "pattern": "^blake3:[0-9a-f]{64}$" },
+    "cli_flags": {
+      "type": "array", "maxItems": 128,
+      "items": { "type": "string", "maxLength": 128, "pattern": "^(--caps|--allow-ffi|--allow-callback|[A-Za-z_][A-Za-z0-9_.,]*)$" }
+    },
+    "native": { "type": ["boolean", "null"] },
+    "dependency_free": {
+      "type": "boolean",
+      "description": "True only when the compiler reported an empty dependency list during both the initial install and checksum replay. Missing means unknown."
+    },
+    "dependencies": {
+      "type": "array", "maxItems": 128,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["name", "address", "tag", "commit", "folder"],
+        "properties": {
+          "name": { "type": "string", "maxLength": 128, "pattern": "^[A-Za-z_][A-Za-z0-9_.-]*$" },
+          "address": { "type": "string", "maxLength": 512, "pattern": "^(github:|https://)[A-Za-z0-9_][A-Za-z0-9._/-]*$" },
+          "tag": { "type": ["string", "null"], "maxLength": 200, "pattern": "^[A-Za-z0-9_][A-Za-z0-9._+-]*$" },
+          "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+          "folder": { "type": "string", "maxLength": 256, "pattern": "^([A-Za-z0-9_][A-Za-z0-9._-]*(/[A-Za-z0-9_][A-Za-z0-9._-]*)*)?$" }
+        }
+      }
+    },
+    "locked_sources": {
+      "type": ["array", "null"], "maxItems": 128,
+      "items": { "type": "string", "maxLength": 360, "pattern": "^[a-z0-9_.-]+/[a-z0-9_.-]+/[A-Za-z0-9_./-]*$" }
+    },
+    "install_failure": { "enum": [null, "resolve", "permissions", "capability-limit", "identity", "dependencies", "replay"] },
+    "license": { "type": "string", "maxLength": 128, "pattern": "^[A-Za-z0-9][A-Za-z0-9.+() -]*$" },
+    "blood_version": { "type": "string", "maxLength": 48, "pattern": "^[0-9]+[.][0-9]+[.][0-9]+$" },
+    "install": { "enum": ["passed", "failed", "not-run"] },
+    "check": { "enum": ["passed", "failed", "not-run"] },
+    "scan": { "enum": ["clear", "review", "blocked", "not-checked"] },
+    "report_digest": { "type": ["string", "null"], "pattern": "^sha256:[0-9a-f]{64}$" },
+    "ruleset_digest": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+    "checked_at": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$" }
+  }
+}
