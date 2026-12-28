@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 161,
+  "total": 162,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 66
+      "count": 67
     },
     {
       "id": "editors",
@@ -541,6 +541,20 @@
       "github": {
         "owner": "ilyasakin",
         "repo": "bloodywasm"
+      }
+    },
+    {
+      "name": "bloort",
+      "slug": "bloort",
+      "url": "https://github.com/leomariga/bloort",
+      "description": "Simple yes/no and pick-from-a-list prompts for command-line programs, in pure Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "leomariga",
+        "repo": "bloort"
       }
     },
     {
