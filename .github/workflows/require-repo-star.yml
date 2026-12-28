@@ -2,7 +2,7 @@ name: Require Repository Star
 
 # Merge enforcement comes from a repository ruleset requiring the
 # `Repository Star Requirement` status on pull request heads. Keep that ruleset
-# context in sync with STATUS_CONTEXT in cmd/awesome_blood/src/stars.blood.
+# context in sync with STATUS_CONTEXT in list/src/stars.blood of hashgraph-online/blood-scanner.
 #
 # SECURITY BOUNDARY: pull_request_target gives this workflow access to a token
 # that can write repository contents and commit statuses. GitHub requires
@@ -56,7 +56,7 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
 
-      - name: Build the list's tools
+      - name: Install the list's tools
         id: tools
         uses: ./.github/actions/blood-tools
 
