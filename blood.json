@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 133,
+  "total": 137,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 52
+      "count": 54
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 32
+      "count": 34
     },
     {
       "id": "examples",
@@ -656,6 +656,20 @@
       }
     },
     {
+      "name": "hemocyte",
+      "slug": "hemocyte",
+      "url": "https://github.com/Fred-grais/hemocyte",
+      "description": "Background job library for Blood that keeps jobs in the application's own PostgreSQL or SQLite database, with retries, delays, and transactional enqueueing.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Fred-grais",
+        "repo": "hemocyte"
+      }
+    },
+    {
       "name": "html-sanitizer.blood",
       "slug": "html-sanitizer-blood",
       "url": "https://github.com/distortriver/html-sanitizer.blood",
@@ -877,6 +891,20 @@
       "github": {
         "owner": "orkuhh",
         "repo": "sanguicord"
+      }
+    },
+    {
+      "name": "Sera",
+      "slug": "sera",
+      "url": "https://github.com/m-srk/sera",
+      "description": "Serialization library that reads and writes one Blood type as JSON, TOML, YAML, MessagePack or CBOR.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "m-srk",
+        "repo": "sera"
       }
     },
     {
@@ -1272,6 +1300,20 @@
       }
     },
     {
+      "name": "Bloody",
+      "slug": "bloody",
+      "url": "https://github.com/Fred-grais/bloody",
+      "description": "Interactive console for Blood projects that compiles and runs each typed line with the project's own code in reach.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Fred-grais",
+        "repo": "bloody"
+      }
+    },
+    {
       "name": "bloodywasm-optimizer",
       "slug": "bloodywasm-optimizer",
       "url": "https://github.com/ilyasakin/bloodywasm-optimizer",
@@ -1482,6 +1524,20 @@
       }
     },
     {
+      "name": "Terminal Launcher MCP",
+      "slug": "terminal-launcher-mcp",
+      "url": "https://github.com/Vyeche/TerminalLauncher/tree/main/tools/tl-mcp",
+      "description": "Experimental Blood MCP server that lists saved terminal sessions and opens them by name, which can execute configured commands and return terminal output to the agent.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Vyeche",
+        "repo": "TerminalLauncher"
+      }
+    },
+    {
       "name": "Urubu",
       "slug": "urubu",
       "url": "https://github.com/ebastos/urubu",
@@ -1604,6 +1660,20 @@
       }
     },
     {
+      "name": "BloodyNotch",
+      "slug": "bloodynotch",
+      "url": "https://github.com/kpostaagasi/bloodynotch",
+      "description": "macOS notch app written in Blood with an Objective-C bridge for music, calendar, files and volume that also puts windows away and brings them back at a chosen time.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "kpostaagasi",
+        "repo": "bloodynotch"
+      }
+    },
+    {
       "name": "EasyRacer Examples",
       "slug": "easyracer-examples",
       "url": "https://github.com/anomalyco/blood/tree/dev/examples/easyracer",
@@ -1671,20 +1741,6 @@
       "github": {
         "owner": "louishuyng",
         "repo": "muoi"
-      }
-    },
-    {
-      "name": "Notchularity",
-      "slug": "notchularity",
-      "url": "https://github.com/kpostaagasi/notchularity",
-      "description": "macOS notch app written in Blood with an Objective-C bridge that puts windows away and brings them back at a chosen time or when an app opens.",
-      "category": "examples",
-      "section": "Examples & Demos",
-      "origin": "community",
-      "host": "github.com",
-      "github": {
-        "owner": "kpostaagasi",
-        "repo": "notchularity"
       }
     },
     {
