@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 147,
+  "total": 151,
   "categories": [
     {
       "id": "official",
@@ -18,12 +18,12 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 5
+      "count": 6
     },
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 57
+      "count": 60
     },
     {
       "id": "editors",
@@ -208,6 +208,20 @@
       }
     },
     {
+      "name": "Blood Anything",
+      "slug": "blood-anything",
+      "url": "https://github.com/lw-xiong/blood-anything",
+      "description": "CLI that moves code from any language into Blood and verifies each port against the original with replay tests and a gate.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lw-xiong",
+        "repo": "blood-anything"
+      }
+    },
+    {
       "name": "Blood Coding-Agent Skill",
       "slug": "blood-coding-agent-skill",
       "url": "https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md",
@@ -387,6 +401,20 @@
       "github": {
         "owner": "lestercrafton",
         "repo": "blood-meter"
+      }
+    },
+    {
+      "name": "blood_faker",
+      "slug": "blood-faker",
+      "url": "https://github.com/Punit-Choudhary/blood_faker",
+      "description": "Synthetic test data library for Blood with seeded, repeatable generators for people, addresses, companies, internet names, text, and money that also work in property tests.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Punit-Choudhary",
+        "repo": "blood_faker"
       }
     },
     {
@@ -978,6 +1006,20 @@
       }
     },
     {
+      "name": "socketio",
+      "slug": "socketio",
+      "url": "https://github.com/JellyPork/blood-socketio",
+      "description": "Experimental Socket.IO server and client for Blood, tested against the official JavaScript packages.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JellyPork",
+        "repo": "blood-socketio"
+      }
+    },
+    {
       "name": "Spatter",
       "slug": "spatter",
       "url": "https://github.com/rvcas/spatter",
@@ -1017,6 +1059,20 @@
       "github": {
         "owner": "distortriver",
         "repo": "telegram-bot.blood"
+      }
+    },
+    {
+      "name": "tensorblood",
+      "slug": "tensorblood",
+      "url": "https://github.com/KhalidAlnujaidi/tensorblood",
+      "description": "Pre-alpha deep learning library written in Blood (v0.1.0) with CPU-only VAE and MHA kernels, a zero-FFI pure core, and an opt-in Accelerate adapter.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "KhalidAlnujaidi",
+        "repo": "tensorblood"
       }
     },
     {
