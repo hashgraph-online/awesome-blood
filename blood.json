@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 133,
+  "total": 134,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 32
+      "count": 33
     },
     {
       "id": "examples",
@@ -1479,6 +1479,20 @@
       "github": {
         "owner": "AhmetSIRIM",
         "repo": "tahlil"
+      }
+    },
+    {
+      "name": "Terminal Launcher MCP",
+      "slug": "terminal-launcher-mcp",
+      "url": "https://github.com/Vyeche/TerminalLauncher/tree/main/tools/tl-mcp",
+      "description": "Experimental Blood MCP server that lists saved terminal sessions and opens them by name, which can execute configured commands and return terminal output to the agent.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Vyeche",
+        "repo": "TerminalLauncher"
       }
     },
     {
