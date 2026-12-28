@@ -1,23 +1,28 @@
-name: Build the list's own tools
+name: Install the list's tools
 description: >-
-  Installs the pinned Blood toolchain and builds the commands in cmd/awesome_blood from the
-  code that is checked out. Uses no cache, so nothing from another run can reach the build.
+  Downloads blood-scanner-list, the program that checks and updates this list, from the
+  blood-scanner release named in ../blood-scanner/scanner-release.json, and checks its digest.
+  Its source is in the list folder of hashgraph-online/blood-scanner.
 
 outputs:
   program:
-    description: Path of the built program.
-    value: ${{ steps.build.outputs.program }}
+    description: Path of the program.
+    value: ${{ steps.install.outputs.program }}
 
 runs:
   using: composite
   steps:
-    - uses: ./.github/actions/setup-blood
-
-    - name: Build
-      id: build
+    - name: Download and check the tools
+      id: install
       shell: bash
+      env:
+        PIN: ${{ github.action_path }}/../blood-scanner/scanner-release.json
+        RELEASES: https://github.com/hashgraph-online/blood-scanner/releases/download
       run: |
         set -euo pipefail
-        blood pkg fetch
-        blood build awesome_blood.main --release -o "$RUNNER_TEMP/awesome_blood"
-        echo "program=$RUNNER_TEMP/awesome_blood" >> "$GITHUB_OUTPUT"
+        file="$RUNNER_TEMP/blood-scanner-list"
+        name=$(jq -er '.files["Linux-X64"].name | sub("^blood-scanner-"; "blood-scanner-list-")' "$PIN")
+        curl --proto '=https' -fsSL --retry 3 -o "$file" "$RELEASES/v$(jq -er .version "$PIN")/$name"
+        echo "$(jq -er '.files["Linux-X64"].listSha256' "$PIN")  $file" | sha256sum -c -
+        chmod +x "$file"
+        echo "program=$file" >> "$GITHUB_OUTPUT"
