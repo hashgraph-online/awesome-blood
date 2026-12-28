@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 129,
+  "total": 153,
   "categories": [
     {
       "id": "official",
@@ -18,22 +18,22 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 4
+      "count": 6
     },
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 51
+      "count": 61
     },
     {
       "id": "editors",
       "title": "Editor & IDE",
-      "count": 4
+      "count": 5
     },
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 30
+      "count": 39
     },
     {
       "id": "examples",
@@ -43,7 +43,7 @@
     {
       "id": "benchmarks",
       "title": "Benchmarks & Verification",
-      "count": 5
+      "count": 7
     },
     {
       "id": "community",
@@ -208,6 +208,20 @@
       }
     },
     {
+      "name": "Blood Anything",
+      "slug": "blood-anything",
+      "url": "https://github.com/lw-xiong/blood-anything",
+      "description": "CLI that moves code from any language into Blood and verifies each port against the original with replay tests and a gate.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lw-xiong",
+        "repo": "blood-anything"
+      }
+    },
+    {
       "name": "Blood Coding-Agent Skill",
       "slug": "blood-coding-agent-skill",
       "url": "https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md",
@@ -219,6 +233,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "blood-esp",
+      "slug": "blood-esp",
+      "url": "https://github.com/nskier/blood-esp",
+      "description": "Bare-metal ESP32-C6 (RV32IMAC) toolchain, peripheral access crate, HAL, Wi-Fi/TCP stack, and hardware benchmarks for stock Blood without ESP-IDF or FreeRTOS.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nskier",
+        "repo": "blood-esp"
       }
     },
     {
@@ -320,6 +348,20 @@
       }
     },
     {
+      "name": "blood-gtk",
+      "slug": "blood-gtk",
+      "url": "https://github.com/nskier/blood-gtk",
+      "description": "GTK4 and Libadwaita bindings, pure-Blood GIR/.ui code generator, and Elm-style declarative UI library for Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nskier",
+        "repo": "blood-gtk"
+      }
+    },
+    {
       "name": "blood-i18n",
       "slug": "blood-i18n",
       "url": "https://github.com/FernandoX7/blood-i18n",
@@ -362,6 +404,20 @@
       }
     },
     {
+      "name": "blood_faker",
+      "slug": "blood-faker",
+      "url": "https://github.com/Punit-Choudhary/blood_faker",
+      "description": "Synthetic test data library for Blood with seeded, repeatable generators for people, addresses, companies, internet names, text, and money that also work in property tests.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Punit-Choudhary",
+        "repo": "blood_faker"
+      }
+    },
+    {
       "name": "Bloodcord",
       "slug": "bloodcord",
       "url": "https://github.com/Logan9312/Bloodcord",
@@ -373,6 +429,20 @@
       "github": {
         "owner": "Logan9312",
         "repo": "Bloodcord"
+      }
+    },
+    {
+      "name": "BloodTorch",
+      "slug": "bloodtorch",
+      "url": "https://github.com/tribaxat/blood-torch",
+      "description": "Train small GPTs in Blood on CPU or CUDA, with no Python or PyTorch.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tribaxat",
+        "repo": "blood-torch"
       }
     },
     {
@@ -544,6 +614,20 @@
       }
     },
     {
+      "name": "discord_rpc",
+      "slug": "discord-rpc",
+      "url": "https://github.com/nntechnn/discord_rpc",
+      "description": "Discord RPC (Discord Rich Presence) client written in Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nntechnn",
+        "repo": "discord_rpc"
+      }
+    },
+    {
       "name": "evm",
       "slug": "evm",
       "url": "https://github.com/AlifRetro19/blood-evm",
@@ -639,6 +723,20 @@
       "github": {
         "owner": "fcaravaca",
         "repo": "hemocharts"
+      }
+    },
+    {
+      "name": "hemocyte",
+      "slug": "hemocyte",
+      "url": "https://github.com/Fred-grais/hemocyte",
+      "description": "Background job library for Blood that keeps jobs in the application's own PostgreSQL or SQLite database, with retries, delays, and transactional enqueueing.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Fred-grais",
+        "repo": "hemocyte"
       }
     },
     {
@@ -852,6 +950,20 @@
       }
     },
     {
+      "name": "SANG",
+      "slug": "sang",
+      "url": "https://github.com/96Ems/SANG",
+      "description": "Game engine library for 2.5D and 3D games written in Blood, with deterministic fixed-timestep simulation, glTF loading and GPU rendering.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "96Ems",
+        "repo": "SANG"
+      }
+    },
+    {
       "name": "Sanguicord",
       "slug": "sanguicord",
       "url": "https://github.com/orkuhh/sanguicord",
@@ -866,6 +978,20 @@
       }
     },
     {
+      "name": "Sera",
+      "slug": "sera",
+      "url": "https://github.com/m-srk/sera",
+      "description": "Serialization library that reads and writes one Blood type as JSON, TOML, YAML, MessagePack or CBOR.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "m-srk",
+        "repo": "sera"
+      }
+    },
+    {
       "name": "serum",
       "slug": "serum",
       "url": "https://github.com/rishabhx29/serumui",
@@ -877,6 +1003,20 @@
       "github": {
         "owner": "rishabhx29",
         "repo": "serumui"
+      }
+    },
+    {
+      "name": "socketio",
+      "slug": "socketio",
+      "url": "https://github.com/JellyPork/blood-socketio",
+      "description": "Experimental Socket.IO server and client for Blood, tested against the official JavaScript packages.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JellyPork",
+        "repo": "blood-socketio"
       }
     },
     {
@@ -919,6 +1059,20 @@
       "github": {
         "owner": "distortriver",
         "repo": "telegram-bot.blood"
+      }
+    },
+    {
+      "name": "tensorblood",
+      "slug": "tensorblood",
+      "url": "https://github.com/KhalidAlnujaidi/tensorblood",
+      "description": "Pre-alpha deep learning library written in Blood (v0.1.0) with CPU-only VAE and MHA kernels, a zero-FFI pure core, and an opt-in Accelerate adapter.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "KhalidAlnujaidi",
+        "repo": "tensorblood"
       }
     },
     {
@@ -978,6 +1132,20 @@
       }
     },
     {
+      "name": "Vein (HTTP framework)",
+      "slug": "vein-http-framework",
+      "url": "https://github.com/psnwd/vein",
+      "description": "HTTP framework for Blood with typed routing, middleware, streaming, SSE and WebSockets.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "psnwd",
+        "repo": "vein"
+      }
+    },
+    {
       "name": "Editor Support",
       "slug": "editor-support",
       "url": "https://github.com/anomalyco/blood/blob/dev/editors/README.md",
@@ -1003,6 +1171,20 @@
       "github": {
         "owner": "jonnyzzz",
         "repo": "ij-blood"
+      }
+    },
+    {
+      "name": "Lancet",
+      "slug": "lancet",
+      "url": "https://github.com/blazee5/lancet",
+      "description": "Code editor for macOS on Apple Silicon written in Blood, with a piece-table buffer for very large files, multiple cursors, and support for VS Code themes and keybindings (first version).",
+      "category": "editors",
+      "section": "Editor & IDE",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "blazee5",
+        "repo": "lancet"
       }
     },
     {
@@ -1118,6 +1300,20 @@
       }
     },
     {
+      "name": "bigjson",
+      "slug": "bigjson",
+      "url": "https://github.com/blazee5/bigjson",
+      "description": "Terminal JSON viewer for files larger than memory, with a foldable tree, text search, and path copying, tested on macOS.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "blazee5",
+        "repo": "bigjson"
+      }
+    },
+    {
       "name": "biopsy",
       "slug": "biopsy",
       "url": "https://github.com/AhmetSIRIM/biopsy",
@@ -1143,6 +1339,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "blood-route",
+      "slug": "blood-route",
+      "url": "https://github.com/lestercrafton/blood-route",
+      "description": "Offline Blood CLI that checks whether an agent can reuse a reviewed intent label or needs more evidence, a model or human review.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lestercrafton",
+        "repo": "blood-route"
       }
     },
     {
@@ -1230,6 +1440,20 @@
       }
     },
     {
+      "name": "Bloody",
+      "slug": "bloody",
+      "url": "https://github.com/Fred-grais/bloody",
+      "description": "Interactive console for Blood projects that compiles and runs each typed line with the project's own code in reach.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Fred-grais",
+        "repo": "bloody"
+      }
+    },
+    {
       "name": "bloodywasm-optimizer",
       "slug": "bloodywasm-optimizer",
       "url": "https://github.com/ilyasakin/bloodywasm-optimizer",
@@ -1269,6 +1493,20 @@
       "github": {
         "owner": "sebastienros",
         "repo": "bouze"
+      }
+    },
+    {
+      "name": "bpcap",
+      "slug": "bpcap",
+      "url": "https://github.com/sn41lz/bpcap",
+      "description": "Zero-dependency `.pcap` and `.pcapng` streaming network packet analyzer, automated triage CLI, and MCP server written in Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "sn41lz",
+        "repo": "bpcap"
       }
     },
     {
@@ -1370,6 +1608,20 @@
       }
     },
     {
+      "name": "hemodiff",
+      "slug": "hemodiff",
+      "url": "https://github.com/nateships/hemodiff",
+      "description": "Diff tool with a CLI and a GUI for macOS and Linux that compares text, folders, images, PDFs and SQLite files.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nateships",
+        "repo": "hemodiff"
+      }
+    },
+    {
       "name": "hemogram",
       "slug": "hemogram",
       "url": "https://github.com/lucianfialho/hemogram",
@@ -1426,6 +1678,20 @@
       }
     },
     {
+      "name": "switcher",
+      "slug": "switcher",
+      "url": "https://github.com/theoryzhenkov/repo.switcher",
+      "description": "Keyboard-driven floating switcher for Zellij sessions, windows, projects, and apps on macOS, built on Ghostty and AeroSpace.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "theoryzhenkov",
+        "repo": "repo.switcher"
+      }
+    },
+    {
       "name": "tahlil",
       "slug": "tahlil",
       "url": "https://github.com/AhmetSIRIM/tahlil",
@@ -1440,6 +1706,20 @@
       }
     },
     {
+      "name": "Terminal Launcher MCP",
+      "slug": "terminal-launcher-mcp",
+      "url": "https://github.com/Vyeche/TerminalLauncher/tree/main/tools/tl-mcp",
+      "description": "Experimental Blood MCP server that lists saved terminal sessions and opens them by name, which runs their configured commands and returns the launcher's own messages, not terminal output.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Vyeche",
+        "repo": "TerminalLauncher"
+      }
+    },
+    {
       "name": "Urubu",
       "slug": "urubu",
       "url": "https://github.com/ebastos/urubu",
@@ -1451,6 +1731,34 @@
       "github": {
         "owner": "ebastos",
         "repo": "urubu"
+      }
+    },
+    {
+      "name": "WikiD",
+      "slug": "wikid",
+      "url": "https://github.com/t0dorakis/wikid",
+      "description": "Command-line tool for searching and linting repository Markdown decisions, experiments, and runbooks for coding agents.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "t0dorakis",
+        "repo": "wikid"
+      }
+    },
+    {
+      "name": "zoxblood",
+      "slug": "zoxblood",
+      "url": "https://github.com/isturiz/zoxblood",
+      "description": "Port of zoxide, the cd command that learns which directories you use, written in Blood and sharing zoxide's database.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "isturiz",
+        "repo": "zoxblood"
       }
     },
     {
@@ -1548,6 +1856,20 @@
       }
     },
     {
+      "name": "BloodyNotch",
+      "slug": "bloodynotch",
+      "url": "https://github.com/kpostaagasi/bloodynotch",
+      "description": "macOS notch app written in Blood with an Objective-C bridge for music, calendar, files and volume that also puts windows away and brings them back at a chosen time.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "kpostaagasi",
+        "repo": "bloodynotch"
+      }
+    },
+    {
       "name": "EasyRacer Examples",
       "slug": "easyracer-examples",
       "url": "https://github.com/anomalyco/blood/tree/dev/examples/easyracer",
@@ -1615,20 +1937,6 @@
       "github": {
         "owner": "louishuyng",
         "repo": "muoi"
-      }
-    },
-    {
-      "name": "Notchularity",
-      "slug": "notchularity",
-      "url": "https://github.com/kpostaagasi/notchularity",
-      "description": "macOS notch app written in Blood with an Objective-C bridge that puts windows away and brings them back at a chosen time or when an app opens.",
-      "category": "examples",
-      "section": "Examples & Demos",
-      "origin": "community",
-      "host": "github.com",
-      "github": {
-        "owner": "kpostaagasi",
-        "repo": "notchularity"
       }
     },
     {
@@ -1702,6 +2010,20 @@
       }
     },
     {
+      "name": "Blood ML Lab",
+      "slug": "blood-ml-lab",
+      "url": "https://github.com/AmiraliFirouzi/BLOOD-ML-LAB",
+      "description": "Implements machine learning algorithms from scratch in pure Blood, with tests, plots, and reproducible benchmarks against C, Python, and NumPy.",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "AmiraliFirouzi",
+        "repo": "BLOOD-ML-LAB"
+      }
+    },
+    {
       "name": "Blood Oath",
       "slug": "blood-oath",
       "url": "https://github.com/komplexkonjugat/blood-oath",
@@ -1727,6 +2049,20 @@
       "github": {
         "owner": "lestercrafton",
         "repo": "blood-cassette"
+      }
+    },
+    {
+      "name": "QR2953",
+      "slug": "qr2953",
+      "url": "https://github.com/aadct/qr2953",
+      "description": "Reproducible freestanding WebAssembly size and speed benchmark comparing Blood 0.0.25, Rust, and Zig against the 2,953-byte QR v40-L limit.",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "aadct",
+        "repo": "qr2953"
       }
     },
     {
