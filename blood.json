@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 129,
+  "total": 133,
   "categories": [
     {
       "id": "official",
@@ -23,17 +23,17 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 51
+      "count": 52
     },
     {
       "id": "editors",
       "title": "Editor & IDE",
-      "count": 4
+      "count": 5
     },
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 30
+      "count": 32
     },
     {
       "id": "examples",
@@ -373,6 +373,20 @@
       "github": {
         "owner": "Logan9312",
         "repo": "Bloodcord"
+      }
+    },
+    {
+      "name": "BloodTorch",
+      "slug": "bloodtorch",
+      "url": "https://github.com/tribaxat/blood-torch",
+      "description": "Train small GPTs in Blood on CPU or CUDA, with no Python or PyTorch.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tribaxat",
+        "repo": "blood-torch"
       }
     },
     {
@@ -1006,6 +1020,20 @@
       }
     },
     {
+      "name": "Lancet",
+      "slug": "lancet",
+      "url": "https://github.com/blazee5/lancet",
+      "description": "Code editor for macOS on Apple Silicon written in Blood, with a piece-table buffer for very large files, multiple cursors, and support for VS Code themes and keybindings (first version).",
+      "category": "editors",
+      "section": "Editor & IDE",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "blazee5",
+        "repo": "lancet"
+      }
+    },
+    {
       "name": "Tree-sitter Grammar Mirror",
       "slug": "tree-sitter-grammar-mirror",
       "url": "https://github.com/anomalyco/tree-sitter-blood",
@@ -1115,6 +1143,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "bigjson",
+      "slug": "bigjson",
+      "url": "https://github.com/blazee5/bigjson",
+      "description": "Terminal JSON viewer for files larger than memory, with a foldable tree, text search, and path copying, tested on macOS.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "blazee5",
+        "repo": "bigjson"
       }
     },
     {
@@ -1451,6 +1493,20 @@
       "github": {
         "owner": "ebastos",
         "repo": "urubu"
+      }
+    },
+    {
+      "name": "WikiD",
+      "slug": "wikid",
+      "url": "https://github.com/t0dorakis/wikid",
+      "description": "Command-line tool for searching and linting repository Markdown decisions, experiments, and runbooks for coding agents.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "t0dorakis",
+        "repo": "wikid"
       }
     },
     {
