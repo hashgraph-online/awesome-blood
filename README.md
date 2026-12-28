@@ -137,6 +137,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-mail](https://github.com/simciudev/blood-mail) - Email library for Blood with an SMTP client, 11 provider APIs, HTML templates, and an in-memory test outbox.
 - [blood-meter](https://github.com/lestercrafton/blood-meter) - Overflow-safe micro-USD/token budget ledger (linear `BudgetTicket`), idempotent-safe retry and circuit-breaker classifier, and JSON Schema Draft 2020-12 validator subset in Blood (pre-alpha, tested on Blood `0.0.21`).
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - A Discord library for Blood.
+- [BloodTorch](https://github.com/tribaxat/blood-torch) - Train small GPTs in Blood on CPU or CUDA, with no Python or PyTorch.
 - [bloody-agents](https://github.com/hlix-ai/bloody-agents) - Blood-native framework for durable agents, workflows, and graphs that runs the same code natively and on Cloudflare Workers, Vercel, Netlify, and Deno.
 - [bloody-impersonate](https://github.com/moxw/bloody-impersonate) - Experimental HTTP client library in pure Blood that reproduces browser TLS and HTTP/2 fingerprints, built on unaudited cryptography.
 - [bloodywasm](https://github.com/ilyasakin/bloodywasm) - Blood WebAssembly 1.0 and WASI Preview 1 runtime with native CLI, C ABI, zero-import Wasm-in-Wasm build, and npm, PyPI, NuGet, and Homebrew packages.
