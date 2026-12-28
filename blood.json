@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 124,
+  "total": 125,
   "categories": [
     {
       "id": "official",
@@ -43,7 +43,7 @@
     {
       "id": "benchmarks",
       "title": "Benchmarks & Verification",
-      "count": 4
+      "count": 5
     },
     {
       "id": "community",
@@ -1657,6 +1657,20 @@
       "github": {
         "owner": "komplexkonjugat",
         "repo": "blood-oath"
+      }
+    },
+    {
+      "name": "blood-cassette",
+      "slug": "blood-cassette",
+      "url": "https://github.com/lestercrafton/blood-cassette",
+      "description": "Deterministic AI agent eval, linear-type cassette replay, RFC 8785 JCS canonicalization, and 5-class fault-injection harness in Blood (v0.2.0, pre-alpha, tested on Blood `0.0.21`).",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lestercrafton",
+        "repo": "blood-cassette"
       }
     },
     {
