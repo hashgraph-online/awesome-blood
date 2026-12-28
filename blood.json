@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 126,
+  "total": 133,
   "categories": [
     {
       "id": "official",
@@ -23,22 +23,22 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 50
+      "count": 52
     },
     {
       "id": "editors",
       "title": "Editor & IDE",
-      "count": 4
+      "count": 5
     },
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 29
+      "count": 32
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 16
+      "count": 17
     },
     {
       "id": "benchmarks",
@@ -306,6 +306,20 @@
       }
     },
     {
+      "name": "Blood Native",
+      "slug": "blood-native",
+      "url": "https://github.com/erkamyaman/blood-native",
+      "description": "Early-alpha library for iOS and Android apps in Blood, drawn with native views through React Native's Fabric renderer and run with Expo.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "erkamyaman",
+        "repo": "blood-native"
+      }
+    },
+    {
       "name": "blood-i18n",
       "slug": "blood-i18n",
       "url": "https://github.com/FernandoX7/blood-i18n",
@@ -359,6 +373,20 @@
       "github": {
         "owner": "Logan9312",
         "repo": "Bloodcord"
+      }
+    },
+    {
+      "name": "BloodTorch",
+      "slug": "bloodtorch",
+      "url": "https://github.com/tribaxat/blood-torch",
+      "description": "Train small GPTs in Blood on CPU or CUDA, with no Python or PyTorch.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tribaxat",
+        "repo": "blood-torch"
       }
     },
     {
@@ -992,6 +1020,20 @@
       }
     },
     {
+      "name": "Lancet",
+      "slug": "lancet",
+      "url": "https://github.com/blazee5/lancet",
+      "description": "Code editor for macOS on Apple Silicon written in Blood, with a piece-table buffer for very large files, multiple cursors, and support for VS Code themes and keybindings (first version).",
+      "category": "editors",
+      "section": "Editor & IDE",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "blazee5",
+        "repo": "lancet"
+      }
+    },
+    {
       "name": "Tree-sitter Grammar Mirror",
       "slug": "tree-sitter-grammar-mirror",
       "url": "https://github.com/anomalyco/tree-sitter-blood",
@@ -1101,6 +1143,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "bigjson",
+      "slug": "bigjson",
+      "url": "https://github.com/blazee5/bigjson",
+      "description": "Terminal JSON viewer for files larger than memory, with a foldable tree, text search, and path copying, tested on macOS.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "blazee5",
+        "repo": "bigjson"
       }
     },
     {
@@ -1314,6 +1370,20 @@
       }
     },
     {
+      "name": "btree",
+      "slug": "btree",
+      "url": "https://github.com/ishaan-jindal/btree",
+      "description": "A tree(1) rewrite in pure Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ishaan-jindal",
+        "repo": "btree"
+      }
+    },
+    {
       "name": "bwho",
       "slug": "bwho",
       "url": "https://github.com/gonzalogjuka/bwho",
@@ -1423,6 +1493,20 @@
       "github": {
         "owner": "ebastos",
         "repo": "urubu"
+      }
+    },
+    {
+      "name": "WikiD",
+      "slug": "wikid",
+      "url": "https://github.com/t0dorakis/wikid",
+      "description": "Command-line tool for searching and linting repository Markdown decisions, experiments, and runbooks for coding agents.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "t0dorakis",
+        "repo": "wikid"
       }
     },
     {
@@ -1643,6 +1727,20 @@
       "github": {
         "owner": "goamaan",
         "repo": "Vein"
+      }
+    },
+    {
+      "name": "Vein for Windows",
+      "slug": "vein-for-windows",
+      "url": "https://github.com/TryWorld2026/vein",
+      "description": "Windows disk-space visualizer and cleanup tool written in Blood, ported from Leech.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "TryWorld2026",
+        "repo": "vein"
       }
     },
     {

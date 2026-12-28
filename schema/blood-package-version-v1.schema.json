@@ -23,6 +23,10 @@
       "items": { "type": "string", "maxLength": 128, "pattern": "^(--caps|--allow-ffi|--allow-callback|[A-Za-z_][A-Za-z0-9_.,]*)$" }
     },
     "native": { "type": ["boolean", "null"] },
+    "dependency_free": {
+      "type": "boolean",
+      "description": "True only when the compiler reported an empty dependency list during both the initial install and checksum replay. Missing means unknown."
+    },
     "dependencies": {
       "type": "array", "maxItems": 128,
       "items": {
