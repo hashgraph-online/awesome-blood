@@ -230,7 +230,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [BloodBridge](https://github.com/WumboLabs/bloodbridge) - Blood-written CLI generating C shims and Python/Go bindings for trusted Blood compiler-generated headers and native libraries.
 - [bloodfetch](https://github.com/mortezaom/bloodfetch) - System information tool for Windows, macOS, and Linux that prints OS, hardware, and disk details beside the system's logo, with install scripts and build steps.
 - [bloodkit](https://github.com/ilyasakin/bloodkit) - Virtual Bash shell and in-memory VFS in pure Blood with a native CLI, C ABI, zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages.
-- [BloodLoss](https://github.com/LevitateOS/blood) - Tools of a Linux distribution where your own AI agent looks after the system, and a change that breaks it has a way back, all written in Blood.
+- [BloodLoss](https://github.com/LevitateOS/bloodloss) - Tools of a Linux distribution where your own AI agent looks after the system, and a change that breaks it has a way back, all written in Blood.
 - [bloodpdf](https://github.com/ilyasakin/bloodpdf) - Pure-Blood HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages.
 - [bloodreq](https://github.com/sn41lz/bloodreq) - Native HTTP/REST/GraphQL client, .http and Postman v2.1 collection runner, concurrent load tester, and embedded local Web UI written in Blood.
 - [Bloody](https://github.com/Fred-grais/bloody) - Interactive console for Blood projects that compiles and runs each typed line with the project's own code in reach.
