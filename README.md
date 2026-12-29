@@ -332,6 +332,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 ## Community
 
+- [bmsql](https://github.com/mtoranzo/blood-multisql) - Windows desktop app that runs SQL scripts on many SQL Server and PostgreSQL databases at once, validating first.
 - [GitHub Issues](https://github.com/anomalyco/blood/issues) - Official issue tracker for bug reports and ideas; upstream currently does not accept outside pull requests.
 - [Hacker News Launch Discussion](https://news.ycombinator.com/item?id=51013015) - Public community discussion of the first public pre-alpha release, including questions and criticism.
 - [Official Discord](https://discord.gg/blood-lang) - Official Discord invite linked from the Blood website for community discussion.
