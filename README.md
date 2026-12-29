@@ -139,6 +139,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [vite-plugin-blood](https://github.com/blazee5/vite-plugin-blood) - Vite plugin that imports `.blood` files from TypeScript, compiling them to WebAssembly and generating type declarations.
 
 ## Standard Library & Packages
+- [3Bloodicom](https://github.com/threebdev/3Bloodicom) - DICOM library and viewer for X-ray, CT and MRI in the browser, as one 680 KB script with no dependencies and every codec inside, not for diagnosis.
 - [Affinity](https://github.com/phren0logy/blood-affinity) - Experimental CPU library for tokenizing text, reading SafeTensors weights and computing token embeddings.
 - [amqp.blood](https://github.com/infinitytmbots/amqp.blood) - RabbitMQ and AMQP 0-9-1 client library for Blood language.
 - [aorte](https://github.com/elcoosp/aorte) - CLI experience layer for Blood with man pages, completions, config provenance, and a zero-allocation argv scanner.
