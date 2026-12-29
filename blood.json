@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 194,
+  "total": 195,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 53
+      "count": 54
     },
     {
       "id": "examples",
@@ -2067,6 +2067,20 @@
       "github": {
         "owner": "phren0logy",
         "repo": "blood-marrow"
+      }
+    },
+    {
+      "name": "Model Router for Blood",
+      "slug": "model-router-for-blood",
+      "url": "https://github.com/Vyeche/ModelRouter/tree/main/blood",
+      "description": "Experimental Blood MCP server that lets an AI app send text jobs to ModelRouter's queue for local models, without a way to send them to the cloud.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Vyeche",
+        "repo": "ModelRouter"
       }
     },
     {
