@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 195,
+  "total": 201,
   "categories": [
     {
       "id": "official",
@@ -18,12 +18,12 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 8
+      "count": 9
     },
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 79
+      "count": 83
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 54
+      "count": 55
     },
     {
       "id": "examples",
@@ -303,6 +303,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "errpath",
+      "slug": "errpath",
+      "url": "https://github.com/jagreehal/errpath-blood",
+      "description": "CLI that draws the error paths of Blood functions as statecharts, one chart per function, and traces an error through calls to where it starts.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jagreehal",
+        "repo": "errpath-blood"
       }
     },
     {
@@ -586,6 +600,20 @@
       }
     },
     {
+      "name": "blood-web-md",
+      "slug": "blood-web-md",
+      "url": "https://github.com/raquezha/blood-web-md",
+      "description": "Experimental Markdown-to-HTML library for Blood-web, adding footnotes and native multi-language code highlighting using Blood 0.0.25.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "raquezha",
+        "repo": "blood-web-md"
+      }
+    },
+    {
       "name": "blood_faker",
       "slug": "blood-faker",
       "url": "https://github.com/Punit-Choudhary/blood_faker",
@@ -653,6 +681,20 @@
       "github": {
         "owner": "moxw",
         "repo": "bloody-impersonate"
+      }
+    },
+    {
+      "name": "bloody-metal",
+      "slug": "bloody-metal",
+      "url": "https://github.com/poise52/bloody-metal",
+      "description": "Native Metal 4 (`MTL4*`) bindings for pre-alpha Blood `0.0.25` on Apple Silicon with linear GPU handles, mesh shaders, acceleration structures, timestamp counters, and an optional AppKit window layer.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "poise52",
+        "repo": "bloody-metal"
       }
     },
     {
@@ -1076,6 +1118,20 @@
       }
     },
     {
+      "name": "opendrive_xml",
+      "slug": "opendrive-xml",
+      "url": "https://github.com/Ftoy99/opendrive_xml",
+      "description": "Work with ASAM OpenDRIVE maps: read .xodr, follow its roads, and build lanes with links, road edges, signs, lights and parking places.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Ftoy99",
+        "repo": "opendrive_xml"
+      }
+    },
+    {
       "name": "Oxy",
       "slug": "oxy",
       "url": "https://github.com/mysbryce/oxy",
@@ -1398,6 +1454,20 @@
       }
     },
     {
+      "name": "VeinDB",
+      "slug": "veindb",
+      "url": "https://github.com/bubbis-poncho/veindb",
+      "description": "An embedded multi-model database written in Blood with SQL, Cypher, full-text search, and vector indexing.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "bubbis-poncho",
+        "repo": "veindb"
+      }
+    },
+    {
       "name": "Vespera Game Engine",
       "slug": "vespera-game-engine",
       "url": "https://github.com/sijanstu/vespera-engine",
@@ -1675,6 +1745,20 @@
       "github": {
         "owner": "hashgraph-online",
         "repo": "blood-scanner"
+      }
+    },
+    {
+      "name": "blood-search",
+      "slug": "blood-search",
+      "url": "https://github.com/lkukec22/blood-search",
+      "description": "A fast web search tool for developers and AI agents written in Blood, usable as a CLI, an MCP server or a SearXNG-compatible HTTP server, with no API keys.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lkukec22",
+        "repo": "blood-search"
       }
     },
     {
