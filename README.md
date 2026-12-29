@@ -221,6 +221,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Lancet](https://github.com/blazee5/lancet) - Code editor for macOS on Apple Silicon written in Blood, with a piece-table buffer for very large files, multiple cursors, and support for VS Code themes and keybindings (first version).
 - [Tree-sitter Grammar Mirror](https://github.com/anomalyco/tree-sitter-blood) - Generated parser mirror used by editor integrations that need a directly compilable Tree-sitter grammar.
 
+- [Vein (code editor)](https://github.com/karamage/vein) - Native macOS AI code editor for the Blood programming language, written in Blood, with compiler-checked agent edits.
 - [vein.code](https://github.com/californiaAlmonds/vein-code) - Lightweight agentic IDE being built in Blood (v0.1 in development; native ui, approval-first agent).
 
 ## Command-Line Tools
