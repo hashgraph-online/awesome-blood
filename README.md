@@ -237,6 +237,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability.
 - [blood-route](https://github.com/lestercrafton/blood-route) - Offline Blood CLI that checks whether an agent can reuse a reviewed intent label or needs more evidence, a model or human review.
 - [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust-scoring CLI for Blood projects, written in Blood itself.
+- [blood-search](https://github.com/lkukec22/blood-search) - A fast web search tool for developers and AI agents written in Blood, usable as a CLI, an MCP server or a SearXNG-compatible HTTP server, with no API keys.
 - [BloodBridge](https://github.com/WumboLabs/bloodbridge) - Blood-written CLI generating C shims and Python/Go bindings for trusted Blood compiler-generated headers and native libraries.
 - [bloodfetch](https://github.com/mortezaom/bloodfetch) - System information tool for Windows, macOS, and Linux that prints OS, hardware, and disk details beside the system's logo, with install scripts and build steps.
 - [bloodkit](https://github.com/ilyasakin/bloodkit) - Virtual Bash shell and in-memory VFS in pure Blood with a native CLI, C ABI, zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages.
