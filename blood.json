@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 204,
+  "total": 211,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 86
+      "count": 88
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 55
+      "count": 58
     },
     {
       "id": "examples",
@@ -43,7 +43,7 @@
     {
       "id": "benchmarks",
       "title": "Benchmarks & Verification",
-      "count": 7
+      "count": 9
     },
     {
       "id": "community",
@@ -631,7 +631,7 @@
       "name": "blood-web-md",
       "slug": "blood-web-md",
       "url": "https://github.com/raquezha/blood-web-md",
-      "description": "Experimental Markdown-to-HTML library for Blood-web, adding footnotes and native multi-language code highlighting using Blood 0.0.25.",
+      "description": "Experimental Markdown-to-HTML library for Blood-web, adding footnotes and native multi-language code highlighting.",
       "category": "packages",
       "section": "Standard Library & Packages",
       "origin": "community",
@@ -653,6 +653,20 @@
       "github": {
         "owner": "Punit-Choudhary",
         "repo": "blood_faker"
+      }
+    },
+    {
+      "name": "Bloodbank",
+      "slug": "bloodbank",
+      "url": "https://github.com/danielgtmn/bloodbank",
+      "description": "Experimental distributed document database written in Blood, modelled after Azure Cosmos DB, with Raft replication and an automatic index on every field.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "danielgtmn",
+        "repo": "bloodbank"
       }
     },
     {
@@ -1129,6 +1143,20 @@
       "github": {
         "owner": "infinitytmbots",
         "repo": "mqtt.blood"
+      }
+    },
+    {
+      "name": "nldate",
+      "slug": "nldate",
+      "url": "https://github.com/JellyPork/blood-nldate",
+      "description": "Experimental library that finds dates, times and ranges in English and Spanish text.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JellyPork",
+        "repo": "blood-nldate"
       }
     },
     {
@@ -1678,6 +1706,20 @@
       }
     },
     {
+      "name": "bffmpeg",
+      "slug": "bffmpeg",
+      "url": "https://github.com/ChargingTrex/bffmpeg",
+      "description": "Pure-Blood zero-FFI media CLI and library for WAV/PCM audio, ISO BMFF/MP4 probing and PCM muxing, and image filtering.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ChargingTrex",
+        "repo": "bffmpeg"
+      }
+    },
+    {
       "name": "bgit",
       "slug": "bgit",
       "url": "https://github.com/AzrielTheHellrazor/bgit",
@@ -1703,6 +1745,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "bgzip",
+      "slug": "bgzip",
+      "url": "https://github.com/ChargingTrex/bgzip",
+      "description": "Pure-Blood zero-FFI RFC 1952 gzip and RFC 1951 DEFLATE/INFLATE library and drop-in CLI with GNU gzip interoperability.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ChargingTrex",
+        "repo": "bgzip"
       }
     },
     {
@@ -1801,6 +1857,20 @@
       "github": {
         "owner": "lkukec22",
         "repo": "blood-search"
+      }
+    },
+    {
+      "name": "blood-traces",
+      "slug": "blood-traces",
+      "url": "https://github.com/AgnostAI/blood-traces",
+      "description": "OpenTelemetry trace server and CLI written in Blood that stores agent spans in a single SQLite file and answers questions about them through SQL, a web UI, or an MCP server.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "AgnostAI",
+        "repo": "blood-traces"
       }
     },
     {
@@ -2752,6 +2822,20 @@
       }
     },
     {
+      "name": "blood-ai-bench",
+      "slug": "blood-ai-bench",
+      "url": "https://github.com/Mohammed-Darrige/blood-ai-bench",
+      "description": "Parity-verified Blood 0.0.26 versus Rust (`x86-64-v3`) and Python (NumPy, HuggingFace `tokenizers`) benchmark on hybrid search (BM25 + 384d cosine + RRF) and byte-level BPE, with P-core pinning, incremental check timings, and freestanding WASM size measurements.",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Mohammed-Darrige",
+        "repo": "blood-ai-bench"
+      }
+    },
+    {
       "name": "blood-cassette",
       "slug": "blood-cassette",
       "url": "https://github.com/lestercrafton/blood-cassette",
@@ -2763,6 +2847,20 @@
       "github": {
         "owner": "lestercrafton",
         "repo": "blood-cassette"
+      }
+    },
+    {
+      "name": "crap4blood",
+      "slug": "crap4blood",
+      "url": "https://github.com/tomiwu/crap4blood",
+      "description": "CRAP score tool that combines `blood map` cyclomatic complexity with LCOV line coverage for each function of a Blood project (pre-alpha, tested on Blood `0.0.25`).",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tomiwu",
+        "repo": "crap4blood"
       }
     },
     {
