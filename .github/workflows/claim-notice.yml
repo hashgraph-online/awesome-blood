@@ -65,4 +65,4 @@ jobs:
           SINCE: ${{ inputs.since }}
           DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
           PROGRAM: ${{ steps.tools.outputs.program }}
-        run: '"$PROGRAM" claims notify --pr-number "$PR_NUMBER" --since "$SINCE" ${DRY_RUN:+"$DRY_RUN"}'
+        run: '"$PROGRAM" claims notify --pr-number "$PR_NUMBER" --since "$SINCE" --announcement .github/announcement.json ${DRY_RUN:+"$DRY_RUN"}'
