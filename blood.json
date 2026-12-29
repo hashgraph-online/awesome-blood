@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 179,
+  "total": 180,
   "categories": [
     {
       "id": "official",
@@ -18,7 +18,7 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 6
+      "count": 7
     },
     {
       "id": "packages",
@@ -233,6 +233,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "Blood Runes",
+      "slug": "blood-runes",
+      "url": "https://github.com/aewing/blood-runes",
+      "description": "Port of the Svelte 5 compiler to Blood, with a type checker and a language server for Svelte, tested against the original compiler's output (pre-1.0, built with Blood `0.0.26`).",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "aewing",
+        "repo": "blood-runes"
       }
     },
     {
