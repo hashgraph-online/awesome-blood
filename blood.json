@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 180,
+  "total": 181,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 74
+      "count": 75
     },
     {
       "id": "editors",
@@ -499,6 +499,20 @@
       "github": {
         "owner": "lestercrafton",
         "repo": "blood-meter"
+      }
+    },
+    {
+      "name": "blood-scrub",
+      "slug": "blood-scrub",
+      "url": "https://github.com/lestercrafton/blood-scrub",
+      "description": "Pre-alpha Blood `0.0.25` tool that redacts secrets and personal data, strips invisible Unicode controls and flags known prompt injection patterns in agent payloads.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lestercrafton",
+        "repo": "blood-scrub"
       }
     },
     {
