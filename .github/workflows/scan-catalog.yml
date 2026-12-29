@@ -220,25 +220,25 @@ jobs:
         with:
           name: release-plan
           path: ${{ runner.temp }}/plan
-      - name: Install Blood 0.0.25
+      - name: Install Blood 0.0.26
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          file=blood-0.0.25-linux-x86_64.tar.gz
-          curl --proto '=https' --proto-redir '=https' -fsSL --retry 3 --max-time 300 -o "$file" "https://github.com/anomalyco/blood/releases/download/v0.0.25/$file"
-          echo "0c5e90877eda2a174500dbe02f37b35b0c5e771a7e60919b3eb42cb517fd7e84  $file" | sha256sum -c -
+          file=blood-0.0.26-linux-x86_64.tar.gz
+          curl --proto '=https' --proto-redir '=https' -fsSL --retry 3 --max-time 300 -o "$file" "https://github.com/anomalyco/blood/releases/download/v0.0.26/$file"
+          echo "48d8559540831112ae35d5699db990eec5176566eee8e3ac29505fd34e62c1e6  $file" | sha256sum -c -
           mkdir compiler
           tar -xzf "$file" -C compiler
       # Update these pins after checking the compiler's install and check behavior.
       - name: Prepare the current Blood release for replay
         env:
-          CURRENT: 0.0.25
-          SHA256: 0c5e90877eda2a174500dbe02f37b35b0c5e771a7e60919b3eb42cb517fd7e84
+          CURRENT: 0.0.26
+          SHA256: 48d8559540831112ae35d5699db990eec5176566eee8e3ac29505fd34e62c1e6
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           echo "REPLAY_VERSION=$CURRENT" >> "$GITHUB_ENV"
-          if [[ "$CURRENT" == 0.0.25 ]]; then exit 0; fi
+          if [[ "$CURRENT" == 0.0.26 ]]; then exit 0; fi
           file="blood-$CURRENT-linux-x86_64.tar.gz"
           curl --proto '=https' --proto-redir '=https' -fsSL --retry 3 --max-time 300 -o "$file" "https://github.com/anomalyco/blood/releases/download/v$CURRENT/$file"
           echo "$SHA256  $file" | sha256sum -c -
@@ -255,7 +255,7 @@ jobs:
           mkdir "$RUNNER_TEMP/projects"
           blood=$(find "$RUNNER_TEMP/compiler" -maxdepth 2 -type f -name blood -perm -u+x -print -quit)
           extra=()
-          if [[ "$REPLAY_VERSION" != 0.0.25 ]]; then
+          if [[ "$REPLAY_VERSION" != 0.0.26 ]]; then
             current=$(find "$RUNNER_TEMP/replay" -maxdepth 2 -type f -name blood -perm -u+x -print -quit)
             extra=(--also-blood "$current" --also-version "$REPLAY_VERSION")
           fi
