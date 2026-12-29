@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 177,
+  "total": 179,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 45
+      "count": 47
     },
     {
       "id": "examples",
@@ -1888,6 +1888,20 @@
       }
     },
     {
+      "name": "Mumbles Ask",
+      "slug": "mumbles-ask",
+      "url": "https://github.com/Vyeche/Mumbles/tree/main/agents/blood",
+      "description": "Experimental command-line tool and MCP server that lets AI agents ask a person one short question, answered by voice on Linux with Mumbles and a Ulanzi Vibe Key.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Vyeche",
+        "repo": "Mumbles"
+      }
+    },
+    {
       "name": "ninelives-away",
       "slug": "ninelives-away",
       "url": "https://github.com/Vyeche/NineLives/blob/main/tools/away/README.md",
@@ -1899,6 +1913,20 @@
       "github": {
         "owner": "Vyeche",
         "repo": "NineLives"
+      }
+    },
+    {
+      "name": "pagola",
+      "slug": "pagola",
+      "url": "https://github.com/maulanashalihin/pagola-pdf",
+      "description": "Native Blood CLI that renders HTML templates filled with JSON data into print-ready PDFs through blood-browser, with 14 templates and design playbooks.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "maulanashalihin",
+        "repo": "pagola-pdf"
       }
     },
     {
