@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 163,
+  "total": 166,
   "categories": [
     {
       "id": "official",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 19
+      "count": 22
     },
     {
       "id": "benchmarks",
@@ -1898,6 +1898,20 @@
       "host": "bloodbyexample.com"
     },
     {
+      "name": "Blood Tank",
+      "slug": "blood-tank",
+      "url": "https://github.com/CyrisXD/blood-tank",
+      "description": "Tilt-controlled fluid simulation for homebrew-enabled PS5 consoles, with physics, software rendering and sound written in Blood and a small C layer for the console's screen, controller and speakers.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "CyrisXD",
+        "repo": "blood-tank"
+      }
+    },
+    {
       "name": "blooddoom",
       "slug": "blooddoom",
       "url": "https://github.com/ilyasakin/blooddoom",
@@ -2038,6 +2052,20 @@
       }
     },
     {
+      "name": "fondasi-blood-cf",
+      "slug": "fondasi-blood-cf",
+      "url": "https://github.com/maulanashalihin/fondasi-blood-cf",
+      "description": "Fullstack Blood app (auth, todos/notes, JSON API) compiled to WebAssembly and deployed on Cloudflare Workers with a Durable Object for DO SQLite storage.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "maulanashalihin",
+        "repo": "fondasi-blood-cf"
+      }
+    },
+    {
       "name": "Keshi",
       "slug": "keshi",
       "url": "https://github.com/cloudyonthemic/keshi",
@@ -2133,6 +2161,20 @@
       "github": {
         "owner": "TryWorld2026",
         "repo": "vein"
+      }
+    },
+    {
+      "name": "Zipper B",
+      "slug": "zipper-b",
+      "url": "https://github.com/maulanashalihin/zipperb",
+      "description": "Preview-first macOS archive utility written in Blood, with native ZIP/TAR/GZ support, bsdtar fallback for RAR/7Z, and a headless CLI companion.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "maulanashalihin",
+        "repo": "zipperb"
       }
     },
     {
