@@ -141,6 +141,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Affinity](https://github.com/phren0logy/blood-affinity) - Experimental CPU library for tokenizing text, reading SafeTensors weights and computing token embeddings.
 - [amqp.blood](https://github.com/infinitytmbots/amqp.blood) - RabbitMQ and AMQP 0-9-1 client library for Blood language.
 - [aorte](https://github.com/elcoosp/aorte) - CLI experience layer for Blood with man pages, completions, config provenance, and a zero-allocation argv scanner.
+- [aortix](https://github.com/pichxyaponn/aortix) - Zero-dependency HTTP/1.1 web framework for Blood (0.0.26) with AOT static dispatch, bounded chunked decoding, gzip compression, OpenAPI 3.1 + Scalar UI, and 422 schema validation.
 - [Artery](https://github.com/DavideCarvalho/artery) - Batteries-included framework for Blood, with controllers, an ORM, an HTTP server and auth.
 - [Avidity](https://github.com/phren0logy/blood-avidity) - Passage ranking library with lexical search and MaxSim reranking over supplied token embeddings.
 - [batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, ported from Ratatui.
