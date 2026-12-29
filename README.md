@@ -186,6 +186,8 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [clot](https://github.com/elcoosp/clot) - Native Blood ORM with typed queries, relations, versioned migrations, and a CLI on top of spatter and sql.
 - [coag](https://github.com/elcoosp/coag) - Campaign engine for Blood's property-testing and fuzzing stack with a persistent minimised corpus, parallel coverage-guided campaigns, and replayable `bt1_` witnesses.
 - [Czernina](https://github.com/immannino/czernina) - DuckDB adapter for the Blood `sql` package, using a C shim over `libduckdb`.
+- [dag.blood](https://github.com/calionauta/dag.blood) - Durable DAG and cyclic-graph workflow engine and agent governance runtime for Blood, backed by SQLite with an embedded Datastar v1 dashboard.
+- [datastar.blood](https://github.com/calionauta/datastar.blood) - Zero-dependency Datastar v1 SDK for Blood with an embedded v1.0.5 client bundle, typed attribute builders, and a built-in linter.
 - [discord.blood](https://github.com/infinitytmbots/discord.blood) - Modular Discord API v10 bot library for Blood with typed events, slash commands, sharding, Opus/DAVE voice, Redis scaling, and offline testing for Blood language.
 - [discord_rpc](https://github.com/nntechnn/discord_rpc) - Discord RPC (Discord Rich Presence) client written in Blood.
 - [evm](https://github.com/AlifRetro19/blood-evm) - Read-only EVM JSON-RPC client for block number, native balance, and ERC-20 balanceOf over HTTP with exact U256 decimal output and no signing or keys.
@@ -197,6 +199,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Heme](https://github.com/carlosxfelipe/heme) - FastAPI-inspired HTTP API framework for Blood with compile-time OpenAPI 3.1 schemas and Scalar docs.
 - [hemocharts](https://github.com/fcaravaca/hemocharts) - Data visualization library for Blood with 35 chart types and a zero-dependency core.
 - [hemocyte](https://github.com/Fred-grais/hemocyte) - Background job library for Blood that keeps jobs in the application's own PostgreSQL or SQLite database, with retries, delays, and transactional enqueueing.
+- [holidays](https://github.com/dazaun/holidays-blood) - Pre-alpha library that calculates the public holidays and working days of 36 countries and their regions, compared line by line with the Python package it ports.
 - [html-sanitizer.blood](https://github.com/distortriver/html-sanitizer.blood) - Allowlist HTML sanitizer for untrusted input, tested against known XSS payloads and not independently audited.
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Formats and parses human-readable numbers, byte sizes, durations, and relative times in Blood.
 - [Kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework for Blood with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.
@@ -207,6 +210,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - Pure-Blood MongoDB client with pooling, replica set failover & transactions for Blood language.
 - [mqtt.blood](https://github.com/infinitytmbots/mqtt.blood) - MQTT 5 and 3.1.1 client library for Blood language.
 - [nldate](https://github.com/JellyPork/blood-nldate) - Experimental library that finds dates, times and ranges in English and Spanish text.
+- [Notation Durable](https://github.com/notationlabs/durable) - Durable workflow execution backed by bsqlite.
 - [Octet](https://github.com/SilentBless/octet) - Generates a zero-copy reader and a writer that fills in lengths and checksums from one binary layout.
 - [opendrive_xml](https://github.com/Ftoy99/opendrive_xml) - Work with ASAM OpenDRIVE maps: read .xodr, follow its roads, and build lanes with links, road edges, signs, lights and parking places.
 - [osm_xml](https://github.com/Ftoy99/osm_xml) - Work with OpenStreetMap data: read .osm and .osm.pbf, find places, measure areas, plan routes, and get roads with lanes, speeds and signs.
@@ -346,6 +350,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-ai-bench](https://github.com/Mohammed-Darrige/blood-ai-bench) - Parity-verified Blood 0.0.26 versus Rust (`x86-64-v3`) and Python (NumPy, HuggingFace `tokenizers`) benchmark on hybrid search (BM25 + 384d cosine + RRF) and byte-level BPE, with P-core pinning, incremental check timings, and freestanding WASM size measurements.
 - [blood-cassette](https://github.com/lestercrafton/blood-cassette) - Deterministic AI agent eval, linear-type cassette replay, RFC 8785 JCS canonicalization, and 5-class fault-injection harness in Blood (v0.2.0, pre-alpha, tested on Blood `0.0.21`).
 - [crap4blood](https://github.com/tomiwu/crap4blood) - CRAP score tool that combines `blood map` cyclomatic complexity with LCOV line coverage for each function of a Blood project (pre-alpha, tested on Blood `0.0.25`).
+- [fast-anything-blood](https://github.com/ChargingTrex/fast-anything-blood) - Agent skill and interleaved benchmarking harness for profiling Blood workloads and porting CPU-bound hotspots to verified Blood cdylib or wasm32 modules (Blood 0.0.26, pre-alpha).
 - [guardian-tools](https://github.com/build-on-blood/guardian-tools) - Testing tools for safety guardians and saved state, including a Blood sensor-feed fault-rule simulator and a settings-save stress bench.
 - [QR2953](https://github.com/aadct/qr2953) - Reproducible freestanding WebAssembly size and speed benchmark comparing Blood 0.0.25, Rust, and Zig against the 2,953-byte QR v40-L limit.
 - [Verification Library](https://github.com/anomalyco/blood/blob/dev/pkg/verify/README.md) - Pure Blood property-based, differential, simulation, model-checking, conformance, refinement, liveness, and concurrency exploration engines.
