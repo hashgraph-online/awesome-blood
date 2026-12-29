@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 181,
+  "total": 182,
   "categories": [
     {
       "id": "official",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 22
+      "count": 23
     },
     {
       "id": "benchmarks",
@@ -2315,6 +2315,20 @@
       "github": {
         "owner": "Marusame00",
         "repo": "OpenShelf"
+      }
+    },
+    {
+      "name": "SpatterShot",
+      "slug": "spattershot",
+      "url": "https://github.com/ahmethacibalgil/spattershot",
+      "description": "Screenshot tool for macOS, Windows and Linux that finds sensitive text with on-device OCR and redacts it, written mostly in Blood with native platform bridges.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ahmethacibalgil",
+        "repo": "spattershot"
       }
     },
     {
