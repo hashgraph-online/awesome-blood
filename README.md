@@ -134,6 +134,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-preflight](https://github.com/lestercrafton/blood-preflight) - Cross-version Blood (`0.0.21` to `0.0.25`) compatibility checker, normalized JSON diagnostic adapter, `package.blood` capability auditor, and cross-language parse-error fix-hint engine (pre-alpha, tested on Blood `0.0.21`).
 - [Bloodpack](https://github.com/ananjaemin/bloodpack) - Standalone React Native bundler written in pure Blood.
 - [Compiler Source](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Self-hosting Blood compiler implementation with a pipeline map covering parsing, checking, ownership, code generation, linking, diagnostics, linting, and LSP.
+- [Setup Blood Verified](https://github.com/AkashPriyadarshii/setup-blood) - Composite GitHub Action installing official Blood releases with fresh SHA-256 verification and archive-only caching across Linux x64/arm64, macOS arm64, and Windows x64.
 
 ## Standard Library & Packages
 - [amqp.blood](https://github.com/infinitytmbots/amqp.blood) - RabbitMQ and AMQP 0-9-1 client library for Blood language.
