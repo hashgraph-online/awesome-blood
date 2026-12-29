@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 166,
+  "total": 171,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 68
+      "count": 70
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 40
+      "count": 43
     },
     {
       "id": "examples",
@@ -922,6 +922,20 @@
       }
     },
     {
+      "name": "Octet",
+      "slug": "octet",
+      "url": "https://github.com/SilentBless/octet",
+      "description": "Generates a zero-copy reader and a writer that fills in lengths and checksums from one binary layout.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "SilentBless",
+        "repo": "octet"
+      }
+    },
+    {
       "name": "Oxy",
       "slug": "oxy",
       "url": "https://github.com/mysbryce/oxy",
@@ -1185,6 +1199,20 @@
       "github": {
         "owner": "elcoosp",
         "repo": "trabecule"
+      }
+    },
+    {
+      "name": "typeo",
+      "slug": "typeo",
+      "url": "https://github.com/usman1100/typeo",
+      "description": "Typed MongoDB object-document mapper for Blood that checks fields, value types and IDs in queries at compile time, for test data only while Blood and its TLS are pre-production.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "usman1100",
+        "repo": "typeo"
       }
     },
     {
@@ -1552,6 +1580,20 @@
       }
     },
     {
+      "name": "bloodyframes",
+      "slug": "bloodyframes",
+      "url": "https://github.com/tuancookiez-hub/bloodyframes",
+      "description": "Makes videos from code, with a preview, an editor in the browser, and MP4 export, written in Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tuancookiez-hub",
+        "repo": "bloodyframes"
+      }
+    },
+    {
       "name": "bloodywasm-optimizer",
       "slug": "bloodywasm-optimizer",
       "url": "https://github.com/ilyasakin/bloodywasm-optimizer",
@@ -1692,6 +1734,20 @@
       }
     },
     {
+      "name": "ccsync",
+      "slug": "ccsync",
+      "url": "https://github.com/aoprisan/ccsync/tree/main/blood",
+      "description": "Claude Code sync and backup CLI written in Blood, with git sync, encrypted archives, profiles, and a TUI.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "aoprisan",
+        "repo": "ccsync"
+      }
+    },
+    {
       "name": "hematoma",
       "slug": "hematoma",
       "url": "https://github.com/AhmetSIRIM/hematoma",
@@ -1745,6 +1801,20 @@
       "github": {
         "owner": "nicosuave",
         "repo": "iceblood"
+      }
+    },
+    {
+      "name": "ninelives-away",
+      "slug": "ninelives-away",
+      "url": "https://github.com/Vyeche/NineLives/blob/main/tools/away/README.md",
+      "description": "Read-only report of which kitty terminal tabs finished, failed, or waited for you while you were away, with build steps and tests.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Vyeche",
+        "repo": "NineLives"
       }
     },
     {
