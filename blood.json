@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 221,
+  "total": 222,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 95
+      "count": 96
     },
     {
       "id": "editors",
@@ -1255,6 +1255,20 @@
       "github": {
         "owner": "JellyPork",
         "repo": "blood-nldate"
+      }
+    },
+    {
+      "name": "Notation Durable",
+      "slug": "notation-durable",
+      "url": "https://github.com/notationlabs/durable",
+      "description": "Durable workflow execution backed by bsqlite.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "notationlabs",
+        "repo": "durable"
       }
     },
     {
