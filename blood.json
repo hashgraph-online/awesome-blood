@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 184,
+  "total": 188,
   "categories": [
     {
       "id": "official",
@@ -18,7 +18,7 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 7
+      "count": 8
     },
     {
       "id": "packages",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 48
+      "count": 51
     },
     {
       "id": "examples",
@@ -303,6 +303,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "vite-plugin-blood",
+      "slug": "vite-plugin-blood",
+      "url": "https://github.com/blazee5/vite-plugin-blood",
+      "description": "Vite plugin that imports `.blood` files from TypeScript, compiling them to WebAssembly and generating type declarations.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "blazee5",
+        "repo": "vite-plugin-blood"
       }
     },
     {
@@ -1510,6 +1524,20 @@
       }
     },
     {
+      "name": "bgit",
+      "slug": "bgit",
+      "url": "https://github.com/AzrielTheHellrazor/bgit",
+      "description": "Minimal 3-panel Git TUI written in Blood using pkg/tui, with status, commits, colorized diffs, staging, and a commit modal.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "AzrielTheHellrazor",
+        "repo": "bgit"
+      }
+    },
+    {
       "name": "bgrep",
       "slug": "bgrep",
       "url": "https://github.com/anomalyco/blood/blob/dev/apps/bgrep/README.md",
@@ -1832,6 +1860,20 @@
       }
     },
     {
+      "name": "bwatch",
+      "slug": "bwatch",
+      "url": "https://github.com/AzrielTheHellrazor/bwatch",
+      "description": "Cross-platform file watcher and command runner written in Blood on top of pkg/watch, with extension filtering, debounce, and gitignore support.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "AzrielTheHellrazor",
+        "repo": "bwatch"
+      }
+    },
+    {
       "name": "bwho",
       "slug": "bwho",
       "url": "https://github.com/gonzalogjuka/bwho",
@@ -1871,6 +1913,20 @@
       "github": {
         "owner": "phren0logy",
         "repo": "blood-fibril"
+      }
+    },
+    {
+      "name": "harun",
+      "slug": "harun",
+      "url": "https://github.com/ahmethacibalgil/harun",
+      "description": "Replays requests copied from browser DevTools as cURL with the TLS, HTTP/2 and HTTP/3 fingerprint of that browser, for macOS and Linux.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ahmethacibalgil",
+        "repo": "harun"
       }
     },
     {
