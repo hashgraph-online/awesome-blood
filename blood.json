@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 222,
+  "total": 223,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 96
+      "count": 97
     },
     {
       "id": "editors",
@@ -933,6 +933,20 @@
       "github": {
         "owner": "immannino",
         "repo": "czernina"
+      }
+    },
+    {
+      "name": "dag.blood",
+      "slug": "dag-blood",
+      "url": "https://github.com/calionauta/dag.blood",
+      "description": "Durable DAG and cyclic-graph workflow engine and agent governance runtime for Blood, backed by SQLite with an embedded Datastar v1 dashboard.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "calionauta",
+        "repo": "dag.blood"
       }
     },
     {
