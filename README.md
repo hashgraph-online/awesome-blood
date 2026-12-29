@@ -188,6 +188,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Heme](https://github.com/carlosxfelipe/heme) - FastAPI-inspired HTTP API framework for Blood with compile-time OpenAPI 3.1 schemas and Scalar docs.
 - [hemocharts](https://github.com/fcaravaca/hemocharts) - Data visualization library for Blood with 35 chart types and a zero-dependency core.
 - [hemocyte](https://github.com/Fred-grais/hemocyte) - Background job library for Blood that keeps jobs in the application's own PostgreSQL or SQLite database, with retries, delays, and transactional enqueueing.
+- [holidays](https://github.com/dazaun/holidays-blood) - Pre-alpha library that calculates the public holidays and working days of 36 countries and their regions, compared line by line with the Python package it ports.
 - [html-sanitizer.blood](https://github.com/distortriver/html-sanitizer.blood) - Allowlist HTML sanitizer for untrusted input, tested against known XSS payloads and not independently audited.
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Formats and parses human-readable numbers, byte sizes, durations, and relative times in Blood.
 - [Kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework for Blood with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.
