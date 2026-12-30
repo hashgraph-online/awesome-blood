@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 255,
+  "total": 260,
   "categories": [
     {
       "id": "official",
@@ -18,12 +18,12 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 9
+      "count": 11
     },
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 107
+      "count": 108
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 70
+      "count": 72
     },
     {
       "id": "examples",
@@ -292,6 +292,20 @@
       }
     },
     {
+      "name": "Bloodproof",
+      "slug": "bloodproof",
+      "url": "https://github.com/LfJohnVo/bloodproof",
+      "description": "Four agent skills for Blood that cover HTTP and SQL services, effects, verification and upgrades, with example packages that CI checks on a pinned release.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "LfJohnVo",
+        "repo": "bloodproof"
+      }
+    },
+    {
       "name": "Compiler Source",
       "slug": "compiler-source",
       "url": "https://github.com/anomalyco/blood/blob/dev/compiler/README.md",
@@ -317,6 +331,20 @@
       "github": {
         "owner": "jagreehal",
         "repo": "errpath-blood"
+      }
+    },
+    {
+      "name": "Freshblood",
+      "slug": "freshblood",
+      "url": "https://github.com/Thorx373/freshblood",
+      "description": "GitHub Action that updates a Blood project to each new release with `blood rewrite`, runs its checks and tests, and opens a pull request reporting the result.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Thorx373",
+        "repo": "freshblood"
       }
     },
     {
@@ -1059,6 +1087,20 @@
       "github": {
         "owner": "calionauta",
         "repo": "datastar.blood"
+      }
+    },
+    {
+      "name": "dateutil",
+      "slug": "dateutil",
+      "url": "https://github.com/dazaun/dateutil-blood",
+      "description": "Pre-alpha library that reads written dates in many forms, reads ISO 8601, and does calendar arithmetic, compared with the Python package it ports.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "dazaun",
+        "repo": "dateutil-blood"
       }
     },
     {
@@ -2126,6 +2168,20 @@
       }
     },
     {
+      "name": "Bleeding Frog",
+      "slug": "bleeding-frog",
+      "url": "https://github.com/DreamwareDevelopment/BleedingFrog",
+      "description": "Headless site crawler, 58-rule SEO, GEO, security, performance and CWV auditor, link-graph triage engine, and 12-tool stdio MCP server written in Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "DreamwareDevelopment",
+        "repo": "BleedingFrog"
+      }
+    },
+    {
       "name": "blood-dav",
       "slug": "blood-dav",
       "url": "https://github.com/blood-labs/blood-dav",
@@ -2851,6 +2907,20 @@
       "github": {
         "owner": "Vyeche",
         "repo": "TerminalLauncher"
+      }
+    },
+    {
+      "name": "tourniquet",
+      "slug": "tourniquet",
+      "url": "https://github.com/Andrea-Cavallo/tourniquet",
+      "description": "Local code index for JavaScript and TypeScript repositories that finds definitions, callers and the impact of a change, usable as a CLI or an MCP server for coding agents.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Andrea-Cavallo",
+        "repo": "tourniquet"
       }
     },
     {
