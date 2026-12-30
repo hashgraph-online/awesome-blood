@@ -119,6 +119,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 ## Documentation
 
 - [Blood Guides](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md) - Index of the offline `blood guide` reference cards covering syntax, ownership, effects, packages, testing, UI, performance, FFI, and style.
+- [bloodbank](https://bloodbank.sh) - Unofficial package index with auto-generated API documentation for every public `package.blood` on GitHub, showing each package's compiler-enforced capability requirements.
 - [Bloodhound](https://github.com/dylang/bloodhound) - Syntax highlighting and code explanations for Blood files on GitHub.
 - [Build Targets](https://github.com/anomalyco/blood/blob/dev/docs/targets.md) - Supported compilation targets, output kinds, platform prerequisites, and experimental target status.
 - [Effects Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/effects.md) - How `needs`, `fails`, `provide`, services, and layers make side effects explicit and tests deterministic.
