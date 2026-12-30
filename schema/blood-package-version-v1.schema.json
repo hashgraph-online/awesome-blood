@@ -18,11 +18,19 @@
     "tag": { "type": ["string", "null"], "maxLength": 200, "pattern": "^[A-Za-z0-9_][A-Za-z0-9._+-]*$" },
     "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
     "checksum": { "type": ["string", "null"], "pattern": "^blake3:[0-9a-f]{64}$" },
+    "grants": {
+      "type": "array", "maxItems": 64,
+      "items": { "type": "string", "maxLength": 1024, "pattern": "^Grant \\{ via: \\[\"[A-Za-z_][A-Za-z0-9_.-]*\"(?:, \"[A-Za-z_][A-Za-z0-9_.-]*\")+\\], caps: \\[\\.(?:Fs|Net|Process|Env|Stdio|Tty|Clock|Random|Db|Scheduler)(?:, \\.(?:Fs|Net|Process|Env|Stdio|Tty|Clock|Random|Db|Scheduler))*\\] \\}$" }
+    },
     "cli_flags": {
       "type": "array", "maxItems": 128,
       "items": { "type": "string", "maxLength": 128, "pattern": "^(--caps|--allow-ffi|--allow-callback|[A-Za-z_][A-Za-z0-9_.,]*)$" }
     },
     "native": { "type": ["boolean", "null"] },
+    "dependency_free": {
+      "type": "boolean",
+      "description": "True only when the compiler reported an empty dependency list during both the initial install and checksum replay. Missing means unknown."
+    },
     "dependencies": {
       "type": "array", "maxItems": 128,
       "items": {
@@ -41,7 +49,7 @@
       "type": ["array", "null"], "maxItems": 128,
       "items": { "type": "string", "maxLength": 360, "pattern": "^[a-z0-9_.-]+/[a-z0-9_.-]+/[A-Za-z0-9_./-]*$" }
     },
-    "install_failure": { "enum": [null, "resolve", "permissions", "capability-limit", "identity", "dependencies", "replay"] },
+    "install_failure": { "enum": [null, "resolve", "permissions", "capability-limit", "identity", "dependencies", "replay", "reserved-name", "local-dependency"] },
     "license": { "type": "string", "maxLength": 128, "pattern": "^[A-Za-z0-9][A-Za-z0-9.+() -]*$" },
     "blood_version": { "type": "string", "maxLength": 48, "pattern": "^[0-9]+[.][0-9]+[.][0-9]+$" },
     "install": { "enum": ["passed", "failed", "not-run"] },
