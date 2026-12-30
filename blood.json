@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 245,
+  "total": 246,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 66
+      "count": 67
     },
     {
       "id": "examples",
@@ -1857,6 +1857,20 @@
       "github": {
         "owner": "californiaAlmonds",
         "repo": "vein-code"
+      }
+    },
+    {
+      "name": "Aorta",
+      "slug": "aorta",
+      "url": "https://github.com/CoreyRo/Aorta",
+      "description": "AI coding harness written in Blood for Windows x64 that proposes edits using local Blood documentation, compiler diagnostics and test results.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "CoreyRo",
+        "repo": "Aorta"
       }
     },
     {
