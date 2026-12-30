@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 255,
+  "total": 256,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 70
+      "count": 71
     },
     {
       "id": "examples",
@@ -2851,6 +2851,20 @@
       "github": {
         "owner": "Vyeche",
         "repo": "TerminalLauncher"
+      }
+    },
+    {
+      "name": "tourniquet",
+      "slug": "tourniquet",
+      "url": "https://github.com/Andrea-Cavallo/tourniquet",
+      "description": "Local code index for JavaScript and TypeScript repositories that finds definitions, callers and the impact of a change, usable as a CLI or an MCP server for coding agents.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Andrea-Cavallo",
+        "repo": "tourniquet"
       }
     },
     {
