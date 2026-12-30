@@ -319,7 +319,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 - [Bleedr](https://github.com/Dukko/bleedr) - Bleedr — Tinder-swipe RSS reader built in Blood Native for Miniflux, Karakeep, and an AI-agent reading taste MCP server.
 - [Blood By Example](https://bloodbyexample.com/) - Blood by Example is a hands-on tutorial for the Blood programming language, using annotated example programs.
-- [Blood Fall](https://github.com/rchasman/blood-fall) - Voice-first macOS desktop agent written in 100% pure Blood (0.0.27) with local Metal speech recognition, ScreenCaptureKit capture, fail-closed privacy masks, and 53.3% frozen 3-run Pass@1 on Realtime-Bench 1.5.
+- [Blood Fall](https://github.com/rchasman/blood-fall) - Voice-controlled macOS desktop agent written in Blood with local speech recognition, screen capture and privacy masks.
 - [Blood Tank](https://github.com/CyrisXD/blood-tank) - Tilt-controlled fluid simulation for homebrew-enabled PS5 consoles, with physics, software rendering and sound written in Blood and a small C layer for the console's screen, controller and speakers.
 - [blood-erp](https://github.com/JellyPork/blood-erp) - Experimental ERP on PostgreSQL with accounting, stock, sales, purchases and browser pages, which other repositories can extend with modules.
 - [blooddoom](https://github.com/ilyasakin/blooddoom) - DOOM .wad engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.
