@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 243,
+  "total": 245,
   "categories": [
     {
       "id": "official",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 30
+      "count": 32
     },
     {
       "id": "benchmarks",
@@ -3046,6 +3046,20 @@
       }
     },
     {
+      "name": "Hyssop",
+      "slug": "hyssop",
+      "url": "https://github.com/nathanhoulamy/hyssop",
+      "description": "PDF reader for macOS with Vim motions, highlights and notes, written in Blood with a small Objective-C layer.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nathanhoulamy",
+        "repo": "hyssop"
+      }
+    },
+    {
       "name": "Keshi",
       "slug": "keshi",
       "url": "https://github.com/cloudyonthemic/keshi",
@@ -3099,6 +3113,20 @@
       "github": {
         "owner": "louishuyng",
         "repo": "muoi"
+      }
+    },
+    {
+      "name": "onegig",
+      "slug": "onegig",
+      "url": "https://github.com/eladser/onegig",
+      "description": "Browser viewer for JSON files of 1 GB and more, with a size map, tables and full-file search, whose file reader is written in Blood and compiled to WebAssembly.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "eladser",
+        "repo": "onegig"
       }
     },
     {
