@@ -101,7 +101,8 @@ jobs:
           if [ "$(gh api "repos/$GH_REPO/contents/README.md?ref=$main" --jq .sha)" != "$README" ]; then echo "main moved on"; exit 0; fi
           gh api -X DELETE "repos/$GH_REPO/git/refs/heads/$BRANCH" 2>/dev/null || true
           gh api "repos/$GH_REPO/git/refs" -f "ref=refs/heads/$BRANCH" -f "sha=$main" --jq .ref
-          gh api -X PUT "repos/$GH_REPO/contents/blood.json" -f "branch=$BRANCH" -f "message=$TITLE" -f "content=$(base64 -w 0 new/blood.json)" \
+          base64 -w 0 new/blood.json > new/blood.json.b64
+          gh api -X PUT "repos/$GH_REPO/contents/blood.json" -f "branch=$BRANCH" -f "message=$TITLE" -F "content=@new/blood.json.b64" \
             -f "sha=$(gh api "repos/$GH_REPO/contents/blood.json?ref=$BRANCH" --jq .sha)" --jq '"HEAD_SHA=" + .commit.sha' >> "$GITHUB_ENV"
 
       - name: Open the pull request
