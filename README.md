@@ -167,6 +167,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood_faker](https://github.com/Punit-Choudhary/blood_faker) - Synthetic test data library for Blood with seeded, repeatable generators for people, addresses, companies, internet names, text, and money that also work in property tests.
 - [Bloodbank](https://github.com/danielgtmn/bloodbank) - Experimental distributed document database written in Blood, modelled after Azure Cosmos DB, with Raft replication and an automatic index on every field.
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - A Discord library for Blood.
+- [bloodmq](https://github.com/t-tiger/bloodmq) - Pre-alpha job queue for Blood on Redis or Valkey that shares queues with BullMQ v6, with a dashboard and an in-memory store for tests.
 - [BloodTorch](https://github.com/tribaxat/blood-torch) - Train small GPTs in Blood on CPU or CUDA, with no Python or PyTorch.
 - [bloody-agents](https://github.com/hlix-ai/bloody-agents) - Blood-native framework for durable agents, workflows, and graphs that runs the same code natively and on Cloudflare Workers, Vercel, Netlify, and Deno.
 - [bloody-impersonate](https://github.com/moxw/bloody-impersonate) - Experimental HTTP client library in pure Blood that reproduces browser TLS and HTTP/2 fingerprints, built on unaudited cryptography.
