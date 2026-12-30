@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 252,
+  "total": 253,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 69
+      "count": 70
     },
     {
       "id": "examples",
@@ -1885,6 +1885,20 @@
       "github": {
         "owner": "californiaAlmonds",
         "repo": "vein-code"
+      }
+    },
+    {
+      "name": "agent-diff",
+      "slug": "agent-diff",
+      "url": "https://github.com/ChargingTrex/agent-diff",
+      "description": "Pure-Blood zero-FFI structural and line diff checker, error spotter, root-cause tracer, and Git worktree conflict detector for coding agents.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ChargingTrex",
+        "repo": "agent-diff"
       }
     },
     {
