@@ -210,6 +210,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [liquid](https://github.com/sebastienros/bouze/blob/main/pkg/liquid/README.md) - Zero-dependency Liquid template engine in pure Blood with no host capabilities (`caps: []`), configurable parser and runtime options, host hooks, and Golden Liquid compliance tests.
 - [live.blood](https://github.com/calionauta/live.blood) - Typed live state codec and SSE transport for Blood servers and zero-import ui.web Wasm clients, with Native and Datastar wire formats.
 - [Matron](https://github.com/devgyurak/matron) - Pre-alpha admin package for Blood apps that turns structs deriving `sql.Table` into server-rendered screens to list, search, create, edit and delete rows in SQLite or PostgreSQL, with app-supplied identity and permissions.
+- [Menstrual Blood Engine](https://github.com/ThreeNativeHQ/menstrual-blood) - Early port of the Unity 6000.7 API to Blood, running WebGPU in the browser and native on Linux.
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - Pure-Blood MongoDB client with pooling, replica set failover & transactions for Blood language.
 - [mqtt.blood](https://github.com/infinitytmbots/mqtt.blood) - MQTT 5 and 3.1.1 client library for Blood language.
 - [nldate](https://github.com/JellyPork/blood-nldate) - Experimental library that finds dates, times and ranges in English and Spanish text.
