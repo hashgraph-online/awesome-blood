@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 223,
+  "total": 227,
   "categories": [
     {
       "id": "official",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 58
+      "count": 60
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 26
+      "count": 28
     },
     {
       "id": "benchmarks",
@@ -2098,6 +2098,20 @@
       }
     },
     {
+      "name": "bloodscent",
+      "slug": "bloodscent",
+      "url": "https://github.com/sergeakeen/bloodscent",
+      "description": "Offline full-text search for PDF, Office, email and text files with its own index, as a command line for Linux and Windows, a Windows app, and an MCP server, built from source.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "sergeakeen",
+        "repo": "bloodscent"
+      }
+    },
+    {
       "name": "Bloody",
       "slug": "bloody",
       "url": "https://github.com/Fred-grais/bloody",
@@ -2291,6 +2305,20 @@
       "github": {
         "owner": "aoprisan",
         "repo": "ccsync"
+      }
+    },
+    {
+      "name": "Cyclops",
+      "slug": "cyclops",
+      "url": "https://github.com/jimnguyendev/cyclops",
+      "description": "Headless browser for AI agents that runs and verifies action plans, with layout and painting in Blood and JavaScript execution in V8.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jimnguyendev",
+        "repo": "cyclops"
       }
     },
     {
@@ -2612,6 +2640,20 @@
       }
     },
     {
+      "name": "blood-erp",
+      "slug": "blood-erp",
+      "url": "https://github.com/JellyPork/blood-erp",
+      "description": "Experimental ERP on PostgreSQL with accounting, stock, sales, purchases and browser pages, which other repositories can extend with modules.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JellyPork",
+        "repo": "blood-erp"
+      }
+    },
+    {
       "name": "blooddoom",
       "slug": "blooddoom",
       "url": "https://github.com/ilyasakin/blooddoom",
@@ -2805,6 +2847,20 @@
       "github": {
         "owner": "cloudyonthemic",
         "repo": "keshi"
+      }
+    },
+    {
+      "name": "KindleDrop",
+      "slug": "kindledrop",
+      "url": "https://github.com/shekarsiri/kindledrop",
+      "description": "macOS app written in Blood with a C and Objective-C layer that browses, sends, converts, sorts and cleans up books on a Kindle Scribe connected by USB.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "shekarsiri",
+        "repo": "kindledrop"
       }
     },
     {
