@@ -272,6 +272,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bloodmotion](https://github.com/bikinmotion/bloodmotion) - Renders HyperFrames-style HTML, CSS, SVG, canvas and GSAP pages to MP4, WebM, MOV or GIF without a browser, using its own HTML and CSS engine written in Blood.
 - [bloodpdf](https://github.com/ilyasakin/bloodpdf) - Pure-Blood HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages.
 - [bloodreq](https://github.com/sn41lz/bloodreq) - Native HTTP/REST/GraphQL client, .http and Postman v2.1 collection runner, concurrent load tester, and embedded local Web UI written in Blood.
+- [bloodscent](https://github.com/sergeakeen/bloodscent) - Offline full-text search for PDF, Office, email and text files with its own index, as a command line for Linux and Windows, a Windows app, and an MCP server, built from source.
 - [Bloody](https://github.com/Fred-grais/bloody) - Interactive console for Blood projects that compiles and runs each typed line with the project's own code in reach.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Makes videos from code, with a preview, an editor in the browser, and MP4 export, written in Blood.
 - [bloodywasm-optimizer](https://github.com/ilyasakin/bloodywasm-optimizer) - Pure-Blood WebAssembly binary optimizer with a wasm-opt-compatible native CLI, self-hosting zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages.
@@ -312,6 +313,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Bleedr](https://github.com/Dukko/bleedr) - Bleedr — Tinder-swipe RSS reader built in Blood Native for Miniflux, Karakeep, and an AI-agent reading taste MCP server.
 - [Blood By Example](https://bloodbyexample.com/) - Blood by Example is a hands-on tutorial for the Blood programming language, using annotated example programs.
 - [Blood Tank](https://github.com/CyrisXD/blood-tank) - Tilt-controlled fluid simulation for homebrew-enabled PS5 consoles, with physics, software rendering and sound written in Blood and a small C layer for the console's screen, controller and speakers.
+- [blood-erp](https://github.com/JellyPork/blood-erp) - Experimental ERP on PostgreSQL with accounting, stock, sales, purchases and browser pages, which other repositories can extend with modules.
 - [blooddoom](https://github.com/ilyasakin/blooddoom) - DOOM .wad engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.
 - [Bloodify](https://github.com/caionunespn/bloodify) - Music app written in Blood with Blood Native, next to the same app in React Native and measurements of both on one Android phone.
 - [BloodMesh](https://github.com/saahiyo/BloodMesh) - Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly.
@@ -345,7 +347,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-cassette](https://github.com/lestercrafton/blood-cassette) - Deterministic AI agent eval, linear-type cassette replay, RFC 8785 JCS canonicalization, and 5-class fault-injection harness in Blood (v0.2.0, pre-alpha, tested on Blood `0.0.21`).
 - [crap4blood](https://github.com/tomiwu/crap4blood) - CRAP score tool that combines `blood map` cyclomatic complexity with LCOV line coverage for each function of a Blood project (pre-alpha, tested on Blood `0.0.25`).
 - [fast-anything-blood](https://github.com/ChargingTrex/fast-anything-blood) - Agent skill and interleaved benchmarking harness for profiling Blood workloads and porting CPU-bound hotspots to verified Blood cdylib or wasm32 modules (Blood 0.0.26, pre-alpha).
-- [palimpsest](https://github.com/sn41lz/palimpsest) - Proof-carrying continual inference in exact integer arithmetic: 2-layer verified ReLU backpropagation, Ed25519 dataset auth, net-epoch drift bounds, and 3.2% streaming Freivalds verification in pure Blood `0.0.23` (138 tests, 15/15 attack suite).
+- [palimpsest](https://github.com/sn41lz/palimpsest) - Benchmark for continual learning in Blood that compares verification methods for integer neural network updates.
 - [QR2953](https://github.com/aadct/qr2953) - Reproducible freestanding WebAssembly size and speed benchmark comparing Blood 0.0.25, Rust, and Zig against the 2,953-byte QR v40-L limit.
 - [Verification Library](https://github.com/anomalyco/blood/blob/dev/pkg/verify/README.md) - Pure Blood property-based, differential, simulation, model-checking, conformance, refinement, liveness, and concurrency exploration engines.
 - [WebAssembly Benchmarks](https://github.com/anomalyco/blood/blob/dev/bench/wasm/README.md) - Six-workload Blood-versus-Rust freestanding wasm comparison with parity checks, anti-cheat gates, and size accounting.
