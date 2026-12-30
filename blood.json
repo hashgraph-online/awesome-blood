@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 247,
+  "total": 248,
   "categories": [
     {
       "id": "official",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 32
+      "count": 33
     },
     {
       "id": "benchmarks",
@@ -3071,6 +3071,20 @@
       "github": {
         "owner": "maulanashalihin",
         "repo": "fondasi-blood-cf"
+      }
+    },
+    {
+      "name": "Hemoglobird",
+      "slug": "hemoglobird",
+      "url": "https://github.com/NikanZeyaei/hemoglobird",
+      "description": "One-tap arcade game written in Blood for the web, Linux, Windows, Android and iOS, with one fixed-step simulation shared by every platform.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "NikanZeyaei",
+        "repo": "hemoglobird"
       }
     },
     {
