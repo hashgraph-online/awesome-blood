@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 255,
+  "total": 269,
   "categories": [
     {
       "id": "official",
@@ -18,12 +18,12 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 9
+      "count": 12
     },
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 107
+      "count": 114
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 70
+      "count": 73
     },
     {
       "id": "examples",
@@ -43,7 +43,7 @@
     {
       "id": "benchmarks",
       "title": "Benchmarks & Verification",
-      "count": 11
+      "count": 12
     },
     {
       "id": "community",
@@ -278,6 +278,20 @@
       }
     },
     {
+      "name": "BloodKit — JavaScript & Wasm Release Toolkit",
+      "slug": "bloodkit-javascript-wasm-release-toolkit",
+      "url": "https://github.com/z99wE/BloodKit",
+      "description": "Packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, Vite integration, and CI release validation.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "z99wE",
+        "repo": "BloodKit"
+      }
+    },
+    {
       "name": "Bloodpack",
       "slug": "bloodpack",
       "url": "https://github.com/ananjaemin/bloodpack",
@@ -289,6 +303,20 @@
       "github": {
         "owner": "ananjaemin",
         "repo": "bloodpack"
+      }
+    },
+    {
+      "name": "Bloodproof",
+      "slug": "bloodproof",
+      "url": "https://github.com/LfJohnVo/bloodproof",
+      "description": "Four agent skills for Blood that cover HTTP and SQL services, effects, verification and upgrades, with example packages that CI checks on a pinned release.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "LfJohnVo",
+        "repo": "bloodproof"
       }
     },
     {
@@ -317,6 +345,20 @@
       "github": {
         "owner": "jagreehal",
         "repo": "errpath-blood"
+      }
+    },
+    {
+      "name": "Freshblood",
+      "slug": "freshblood",
+      "url": "https://github.com/Thorx373/freshblood",
+      "description": "GitHub Action that updates a Blood project to each new release with `blood rewrite`, runs its checks and tests, and opens a pull request reporting the result.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Thorx373",
+        "repo": "freshblood"
       }
     },
     {
@@ -488,6 +530,20 @@
       }
     },
     {
+      "name": "blood-contacts",
+      "slug": "blood-contacts",
+      "url": "https://github.com/JustAGuy3103/blood-contacts",
+      "description": "Reads vCard 2.1, 3.0 and 4.0 address books, joins duplicate contacts and writes vCard, CSV or JSON.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JustAGuy3103",
+        "repo": "blood-contacts"
+      }
+    },
+    {
       "name": "blood-diameter",
       "slug": "blood-diameter",
       "url": "https://github.com/hyavari/blood-diameter",
@@ -513,6 +569,20 @@
       "github": {
         "owner": "ahmethacibalgil",
         "repo": "blood-edict"
+      }
+    },
+    {
+      "name": "blood-einvoice",
+      "slug": "blood-einvoice",
+      "url": "https://github.com/JustAGuy3103/blood-einvoice",
+      "description": "Reads UBL and CII electronic invoices and checks 46 rules of EN 16931 and XRechnung.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JustAGuy3103",
+        "repo": "blood-einvoice"
       }
     },
     {
@@ -555,6 +625,20 @@
       "github": {
         "owner": "FernandoX7",
         "repo": "blood-i18n"
+      }
+    },
+    {
+      "name": "blood-i2c",
+      "slug": "blood-i2c",
+      "url": "https://github.com/JustAGuy3103/blood-i2c",
+      "description": "Talks to I2C chips on Raspberry Pi and other Linux boards, with drivers for BME280 sensors and SSD1306 displays.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JustAGuy3103",
+        "repo": "blood-i2c"
       }
     },
     {
@@ -628,6 +712,20 @@
       }
     },
     {
+      "name": "blood-osm",
+      "slug": "blood-osm",
+      "url": "https://github.com/JustAGuy3103/blood-osm",
+      "description": "Finds things in OpenStreetMap .osm.pbf files by their tags and writes GeoJSON or CSV.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JustAGuy3103",
+        "repo": "blood-osm"
+      }
+    },
+    {
       "name": "blood-scrub",
       "slug": "blood-scrub",
       "url": "https://github.com/lestercrafton/blood-scrub",
@@ -639,6 +737,20 @@
       "github": {
         "owner": "lestercrafton",
         "repo": "blood-scrub"
+      }
+    },
+    {
+      "name": "blood-sepa",
+      "slug": "blood-sepa",
+      "url": "https://github.com/JustAGuy3103/blood-sepa",
+      "description": "Writes SEPA credit transfers and direct debits as pain.001 and pain.008 files and checks IBANs and other fields.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JustAGuy3103",
+        "repo": "blood-sepa"
       }
     },
     {
@@ -1062,6 +1174,20 @@
       }
     },
     {
+      "name": "dateutil",
+      "slug": "dateutil",
+      "url": "https://github.com/dazaun/dateutil-blood",
+      "description": "Pre-alpha library that reads written dates in many forms, reads ISO 8601, and does calendar arithmetic, compared with the Python package it ports.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "dazaun",
+        "repo": "dateutil-blood"
+      }
+    },
+    {
       "name": "discord.blood",
       "slug": "discord-blood",
       "url": "https://github.com/infinitytmbots/discord.blood",
@@ -1157,6 +1283,20 @@
       "github": {
         "owner": "jonathanperis",
         "repo": "fletch"
+      }
+    },
+    {
+      "name": "glotte",
+      "slug": "glotte",
+      "url": "https://github.com/elcoosp/glotte",
+      "description": "CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "elcoosp",
+        "repo": "glotte"
       }
     },
     {
@@ -2126,6 +2266,20 @@
       }
     },
     {
+      "name": "Bleeding Frog",
+      "slug": "bleeding-frog",
+      "url": "https://github.com/DreamwareDevelopment/BleedingFrog",
+      "description": "Headless site crawler, 58-rule SEO, GEO, security, performance and CWV auditor, link-graph triage engine, and 12-tool stdio MCP server written in Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "DreamwareDevelopment",
+        "repo": "BleedingFrog"
+      }
+    },
+    {
       "name": "blood-dav",
       "slug": "blood-dav",
       "url": "https://github.com/blood-labs/blood-dav",
@@ -2347,6 +2501,20 @@
       "github": {
         "owner": "0x7C2f",
         "repo": "bloodshell"
+      }
+    },
+    {
+      "name": "BloodVessel",
+      "slug": "bloodvessel",
+      "url": "https://github.com/z99wE/BloodVessel",
+      "description": "Experimental container tool written in Blood that checks OCI image digests and sizes, stores blobs by content and assembles root filesystems without a daemon.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "z99wE",
+        "repo": "BloodVessel"
       }
     },
     {
@@ -2851,6 +3019,20 @@
       "github": {
         "owner": "Vyeche",
         "repo": "TerminalLauncher"
+      }
+    },
+    {
+      "name": "tourniquet",
+      "slug": "tourniquet",
+      "url": "https://github.com/Andrea-Cavallo/tourniquet",
+      "description": "Local code index for JavaScript and TypeScript repositories that finds definitions, callers and the impact of a change, usable as a CLI or an MCP server for coding agents.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Andrea-Cavallo",
+        "repo": "tourniquet"
       }
     },
     {
@@ -3435,6 +3617,20 @@
       "github": {
         "owner": "lestercrafton",
         "repo": "blood-cassette"
+      }
+    },
+    {
+      "name": "blood-lab",
+      "slug": "blood-lab",
+      "url": "https://github.com/csa7mdm/blood-lab",
+      "description": "Port of a 900-line Rust command-line scheduler to Blood 0.0.26 on Windows, with 1,524 output comparisons, benchmarks including losses to Rust, and a 40-bug mutation test of the original's test suite.",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "csa7mdm",
+        "repo": "blood-lab"
       }
     },
     {
