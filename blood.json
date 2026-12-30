@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 269,
+  "total": 270,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 114
+      "count": 115
     },
     {
       "id": "editors",
@@ -527,6 +527,20 @@
       "github": {
         "owner": "erkamyaman",
         "repo": "blood-native"
+      }
+    },
+    {
+      "name": "blood-bank",
+      "slug": "blood-bank",
+      "url": "https://github.com/JustAGuy3103/blood-bank",
+      "description": "Reads CAMT, MT940 and MT942 bank statements into one model and writes CSV.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JustAGuy3103",
+        "repo": "blood-bank"
       }
     },
     {
