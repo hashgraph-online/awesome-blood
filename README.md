@@ -287,6 +287,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bwho](https://github.com/gonzalogjuka/bwho) - Shows which program is using a file or folder on Windows and closes it after asking, with a ready-made executable and build steps.
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Claude Code sync and backup CLI written in Blood, with git sync, encrypted archives, profiles, and a TUI.
 - [Fibril](https://github.com/phren0logy/blood-fibril) - Local tag catalogue and search tool for organizing files, links and drafts across applications.
+- [garrote](https://github.com/hu553in/garrote) - Fast native process and port killer with graceful signal escalation, written in Blood.
 - [harun](https://github.com/ahmethacibalgil/harun) - Replays requests copied from browser DevTools as cURL with the TLS, HTTP/2 and HTTP/3 fingerprint of that browser, for macOS and Linux.
 - [hematoma](https://github.com/AhmetSIRIM/hematoma) - Finds memory leaks in Android heap dumps.
 - [hemodiff](https://github.com/nateships/hemodiff) - Diff tool with a CLI and a GUI for macOS and Linux that compares text, folders, images, PDFs and SQLite files.
