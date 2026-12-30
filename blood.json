@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 250,
+  "total": 251,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 68
+      "count": 69
     },
     {
       "id": "examples",
@@ -2697,6 +2697,20 @@
       "github": {
         "owner": "maulanashalihin",
         "repo": "pagola-pdf"
+      }
+    },
+    {
+      "name": "pdfblood",
+      "slug": "pdfblood",
+      "url": "https://github.com/ohernandezdev/pdfblood",
+      "description": "Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ohernandezdev",
+        "repo": "pdfblood"
       }
     },
     {
