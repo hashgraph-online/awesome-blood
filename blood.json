@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 237,
+  "total": 243,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 99
+      "count": 103
     },
     {
       "id": "editors",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 65
+      "count": 66
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 29
+      "count": 30
     },
     {
       "id": "benchmarks",
@@ -740,6 +740,20 @@
       }
     },
     {
+      "name": "Bloodline",
+      "slug": "bloodline",
+      "url": "https://github.com/anything-that-has-blood/bloodline",
+      "description": "Pre-alpha web framework for Blood where layers wrap request handlers, with packages for sessions, login, databases and background jobs, and tests that call the app without a server.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "anything-that-has-blood",
+        "repo": "bloodline"
+      }
+    },
+    {
       "name": "bloodmq",
       "slug": "bloodmq",
       "url": "https://github.com/t-tiger/bloodmq",
@@ -891,6 +905,20 @@
       "github": {
         "owner": "dallas-ng",
         "repo": "bsoup"
+      }
+    },
+    {
+      "name": "capnp-blood",
+      "slug": "capnp-blood",
+      "url": "https://github.com/Hebilicious/capnp-blood",
+      "description": "Pure-Blood Cap'n Proto wire format, framing, and Level 1 RPC runtime.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Hebilicious",
+        "repo": "capnp-blood"
       }
     },
     {
@@ -1188,6 +1216,20 @@
       }
     },
     {
+      "name": "jsonschema-blood",
+      "slug": "jsonschema-blood",
+      "url": "https://github.com/Hebilicious/jsonschema-blood",
+      "description": "JSON Schema Draft 2020-12 validator written in Blood with arbitrary-precision decimals, multi-document registries, format assertions, and ECMA-262 regular expressions.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Hebilicious",
+        "repo": "jsonschema-blood"
+      }
+    },
+    {
       "name": "Kardio",
       "slug": "kardio",
       "url": "https://github.com/dzmitrys-dev/kardio",
@@ -1255,6 +1297,20 @@
       "github": {
         "owner": "calionauta",
         "repo": "live.blood"
+      }
+    },
+    {
+      "name": "Matron",
+      "slug": "matron",
+      "url": "https://github.com/devgyurak/matron",
+      "description": "Pre-alpha admin package for Blood apps that turns structs deriving `sql.Table` into server-rendered screens to list, search, create, edit and delete rows in SQLite or PostgreSQL, with app-supplied identity and permissions.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "devgyurak",
+        "repo": "matron"
       }
     },
     {
@@ -1997,6 +2053,20 @@
       "github": {
         "owner": "blood-labs",
         "repo": "blood-dav"
+      }
+    },
+    {
+      "name": "blood-gateway",
+      "slug": "blood-gateway",
+      "url": "https://github.com/lestercrafton/blood-gateway",
+      "description": "Zero-dependency AI agent MCP guardrail gateway that composes 8 zero-capability Blood WebAssembly engines as a stdio/HTTP proxy, CLI, and MCP server.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lestercrafton",
+        "repo": "blood-gateway"
       }
     },
     {
@@ -2945,6 +3015,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "First Blood",
+      "slug": "first-blood",
+      "url": "https://github.com/hummusonrails/first-blood",
+      "description": "Interactive Arbitrum Sepolia feed-timing demo using the same Blood WebAssembly event matcher on both feeds, with replayable timings and a TypeScript benchmark.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "hummusonrails",
+        "repo": "first-blood"
       }
     },
     {
