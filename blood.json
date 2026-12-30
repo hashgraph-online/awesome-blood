@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 248,
+  "total": 249,
   "categories": [
     {
       "id": "official",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 33
+      "count": 34
     },
     {
       "id": "benchmarks",
@@ -2903,6 +2903,20 @@
       "github": {
         "owner": "caionunespn",
         "repo": "bloodify"
+      }
+    },
+    {
+      "name": "Bloodline (Git client)",
+      "slug": "bloodline-git-client",
+      "url": "https://github.com/islamumarov/Bloodline",
+      "description": "Early-stage desktop Git client for macOS on Apple Silicon written in Blood, with a commit graph, search, and unified and side-by-side diffs.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "islamumarov",
+        "repo": "Bloodline"
       }
     },
     {
