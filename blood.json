@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 275,
+  "total": 284,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 118
+      "count": 124
     },
     {
       "id": "editors",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 34
+      "count": 37
     },
     {
       "id": "benchmarks",
@@ -684,6 +684,20 @@
       }
     },
     {
+      "name": "blood-infer",
+      "slug": "blood-infer",
+      "url": "https://github.com/faisalhacks/blood-infer",
+      "description": "Pre-alpha pure-Blood CPU LLM inference core with Q8_0 and Q4_0 `std.simd` kernels, RMSNorm, RoPE, SwiGLU, attention, and greedy decoding.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "faisalhacks",
+        "repo": "blood-infer"
+      }
+    },
+    {
       "name": "blood-instructor",
       "slug": "blood-instructor",
       "url": "https://github.com/Zul-Qarnain/blood-instructor",
@@ -695,6 +709,20 @@
       "github": {
         "owner": "Zul-Qarnain",
         "repo": "blood-instructor"
+      }
+    },
+    {
+      "name": "blood-iot",
+      "slug": "blood-iot",
+      "url": "https://github.com/faisalhacks/blood-iot",
+      "description": "Pre-alpha pure-Blood MQTT v3.1.1 and Modbus TCP/RTU codecs with owning and zero-copy decoders, fuzz tests, and a verified QoS 1 state machine.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "faisalhacks",
+        "repo": "blood-iot"
       }
     },
     {
@@ -754,6 +782,20 @@
       }
     },
     {
+      "name": "blood-onnx",
+      "slug": "blood-onnx",
+      "url": "https://github.com/psyb0t/blood-onnx",
+      "description": "ONNX Runtime bindings for Blood that build ONNX models from graph, tensor and operator types and run them on CPU or CUDA from the library or a CLI.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "psyb0t",
+        "repo": "blood-onnx"
+      }
+    },
+    {
       "name": "blood-osm",
       "slug": "blood-osm",
       "url": "https://github.com/JustAGuy3103/blood-osm",
@@ -768,6 +810,20 @@
       }
     },
     {
+      "name": "blood-pqc",
+      "slug": "blood-pqc",
+      "url": "https://github.com/psyb0t/blood-pqc",
+      "description": "ML-KEM key encapsulation and ML-DSA signatures for Blood through OpenSSL 3.5, covering all three NIST parameter sets, with interoperability tests and no independent audit.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "psyb0t",
+        "repo": "blood-pqc"
+      }
+    },
+    {
       "name": "blood-print",
       "slug": "blood-print",
       "url": "https://github.com/JustAGuy3103/blood-print",
@@ -779,6 +835,20 @@
       "github": {
         "owner": "JustAGuy3103",
         "repo": "blood-print"
+      }
+    },
+    {
+      "name": "blood-robotics",
+      "slug": "blood-robotics",
+      "url": "https://github.com/faisalhacks/blood-robotics",
+      "description": "Pre-alpha pure-Blood robotics control library with PID, 2D differential-drive kinematics, formal E-stop and watchdog proofs (`pkg/verify`), and effect-isolated HIL simulation.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "faisalhacks",
+        "repo": "blood-robotics"
       }
     },
     {
@@ -1745,6 +1815,20 @@
       "github": {
         "owner": "satyakwok",
         "repo": "progress_bar"
+      }
+    },
+    {
+      "name": "redfacet",
+      "slug": "redfacet",
+      "url": "https://github.com/leomariga/redfacet",
+      "description": "3D processing library for point clouds and triangle meshes, with registration, segmentation, surface reconstruction and an OpenGL viewer.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "leomariga",
+        "repo": "redfacet"
       }
     },
     {
@@ -3172,6 +3256,20 @@
       "host": "bloodbyexample.com"
     },
     {
+      "name": "BLOOD Screeners",
+      "slug": "blood-screeners",
+      "url": "https://github.com/xsa-dev/blood-screeners-pages",
+      "description": "Browser demo using Blood compiled to WebAssembly to calculate cross-exchange bid/ask spreads and track signal thresholds.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "xsa-dev",
+        "repo": "blood-screeners-pages"
+      }
+    },
+    {
       "name": "Blood Tank",
       "slug": "blood-tank",
       "url": "https://github.com/CyrisXD/blood-tank",
@@ -3197,6 +3295,20 @@
       "github": {
         "owner": "JellyPork",
         "repo": "blood-erp"
+      }
+    },
+    {
+      "name": "blood-showcase",
+      "slug": "blood-showcase",
+      "url": "https://github.com/faisalhacks/blood-showcase",
+      "description": "Interactive browser showcase mirroring `blood-robotics`, `blood-iot`, and `blood-infer` algorithms alongside reproducible benchmark charts.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "faisalhacks",
+        "repo": "blood-showcase"
       }
     },
     {
@@ -3603,6 +3715,20 @@
       "github": {
         "owner": "TryWorld2026",
         "repo": "vein"
+      }
+    },
+    {
+      "name": "Vesper",
+      "slug": "vesper",
+      "url": "https://github.com/sefiratech/Vesper",
+      "description": "Browser-based ceremonial ritual sandbox with a sequence engine written in Blood and compiled to WebAssembly.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "sefiratech",
+        "repo": "Vesper"
       }
     },
     {
