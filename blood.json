@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 309,
+  "total": 313,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 136
+      "count": 139
     },
     {
       "id": "editors",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 37
+      "count": 38
     },
     {
       "id": "benchmarks",
@@ -600,6 +600,20 @@
       }
     },
     {
+      "name": "Blood Oath (auth library)",
+      "slug": "blood-oath-auth-library",
+      "url": "https://github.com/baronunread/blood-oath",
+      "description": "Pre-alpha authentication library for Blood with e-mail and password, passkeys, two-factor, GitHub sign-in, sessions, organizations and API keys on SQLite or PostgreSQL, built on Blood's unaudited cryptography and TLS.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "baronunread",
+        "repo": "blood-oath"
+      }
+    },
+    {
       "name": "Blood TA",
       "slug": "blood-ta",
       "url": "https://github.com/xsa-dev/blood-ta",
@@ -821,6 +835,20 @@
       "github": {
         "owner": "faisalhacks",
         "repo": "blood-iot"
+      }
+    },
+    {
+      "name": "blood-knuckle",
+      "slug": "blood-knuckle",
+      "url": "https://github.com/JustAGuy3103/blood-knuckle",
+      "description": "Controls the mouse, keyboard and screen of Linux desktops with X11, inspired by PyAutoGUI.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JustAGuy3103",
+        "repo": "blood-knuckle"
       }
     },
     {
@@ -2081,6 +2109,20 @@
       "github": {
         "owner": "m-srk",
         "repo": "sera"
+      }
+    },
+    {
+      "name": "serotype",
+      "slug": "serotype",
+      "url": "https://github.com/dass-blood/serotype",
+      "description": "Experimental, unaudited OpenID Connect library for Blood, with Relying Party and OpenID Provider support, JOSE, JWT, JWE, and FAPI 2.0.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "dass-blood",
+        "repo": "serotype"
       }
     },
     {
@@ -3799,6 +3841,20 @@
       "github": {
         "owner": "Chinteyley",
         "repo": "Cuelight"
+      }
+    },
+    {
+      "name": "Drip",
+      "slug": "drip",
+      "url": "https://github.com/kriai/drip",
+      "description": "Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "kriai",
+        "repo": "drip"
       }
     },
     {
