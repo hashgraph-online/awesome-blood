@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 309,
+  "total": 310,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 136
+      "count": 137
     },
     {
       "id": "editors",
@@ -2081,6 +2081,20 @@
       "github": {
         "owner": "m-srk",
         "repo": "sera"
+      }
+    },
+    {
+      "name": "serotype",
+      "slug": "serotype",
+      "url": "https://github.com/dass-blood/serotype",
+      "description": "Experimental, unaudited OpenID Connect library for Blood, with Relying Party and OpenID Provider support, JOSE, JWT, JWE, and FAPI 2.0.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "dass-blood",
+        "repo": "serotype"
       }
     },
     {
