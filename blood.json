@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 305,
+  "total": 306,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 78
+      "count": 79
     },
     {
       "id": "examples",
@@ -2501,6 +2501,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "bfetch",
+      "slug": "bfetch",
+      "url": "https://github.com/adam-dziuk/bfetch",
+      "description": "System information tool for macOS and Linux, inspired by fastfetch.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "adam-dziuk",
+        "repo": "bfetch"
       }
     },
     {
