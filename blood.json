@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 275,
+  "total": 276,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 118
+      "count": 119
     },
     {
       "id": "editors",
@@ -1745,6 +1745,20 @@
       "github": {
         "owner": "satyakwok",
         "repo": "progress_bar"
+      }
+    },
+    {
+      "name": "redfacet",
+      "slug": "redfacet",
+      "url": "https://github.com/leomariga/redfacet",
+      "description": "3D processing library for point clouds and triangle meshes, with registration, segmentation, surface reconstruction and an OpenGL viewer.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "leomariga",
+        "repo": "redfacet"
       }
     },
     {
