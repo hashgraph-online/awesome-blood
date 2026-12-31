@@ -338,6 +338,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bpcap](https://github.com/sn41lz/bpcap) - Zero-dependency `.pcap` and `.pcapng` streaming network packet analyzer, automated triage CLI, and MCP server written in Blood.
 - [bpdf](https://github.com/sn41lz/bpdf) - Zero-dependency PDF-to-Markdown, plain-text, metadata, full-text search CLI and MCP server written in Blood.
 - [bport](https://github.com/gonzalogjuka/bport) - Shows which program is using a port on Windows and closes it after asking, with a ready-made executable and build steps.
+- [broute](https://github.com/vilmerfrost/broute) - A multi-provider model router written in Blood that picks a model, account and effort for a task and watches for spin loops.
 - [bshrink](https://github.com/gonzalogjuka/bshrink) - Makes a folder of JPEG photos take less space on Windows without changing the originals, with a ready-made executable and build steps.
 - [bsqlc](https://github.com/immannino/bsqlc) - Deterministic SQL-to-Blood code generator and static query vet tool for PostgreSQL, MySQL, and SQLite schemas.
 - [btree](https://github.com/ishaan-jindal/btree) - A tree(1) rewrite in pure Blood.
