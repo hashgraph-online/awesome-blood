@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 298,
+  "total": 300,
   "categories": [
     {
       "id": "official",
@@ -23,12 +23,12 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 132
+      "count": 133
     },
     {
       "id": "editors",
       "title": "Editor & IDE",
-      "count": 7
+      "count": 8
     },
     {
       "id": "cli-tools",
@@ -863,6 +863,20 @@
       "github": {
         "owner": "hyavari",
         "repo": "blood-milenage"
+      }
+    },
+    {
+      "name": "blood-mssql",
+      "slug": "blood-mssql",
+      "url": "https://github.com/culpritsql/blood-mssql",
+      "description": "SQL Server driver written in pure Blood with a TDS 8.0 codec, streaming queries and bulk copy.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "culpritsql",
+        "repo": "blood-mssql"
       }
     },
     {
@@ -2319,6 +2333,20 @@
       "github": {
         "owner": "CoreyRo",
         "repo": "Serum"
+      }
+    },
+    {
+      "name": "Sinus",
+      "slug": "sinus",
+      "url": "https://github.com/CoreyRo/Sinus",
+      "description": "Desktop workspace written in Blood for coordinating local coding agents, reviewing Git changes, and editing files on Windows and Linux.",
+      "category": "editors",
+      "section": "Editor & IDE",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "CoreyRo",
+        "repo": "Sinus"
       }
     },
     {
