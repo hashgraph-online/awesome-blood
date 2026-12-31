@@ -134,6 +134,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Blood Factory](https://github.com/build-on-blood/blood-factory) - Build on Blood pipeline that turns declarative capability specs into compile-gated, byte-reproducible, tested Blood artifacts.
 - [Blood Runes](https://github.com/aewing/blood-runes) - Port of the Svelte 5 compiler to Blood, with a type checker and a language server for Svelte, tested against the original compiler's output (pre-1.0, built with Blood `0.0.26`).
 - [Blood Wasm](https://github.com/build-on-blood/blood-wasm) - WebAssembly target probes, starter templates, and runtime checks for Blood builds.
+- [blood-embedded](https://github.com/Saie12/blood-embedded) - Bare-metal ARM Cortex-M4F toolkit, HAL, peripheral register map, host simulator, and STM32 NUCLEO-F446RE examples for unmodified Blood 0.0.27 using LLVM IR retargeting (MIT, pre-alpha).
 - [blood-esp](https://github.com/nskier/blood-esp) - Bare-metal ESP32-C6 (RV32IMAC) toolchain, peripheral access crate, HAL, Wi-Fi/TCP stack, and hardware benchmarks for stock Blood without ESP-IDF or FreeRTOS.
 - [blood-preflight](https://github.com/lestercrafton/blood-preflight) - Cross-version Blood (`0.0.21` to `0.0.25`) compatibility checker, normalized JSON diagnostic adapter, `package.blood` capability auditor, and cross-language parse-error fix-hint engine (pre-alpha, tested on Blood `0.0.21`).
 - [blood-transfuse](https://github.com/jramirez-codes/blood-transfuse) - Upgrades your Blood project when a new compiler version ships, and tests it before and after.
@@ -255,7 +256,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [procnet](https://github.com/ebastos/blood-procnet) - Process and TCP socket introspection for macOS (libproc) and Linux (/proc), in the spirit of gopsutil.
 - [progress_bar](https://github.com/satyakwok/progress_bar) - Experimental library for progress bars and spinners in the terminal.
 - [redfacet](https://github.com/leomariga/redfacet) - 3D processing library for point clouds and triangle meshes, with registration, segmentation, surface reconstruction and an OpenGL viewer.
-- [Rubro](https://github.com/caionunespn/rubro) - Early alpha UI components for Blood Native apps, copied into the app as source files by a command.
+- [Rubro](https://github.com/caionunespn/rubro) - Early alpha UI components for Blood Native and blood-web apps, copied into the app as source files by a command.
 - [SANG](https://github.com/96Ems/SANG) - Game engine library for 2.5D and 3D games written in Blood, with deterministic fixed-timestep simulation, glTF loading and GPU rendering.
 - [Sanguicord](https://github.com/orkuhh/sanguicord) - Modular Discord API v10 library for Blood with typed events, native transport, and interactive offline docs.
 - [Scarlet](https://github.com/harvatechs/scarlet) - Web framework for Blood with server-rendered HTML, typed file-based routing, and opt-in WebAssembly islands.
