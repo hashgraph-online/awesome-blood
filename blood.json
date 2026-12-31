@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 275,
+  "total": 278,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 118
+      "count": 119
     },
     {
       "id": "editors",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 34
+      "count": 36
     },
     {
       "id": "benchmarks",
@@ -1748,6 +1748,20 @@
       }
     },
     {
+      "name": "redfacet",
+      "slug": "redfacet",
+      "url": "https://github.com/leomariga/redfacet",
+      "description": "3D processing library for point clouds and triangle meshes, with registration, segmentation, surface reconstruction and an OpenGL viewer.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "leomariga",
+        "repo": "redfacet"
+      }
+    },
+    {
       "name": "Rubro",
       "slug": "rubro",
       "url": "https://github.com/caionunespn/rubro",
@@ -3172,6 +3186,20 @@
       "host": "bloodbyexample.com"
     },
     {
+      "name": "BLOOD Screeners",
+      "slug": "blood-screeners",
+      "url": "https://github.com/xsa-dev/blood-screeners-pages",
+      "description": "Browser demo using Blood compiled to WebAssembly to calculate cross-exchange bid/ask spreads and track signal thresholds.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "xsa-dev",
+        "repo": "blood-screeners-pages"
+      }
+    },
+    {
       "name": "Blood Tank",
       "slug": "blood-tank",
       "url": "https://github.com/CyrisXD/blood-tank",
@@ -3603,6 +3631,20 @@
       "github": {
         "owner": "TryWorld2026",
         "repo": "vein"
+      }
+    },
+    {
+      "name": "Vesper",
+      "slug": "vesper",
+      "url": "https://github.com/sefiratech/Vesper",
+      "description": "Browser-based ceremonial ritual sandbox with a sequence engine written in Blood and compiled to WebAssembly.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "sefiratech",
+        "repo": "Vesper"
       }
     },
     {
