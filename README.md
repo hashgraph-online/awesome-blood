@@ -295,6 +295,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Vein (HTTP framework)](https://github.com/psnwd/vein) - HTTP framework for Blood with typed routing, middleware, streaming, SSE and WebSockets.
 - [VeinDB](https://github.com/bubbis-poncho/veindb) - An embedded multi-model database written in Blood with SQL, Cypher, full-text search, and vector indexing.
 - [Vespera Game Engine](https://github.com/sijanstu/vespera-engine) - A dual-core game engine for Blood: deterministic simulation compiled to WebAssembly with a WebGL2 renderer.
+- [win32-blood](https://github.com/awsifying/win32-blood) - Metadata-generated Win32 and COM bindings plus safe wrappers for Blood on Windows x64 (663 functions, 40 DLLs, 170 structs, 64 COM interfaces), ABI-verified against the Windows SDK with zero C in core, sys, and safe wrapper packages.
 - [workers-blood](https://github.com/slovakian/workers-blood) - Cloudflare Workers SDK, WIT RPC code generator, and Wasm build CLI rewritten from workers-rs in Blood.
 
 ## Editor & IDE
