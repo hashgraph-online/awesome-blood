@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 318,
+  "total": 319,
   "categories": [
     {
       "id": "official",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 39
+      "count": 40
     },
     {
       "id": "benchmarks",
@@ -3743,6 +3743,20 @@
       "github": {
         "owner": "faisalhacks",
         "repo": "blood-showcase"
+      }
+    },
+    {
+      "name": "BloodBar",
+      "slug": "bloodbar",
+      "url": "https://github.com/byshamlu/BloodBar",
+      "description": "macOS menu bar monitor written in Blood for CPU, memory, disk, network and battery, with CPU use drawn as dripping blood.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "byshamlu",
+        "repo": "BloodBar"
       }
     },
     {
