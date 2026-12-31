@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 293,
+  "total": 294,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 129
+      "count": 130
     },
     {
       "id": "editors",
@@ -1717,6 +1717,20 @@
       "github": {
         "owner": "calionauta",
         "repo": "live.blood"
+      }
+    },
+    {
+      "name": "Markula",
+      "slug": "markula",
+      "url": "https://github.com/magimetal/markula",
+      "description": "Extracts Markdown and article metadata from HTML, as a Blood library, command-line tool and MCP server (alpha).",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "magimetal",
+        "repo": "markula"
       }
     },
     {
