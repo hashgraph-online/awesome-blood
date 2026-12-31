@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 300,
+  "total": 302,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 133
+      "count": 134
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 75
+      "count": 76
     },
     {
       "id": "examples",
@@ -555,6 +555,20 @@
       "github": {
         "owner": "orhun",
         "repo": "batatui"
+      }
+    },
+    {
+      "name": "BLADE",
+      "slug": "blade",
+      "url": "https://github.com/ryuzcorp/blade",
+      "description": "Experimental, unaudited Blood runtime for Durable Objects that runs JavaScript with Bless, intended only for trusted code on private systems.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ryuzcorp",
+        "repo": "blade"
       }
     },
     {
@@ -2795,6 +2809,20 @@
       "github": {
         "owner": "ilyasakin",
         "repo": "bloodpdf"
+      }
+    },
+    {
+      "name": "Bloodpipe",
+      "slug": "bloodpipe",
+      "url": "https://github.com/haemodynamics/bloodpipe",
+      "description": "Pre-release offline CLI written in Blood that reads Apache Spark event logs and reports where a run spent its time, with findings tied to Spark's recorded counters.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "haemodynamics",
+        "repo": "bloodpipe"
       }
     },
     {
