@@ -141,7 +141,10 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified one-line installers.
 - [Compiler Source](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Self-hosting Blood compiler implementation with a pipeline map covering parsing, checking, ownership, code generation, linking, diagnostics, linting, and LSP.
 - [errpath](https://github.com/jagreehal/errpath-blood) - CLI that draws the error paths of Blood functions as statecharts, one chart per function, and traces an error through calls to where it starts.
+- [flakecraft](https://github.com/jnjolstad/flakecraft) - Nix flake and CLI that provide a pinned Blood compiler with Clang and wasm-ld through nix develop or nix run.
 - [Freshblood](https://github.com/Thorx373/freshblood) - GitHub Action that updates a Blood project to each new release with `blood rewrite`, runs its checks and tests, and opens a pull request reporting the result.
+- [setup-blood](https://github.com/jnjolstad/setup-blood) - GitHub Action and CLI that install a checksum-verified Blood compiler from a project pin and generate a CI matrix.
+- [skillmatch](https://github.com/jnjolstad/skillmatch) - CLI that synchronizes a project's coding-agent skill with its pinned Blood compiler and fails checks when the copy is stale.
 - [vite-plugin-blood](https://github.com/blazee5/vite-plugin-blood) - Vite plugin that imports `.blood` files from TypeScript, compiling them to WebAssembly and generating type declarations.
 
 ## Standard Library & Packages
@@ -276,6 +279,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [osm_xml](https://github.com/Ftoy99/osm_xml) - Work with OpenStreetMap data: read .osm and .osm.pbf, find places, measure areas, plan routes, and get roads with lanes, speeds and signs.
 - [Oxy](https://github.com/mysbryce/oxy) - Lightweight, cross-platform desktop application framework built with Blood.
 - [partial_json](https://github.com/satyakwok/partial_json) - Experimental library that reads JSON while it is still arriving, one chunk at a time.
+- [payforge](https://github.com/jnjolstad/payforge) - Stripe client for Blood that creates Checkout Sessions and Payment Links, manages products and prices, and verifies webhook signatures.
 - [Phonehome](https://github.com/ebastos/phonehome) - Four independent VoIP packages for parsing SIP messages, extracting PCMU destinations from SDP, framing RTP packets, and converting G.711 audio samples.
 - [Plasma](https://github.com/hlix-ai/plasma) - FastAPI-inspired web framework written natively in Blood.
 - [procnet](https://github.com/ebastos/blood-procnet) - Process and TCP socket introspection for macOS (libproc) and Linux (/proc), in the spirit of gopsutil.
@@ -477,6 +481,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Ratcast Interview](https://ratcast.fm/episodes/kit-langton) - Kit Langton discusses Blood's design, agent-assisted development workflow, and content-addressed compiler ideas.
 - [Sulat Hands-On Report](https://news.sulat.com/2026/12/11/blood-language/) - Independent hands-on report covering bgrep behavior, output parity, and early tool performance.
 - [TechMeasured Blood 0.0.19 Overview](https://techmeasured.com/repos/anomaly-blood-language-0-0-19-compiler-source-pre-alpha-what-it-does-limits) - Independent sourced overview of the first public pre-alpha release, performance claims, provenance caveats, and stated limits.
+- [This Week in Blood](https://blood.njolstad.no) - Independent weekly roundup of Blood releases, breaking changes, community projects and code examples.
 - [Ziverge Agentic Languages Analysis](https://ziverge.com/blog/does-your-coding-agent-need-its-own-programming-language/) - Independent analysis of Blood and other agent-oriented languages, written before the compiler source release and useful for design context rather than current API details.
 
 Independent articles are context, not canonical documentation. Prefer the official guides, release notes, and security policy for current language behavior.
