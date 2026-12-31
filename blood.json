@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 330,
+  "total": 331,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 150
+      "count": 151
     },
     {
       "id": "editors",
@@ -639,6 +639,20 @@
       "github": {
         "owner": "xsa-dev",
         "repo": "blood-ta"
+      }
+    },
+    {
+      "name": "blood-acp",
+      "slug": "blood-acp",
+      "url": "https://github.com/mehdifanai/blood-acp",
+      "description": "Pre-alpha Agent Client Protocol SDK for Blood with session replay, NDJSON framing and a WebAssembly build.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mehdifanai",
+        "repo": "blood-acp"
       }
     },
     {
