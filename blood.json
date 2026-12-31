@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 305,
+  "total": 309,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 135
+      "count": 136
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 78
+      "count": 81
     },
     {
       "id": "examples",
@@ -779,6 +779,20 @@
       "github": {
         "owner": "faisalhacks",
         "repo": "blood-infer"
+      }
+    },
+    {
+      "name": "blood-input",
+      "slug": "blood-input",
+      "url": "https://github.com/devyo1/blood-input",
+      "description": "Keyboard, mouse, global hotkey, clipboard, window and screenshot library for Windows and Linux (X11), with fakes for tests.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "devyo1",
+        "repo": "blood-input"
       }
     },
     {
@@ -2462,6 +2476,20 @@
       }
     },
     {
+      "name": "bctx",
+      "slug": "bctx",
+      "url": "https://github.com/saadel/bctx",
+      "description": "Local codebase context engine for AI coding agents, written in Blood.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "saadel",
+        "repo": "bctx"
+      }
+    },
+    {
       "name": "bdu",
       "slug": "bdu",
       "url": "https://github.com/anomalyco/blood/blob/dev/apps/bdu/README.md",
@@ -2501,6 +2529,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "bfetch",
+      "slug": "bfetch",
+      "url": "https://github.com/adam-dziuk/bfetch",
+      "description": "System information tool for macOS and Linux, inspired by fastfetch.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "adam-dziuk",
+        "repo": "bfetch"
       }
     },
     {
@@ -3229,6 +3271,20 @@
       "github": {
         "owner": "lucianfialho",
         "repo": "hemogram"
+      }
+    },
+    {
+      "name": "Hemory",
+      "slug": "hemory",
+      "url": "https://github.com/mfarache/hemory",
+      "description": "Shared memory for AI agents: one native binary that is a command-line tool, an MCP server, and a daemon that keeps memories in RAM over an append-only on-disk log.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mfarache",
+        "repo": "hemory"
       }
     },
     {
