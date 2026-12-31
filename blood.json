@@ -1905,7 +1905,7 @@
       "name": "Rubro",
       "slug": "rubro",
       "url": "https://github.com/caionunespn/rubro",
-      "description": "Early alpha UI components for Blood Native apps, copied into the app as source files by a command.",
+      "description": "Early alpha UI components for Blood Native and blood-web apps, copied into the app as source files by a command.",
       "category": "packages",
       "section": "Standard Library & Packages",
       "origin": "community",
