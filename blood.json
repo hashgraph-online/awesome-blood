@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 291,
+  "total": 292,
   "categories": [
     {
       "id": "official",
@@ -18,7 +18,7 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 14
+      "count": 15
     },
     {
       "id": "packages",
@@ -247,6 +247,20 @@
       "github": {
         "owner": "aewing",
         "repo": "blood-runes"
+      }
+    },
+    {
+      "name": "blood-embedded",
+      "slug": "blood-embedded",
+      "url": "https://github.com/Saie12/blood-embedded",
+      "description": "Bare-metal ARM Cortex-M4F toolkit, HAL, peripheral register map, host simulator, and STM32 NUCLEO-F446RE examples for unmodified Blood 0.0.27 using LLVM IR retargeting (MIT, pre-alpha).",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Saie12",
+        "repo": "blood-embedded"
       }
     },
     {
@@ -1905,7 +1919,7 @@
       "name": "Rubro",
       "slug": "rubro",
       "url": "https://github.com/caionunespn/rubro",
-      "description": "Early alpha UI components for Blood Native apps, copied into the app as source files by a command.",
+      "description": "Early alpha UI components for Blood Native and blood-web apps, copied into the app as source files by a command.",
       "category": "packages",
       "section": "Standard Library & Packages",
       "origin": "community",
