@@ -390,6 +390,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Bleedr](https://github.com/Dukko/bleedr) - Bleedr — Tinder-swipe RSS reader built in Blood Native for Miniflux, Karakeep, and an AI-agent reading taste MCP server.
 - [Blood By Example](https://bloodbyexample.com/) - Blood by Example is a hands-on tutorial for the Blood programming language, using annotated example programs.
 - [BLOOD Screeners](https://github.com/xsa-dev/blood-screeners-pages) - Browser demo using Blood compiled to WebAssembly to calculate cross-exchange bid/ask spreads and track signal thresholds.
+- [Blood SEO](https://github.com/ogentoai/bloodseo) - OpenSEO rebuilt in Blood: keyword research, rank tracking, backlinks, site audits and AI visibility for people and for agents over MCP, with paid data from treg.to.
 - [Blood Tank](https://github.com/CyrisXD/blood-tank) - Tilt-controlled fluid simulation for homebrew-enabled PS5 consoles, with physics, software rendering and sound written in Blood and a small C layer for the console's screen, controller and speakers.
 - [blood-erp](https://github.com/JellyPork/blood-erp) - Experimental ERP on PostgreSQL with accounting, stock, sales, purchases and browser pages, which other repositories can extend with modules.
 - [blood-showcase](https://github.com/faisalhacks/blood-showcase) - Interactive browser showcase mirroring `blood-robotics`, `blood-iot`, and `blood-infer` algorithms alongside reproducible benchmark charts.
@@ -400,6 +401,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [BloodMesh](https://github.com/saahiyo/BloodMesh) - Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly.
 - [Bloodopolis](https://github.com/SuarezPM/bloodopolis) - Port of the Micropolis city simulation to Blood and WebAssembly that runs 1,000 cities at once in a browser tab.
 - [bloodquake](https://github.com/ilyasakin/bloodquake) - Quake 1 BSP29 and MDL software renderer and engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.
+- [Bloodstat](https://github.com/ogentoai/bloodstat) - Product analytics in one program that takes events from PostHog's own SDKs, with funnels, session replays, feature flags, surveys and error tracking.
 - [Bloodstream Tower Defense](https://github.com/rickthegreatest/bloodstream) - Tower defense game for macOS set inside a human body, with its renderer, lettering and synthesised sound written in Blood.
 - [BloodTray](https://github.com/PranshuBasak/BloodTray) - Windows tray utility written in Blood with tools for images, video, audio, text, screen capture and files.
 - [BloodTV](https://github.com/isbkch/bloodtv) - IPTV player for macOS and Android TV powered by a shared Blood core, with M3U and Xtream Codes playlists and a TV guide.
