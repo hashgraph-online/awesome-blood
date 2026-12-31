@@ -186,10 +186,12 @@ jobs:
         run: |
           set -euo pipefail
           mkdir "$RUNNER_TEMP/catalog"
-          "$PROGRAM" packages list --index "$INDEX" --work-dir "$RUNNER_TEMP/catalog" --output-json "$RUNNER_TEMP/packages.json"
+          "$PROGRAM" packages list --index "$INDEX" --work-dir "$RUNNER_TEMP/catalog" --output-json "$RUNNER_TEMP/packages.json" || test -s "$RUNNER_TEMP/packages.json"
           curl --proto '=https' -fsS --retry 3 https://hol.org/api/v1/blood/release-state -o "$RUNNER_TEMP/stored.json"
           jq -s 'add' "$RUNNER_TEMP/packages.json" "$RUNNER_TEMP/stored.json" > "$RUNNER_TEMP/state.json"
-          "$PROGRAM" versions list --include-heads --index "$INDEX" --state "$RUNNER_TEMP/state.json" --output-json "$RUNNER_TEMP/plan.json"
+          "$PROGRAM" versions list --include-heads --index "$INDEX" --state "$RUNNER_TEMP/state.json" --output-json "$RUNNER_TEMP/plan.json" || test -s "$RUNNER_TEMP/plan.json"
+          # A removed project does not stop the others. Many at once means that GitHub could not be read.
+          jq -e '[.projects[] | select(.read | not)] | length <= 10' "$RUNNER_TEMP/plan.json"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: release-plan
@@ -203,7 +205,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        batch: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+        batch: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     permissions:
@@ -220,30 +222,16 @@ jobs:
         with:
           name: release-plan
           path: ${{ runner.temp }}/plan
-      - name: Install Blood 0.0.25
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP"
-          file=blood-0.0.25-linux-x86_64.tar.gz
-          curl --proto '=https' --proto-redir '=https' -fsSL --retry 3 --max-time 300 -o "$file" "https://github.com/anomalyco/blood/releases/download/v0.0.25/$file"
-          echo "0c5e90877eda2a174500dbe02f37b35b0c5e771a7e60919b3eb42cb517fd7e84  $file" | sha256sum -c -
-          mkdir compiler
-          tar -xzf "$file" -C compiler
-      # Update these pins after checking the compiler's install and check behavior.
-      - name: Prepare the current Blood release for replay
-        env:
-          CURRENT: 0.0.25
-          SHA256: 0c5e90877eda2a174500dbe02f37b35b0c5e771a7e60919b3eb42cb517fd7e84
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP"
-          echo "REPLAY_VERSION=$CURRENT" >> "$GITHUB_ENV"
-          if [[ "$CURRENT" == 0.0.25 ]]; then exit 0; fi
-          file="blood-$CURRENT-linux-x86_64.tar.gz"
-          curl --proto '=https' --proto-redir '=https' -fsSL --retry 3 --max-time 300 -o "$file" "https://github.com/anomalyco/blood/releases/download/v$CURRENT/$file"
-          echo "$SHA256  $file" | sha256sum -c -
-          mkdir replay
-          tar -xzf "$file" -C replay
+      # The scanner checks releases only with the Blood version it was tested with, so its own setup is used.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: hashgraph-online/blood-scanner
+          ref: ${{ steps.scanner.outputs.commit }}
+          path: scanner-source
+          sparse-checkout: .github/actions/setup-blood
+          persist-credentials: false
+      - name: Install the Blood version of the scanner
+        uses: ./scanner-source/.github/actions/setup-blood
       - name: Scan each commit and repeat the install with its checksum
         env:
           BATCH: ${{ matrix.batch }}
@@ -253,15 +241,9 @@ jobs:
         run: |
           set -euo pipefail
           mkdir "$RUNNER_TEMP/projects"
-          blood=$(find "$RUNNER_TEMP/compiler" -maxdepth 2 -type f -name blood -perm -u+x -print -quit)
-          extra=()
-          if [[ "$REPLAY_VERSION" != 0.0.25 ]]; then
-            current=$(find "$RUNNER_TEMP/replay" -maxdepth 2 -type f -name blood -perm -u+x -print -quit)
-            extra=(--also-blood "$current" --also-version "$REPLAY_VERSION")
-          fi
-          jq --argjson i "$BATCH" '.projects |= [to_entries[] | .key as $repo | .value | .versions |= [to_entries[] | select(($repo + .key) % 10 == $i) | .value] | select(.versions | length > 0)]' "$RUNNER_TEMP/plan/plan.json" > "$RUNNER_TEMP/batch.json"
+          jq --argjson i "$BATCH" '.projects |= [to_entries[] | .key as $repo | .value | .versions |= [to_entries[] | select(($repo + .key) % 30 == $i) | .value] | select(.versions | length > 0)]' "$RUNNER_TEMP/plan/plan.json" > "$RUNNER_TEMP/batch.json"
           "$PROGRAM" versions scan --plan "$RUNNER_TEMP/batch.json" --scanner "$SCANNER" --tool-commit "$COMMIT" \
-            --blood "$blood" "${extra[@]}" --work-dir "$RUNNER_TEMP/projects" --output-dir "$RUNNER_TEMP/results"
+            --blood "$(command -v blood)" --work-dir "$RUNNER_TEMP/projects" --output-dir "$RUNNER_TEMP/results"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: release-results-${{ matrix.batch }}
@@ -271,11 +253,13 @@ jobs:
   send-releases:
     name: Verify and send release records
     needs: [plan-releases, check-releases]
-    if: ${{ !cancelled() && needs.check-releases.result == 'success' }}
+    # A batch that failed has no results to download, so only its own records are missing.
+    if: ${{ !cancelled() && needs.plan-releases.result == 'success' }}
     strategy:
       fail-fast: false
+      max-parallel: 10
       matrix:
-        batch: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+        batch: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:
@@ -302,7 +286,7 @@ jobs:
           PROGRAM: ${{ steps.tools.outputs.program }}
         run: |
           set -euo pipefail
-          jq --argjson i "$BATCH" '.projects |= [to_entries[] | .key as $repo | .value | .versions |= [to_entries[] | select(($repo + .key) % 10 == $i) | .value] | select(.versions | length > 0)]' "$RUNNER_TEMP/plan/plan.json" > "$RUNNER_TEMP/batch.json"
+          jq --argjson i "$BATCH" '.projects |= [to_entries[] | .key as $repo | .value | .versions |= [to_entries[] | select(($repo + .key) % 30 == $i) | .value] | select(.versions | length > 0)]' "$RUNNER_TEMP/plan/plan.json" > "$RUNNER_TEMP/batch.json"
           args=()
           if [ "$VALIDATE_ONLY" = true ]; then args+=(--dry-run); fi
           "$PROGRAM" versions report "${args[@]}" --plan "$RUNNER_TEMP/batch.json" \
