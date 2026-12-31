@@ -272,6 +272,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [tensorblood](https://github.com/KhalidAlnujaidi/tensorblood) - Pre-alpha deep learning library written in Blood (v0.1.0) with CPU-only VAE and MHA kernels, a zero-FFI pure core, and an opt-in Accelerate adapter.
 - [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood) - Early port of the Three.js r188 API to Blood on WebGPU, for browser WebAssembly and native Linux apps.
 - [Thrombin](https://github.com/elcoosp/thrombin) - Error-handling library for Blood with derive-generated diagnostics, an erased report type, and terminal, JSON and CI renderers.
+- [TinyBlood](https://github.com/ctkqiang/tinyblood) - Embedded systems and microcontroller firmware SDK for the Blood programming language, with a native flasher and hardware tools.
 - [tofu](https://github.com/immannino/tofu) - Database-agnostic SQL schema migration library, CLI runner, offline linter, and zero-FS Blood embedder (goose blood tofu).
 - [trabecule](https://github.com/elcoosp/trabecule) - Reference approximate-nearest-neighbour index library for Blood: HNSW, IVF, product quantization, OPQ and snapshot storage.
 - [typeo](https://github.com/usman1100/typeo) - Typed MongoDB object-document mapper for Blood that checks fields, value types and IDs in queries at compile time, for test data only while Blood and its TLS are pre-production.
