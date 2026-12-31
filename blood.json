@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 331,
+  "total": 340,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 151
+      "count": 160
     },
     {
       "id": "editors",
@@ -642,6 +642,20 @@
       }
     },
     {
+      "name": "blood-a2a",
+      "slug": "blood-a2a",
+      "url": "https://github.com/mehdifanai/blood-a2a",
+      "description": "Pre-alpha Agent2Agent SDK with agent card validation and task state tracking.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mehdifanai",
+        "repo": "blood-a2a"
+      }
+    },
+    {
       "name": "blood-acp",
       "slug": "blood-acp",
       "url": "https://github.com/mehdifanai/blood-acp",
@@ -653,6 +667,20 @@
       "github": {
         "owner": "mehdifanai",
         "repo": "blood-acp"
+      }
+    },
+    {
+      "name": "blood-agent-suite",
+      "slug": "blood-agent-suite",
+      "url": "https://github.com/mehdifanai/blood-agent-suite",
+      "description": "Pre-alpha libraries for agent protocols, state machines and message routing.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mehdifanai",
+        "repo": "blood-agent-suite"
       }
     },
     {
@@ -681,6 +709,20 @@
       "github": {
         "owner": "JustAGuy3103",
         "repo": "blood-bank"
+      }
+    },
+    {
+      "name": "blood-biosignals",
+      "slug": "blood-biosignals",
+      "url": "https://github.com/mehdifanai/blood-biosignals",
+      "description": "Pre-alpha libraries for processing synthetic and public biosignals for research, outside clinical use.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mehdifanai",
+        "repo": "blood-biosignals"
       }
     },
     {
@@ -726,6 +768,20 @@
       }
     },
     {
+      "name": "blood-dev-engines",
+      "slug": "blood-dev-engines",
+      "url": "https://github.com/mehdifanai/blood-dev-engines",
+      "description": "Pre-alpha libraries for graph layout, dependency resolution and development tools.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mehdifanai",
+        "repo": "blood-dev-engines"
+      }
+    },
+    {
       "name": "blood-diameter",
       "slug": "blood-diameter",
       "url": "https://github.com/hyavari/blood-diameter",
@@ -737,6 +793,20 @@
       "github": {
         "owner": "hyavari",
         "repo": "blood-diameter"
+      }
+    },
+    {
+      "name": "blood-edf",
+      "slug": "blood-edf",
+      "url": "https://github.com/mehdifanai/blood-edf",
+      "description": "Pre-alpha parser for EDF and BDF biosignal files with spectral analysis for nonclinical use.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mehdifanai",
+        "repo": "blood-edf"
       }
     },
     {
@@ -765,6 +835,20 @@
       "github": {
         "owner": "JustAGuy3103",
         "repo": "blood-einvoice"
+      }
+    },
+    {
+      "name": "blood-fhir",
+      "slug": "blood-fhir",
+      "url": "https://github.com/mehdifanai/blood-fhir",
+      "description": "Experimental FHIR R4 validation and de-identification tools for synthetic fixtures only.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mehdifanai",
+        "repo": "blood-fhir"
       }
     },
     {
@@ -908,6 +992,20 @@
       }
     },
     {
+      "name": "blood-lsp",
+      "slug": "blood-lsp",
+      "url": "https://github.com/mehdifanai/blood-lsp",
+      "description": "Pre-alpha Language Server Protocol library with message framing and UTF-16 document synchronization.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mehdifanai",
+        "repo": "blood-lsp"
+      }
+    },
+    {
       "name": "blood-mail",
       "slug": "blood-mail",
       "url": "https://github.com/simciudev/blood-mail",
@@ -1020,6 +1118,20 @@
       }
     },
     {
+      "name": "blood-policy",
+      "slug": "blood-policy",
+      "url": "https://github.com/mehdifanai/blood-policy",
+      "description": "Pre-alpha policy evaluator for agent tools with Cedar-inspired rules and a WebAssembly demo.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mehdifanai",
+        "repo": "blood-policy"
+      }
+    },
+    {
       "name": "blood-pqc",
       "slug": "blood-pqc",
       "url": "https://github.com/psyb0t/blood-pqc",
@@ -1087,6 +1199,20 @@
       "github": {
         "owner": "hyavari",
         "repo": "blood-s1ap"
+      }
+    },
+    {
+      "name": "blood-science-kit",
+      "slug": "blood-science-kit",
+      "url": "https://github.com/mehdifanai/blood-science-kit",
+      "description": "Pre-alpha libraries for scientific data and telemetry with educational, nonclinical examples.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mehdifanai",
+        "repo": "blood-science-kit"
       }
     },
     {
