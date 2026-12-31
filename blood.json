@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 321,
+  "total": 325,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 142
+      "count": 145
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 83
+      "count": 84
     },
     {
       "id": "examples",
@@ -1566,6 +1566,20 @@
       }
     },
     {
+      "name": "discord_rpc",
+      "slug": "discord-rpc",
+      "url": "https://github.com/mrunup/discord_rpc",
+      "description": "Discord RPC (Discord Rich Presence) client written in Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mrunup",
+        "repo": "discord_rpc"
+      }
+    },
+    {
       "name": "ebook",
       "slug": "ebook",
       "url": "https://github.com/rezhajulio/blood-ebook",
@@ -1675,6 +1689,20 @@
       "github": {
         "owner": "elcoosp",
         "repo": "glotte"
+      }
+    },
+    {
+      "name": "Gnats",
+      "slug": "gnats",
+      "url": "https://github.com/bkroeze/blood-gnats",
+      "description": "NATS client and cli written in pure blood, covering most of golang client, with full performance diagnostics of blood vs go clients in many scenarios.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "bkroeze",
+        "repo": "blood-gnats"
       }
     },
     {
@@ -2291,6 +2319,20 @@
       "github": {
         "owner": "elcoosp",
         "repo": "thrombin"
+      }
+    },
+    {
+      "name": "Tigerblood",
+      "slug": "tigerblood",
+      "url": "https://github.com/bkroeze/tigerblood",
+      "description": "A reinterpretation of tigerstyle by tigerbeetle, for blood-lang, including a DST simulation tool in pure blood with no dependencies.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "bkroeze",
+        "repo": "tigerblood"
       }
     },
     {
@@ -3187,6 +3229,20 @@
       "github": {
         "owner": "gonzalogjuka",
         "repo": "bport"
+      }
+    },
+    {
+      "name": "broute",
+      "slug": "broute",
+      "url": "https://github.com/vilmerfrost/broute",
+      "description": "A multi-provider model router written in Blood that picks a model, account and effort for a task and watches for spin loops.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "vilmerfrost",
+        "repo": "broute"
       }
     },
     {
