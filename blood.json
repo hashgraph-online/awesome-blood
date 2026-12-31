@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 282,
+  "total": 284,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 122
+      "count": 124
     },
     {
       "id": "editors",
@@ -782,6 +782,20 @@
       }
     },
     {
+      "name": "blood-onnx",
+      "slug": "blood-onnx",
+      "url": "https://github.com/psyb0t/blood-onnx",
+      "description": "ONNX Runtime bindings for Blood that build ONNX models from graph, tensor and operator types and run them on CPU or CUDA from the library or a CLI.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "psyb0t",
+        "repo": "blood-onnx"
+      }
+    },
+    {
       "name": "blood-osm",
       "slug": "blood-osm",
       "url": "https://github.com/JustAGuy3103/blood-osm",
@@ -793,6 +807,20 @@
       "github": {
         "owner": "JustAGuy3103",
         "repo": "blood-osm"
+      }
+    },
+    {
+      "name": "blood-pqc",
+      "slug": "blood-pqc",
+      "url": "https://github.com/psyb0t/blood-pqc",
+      "description": "ML-KEM key encapsulation and ML-DSA signatures for Blood through OpenSSL 3.5, covering all three NIST parameter sets, with interoperability tests and no independent audit.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "psyb0t",
+        "repo": "blood-pqc"
       }
     },
     {
