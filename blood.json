@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 325,
+  "total": 330,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 145
+      "count": 150
     },
     {
       "id": "editors",
@@ -670,6 +670,34 @@
       }
     },
     {
+      "name": "blood-codemode",
+      "slug": "blood-codemode",
+      "url": "https://github.com/magimetal/blood-codemode",
+      "description": "Runs JavaScript in a child process with the PsychoScript engine and answers its calls to named Blood functions in the parent, with time, heap and message limits.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "magimetal",
+        "repo": "blood-codemode"
+      }
+    },
+    {
+      "name": "blood-codex",
+      "slug": "blood-codex",
+      "url": "https://github.com/magimetal/blood-codex",
+      "description": "Experimental library for Apple silicon Macs that signs in with a ChatGPT subscription, lists models and streams Codex replies, with an unaudited OpenSSL integration.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "magimetal",
+        "repo": "blood-codex"
+      }
+    },
+    {
       "name": "blood-contacts",
       "slug": "blood-contacts",
       "url": "https://github.com/JustAGuy3103/blood-contacts",
@@ -1006,6 +1034,20 @@
       }
     },
     {
+      "name": "blood-proctail",
+      "slug": "blood-proctail",
+      "url": "https://github.com/magimetal/blood-proctail",
+      "description": "Runs a command and keeps a bounded tail of its output, with the exit status, discarded byte count, timeout and cancellation.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "magimetal",
+        "repo": "blood-proctail"
+      }
+    },
+    {
       "name": "blood-robotics",
       "slug": "blood-robotics",
       "url": "https://github.com/faisalhacks/blood-robotics",
@@ -1059,6 +1101,20 @@
       "github": {
         "owner": "JustAGuy3103",
         "repo": "blood-sepa"
+      }
+    },
+    {
+      "name": "blood-skillmd",
+      "slug": "blood-skillmd",
+      "url": "https://github.com/magimetal/blood-skillmd",
+      "description": "Reads agent skills from `SKILL.md` text or directories and returns each name, description and source path without running any instructions.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "magimetal",
+        "repo": "blood-skillmd"
       }
     },
     {
@@ -1885,6 +1941,20 @@
       "github": {
         "owner": "calionauta",
         "repo": "live.blood"
+      }
+    },
+    {
+      "name": "magi-tokenizer",
+      "slug": "magi-tokenizer",
+      "url": "https://github.com/magimetal/magi-tokenizer",
+      "description": "Offline BPE tokenizer for Blood and Rust with bundled vocabularies for six OpenAI encodings, including o200k_base and cl100k_base.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "magimetal",
+        "repo": "magi-tokenizer"
       }
     },
     {
