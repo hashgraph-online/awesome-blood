@@ -418,6 +418,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [KindleDrop](https://github.com/shekarsiri/kindledrop) - macOS app written in Blood with a C and Objective-C layer that browses, sends, converts, sorts and cleans up books on a Kindle Scribe connected by USB.
 - [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - Native Apple Silicon LLM inference engine in Blood and Apple Metal for running up to 16 local agents on one shared prompt.
 - [Muoi](https://github.com/louishuyng/muoi) - Open-source keyboard launcher for macOS written in Blood, a small Raycast alternative for apps, files, clipboard, notes and extensions.
+- [OmniaUI Blood Starter Kit](https://github.com/Birdycom/omniaui-blood-starter-kit) - Experimental starter kit for server-rendered web apps in Blood, with HTML templates, UI components, inline SVG icons and a contact form.
 - [onegig](https://github.com/eladser/onegig) - Browser viewer for JSON files of 1 GB and more, with a size map, tables and full-file search, whose file reader is written in Blood and compiled to WebAssembly.
 - [OpenShelf](https://github.com/Marusame00/OpenShelf) - Self-hosted media server rewritten entirely in Blood, serving files byte-for-byte over HTTP with Range seeking, per-folder sort memory, a web UI and DLNA discovery.
 - [SpatterShot](https://github.com/ahmethacibalgil/spattershot) - Screenshot tool for macOS, Windows and Linux that finds sensitive text with on-device OCR and redacts it, written mostly in Blood with native platform bridges.
