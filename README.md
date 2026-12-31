@@ -298,6 +298,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [agent-diff](https://github.com/ChargingTrex/agent-diff) - Pure-Blood zero-FFI structural and line diff checker, error spotter, root-cause tracer, and Git worktree conflict detector for coding agents.
 - [agent-sidecar](https://github.com/kostyk348/agent-sidecar) - One Blood binary exposing 27 MCP stdio tools over blood-browser (page API + live CDP tabs), the tadd terminal daemon and the Lost Tech Museum archive, with tool JSON Schemas derived at compile time from Blood argument structs.
 - [Aorta](https://github.com/CoreyRo/Aorta) - AI coding harness written in Blood for Windows x64 that proposes edits using local Blood documentation, compiler diagnostics and test results.
+- [apass](https://github.com/kostyk348/apass) - Agent passport in Blood: vCard 4.0 identity cards for AI agents with X-AGENT-* extensions, 75-octet folding and an FNV-1a 64 integrity checksum; create, show, verify, sign and export JSON, zero dependencies.
 - [bawk](https://github.com/anomalyco/blood/blob/dev/apps/bawk2/README.md) - POSIX awk interpreter written in Blood, with source, build steps, and tests.
 - [bdu](https://github.com/anomalyco/blood/blob/dev/apps/bdu/README.md) - Interactive and scriptable disk-usage analyzer with install options, a flag reference, and ncdu import and export.
 - [bdupes](https://github.com/gonzalogjuka/bdupes) - Read-only finder of files with the same content on Windows, with a ready-made executable and build steps.
@@ -305,6 +306,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bfff](https://github.com/ManzoliW/bfff) - Fuzzy file finder and plain-text grep for Linux, a port of the search core of fff, with documented scope limits and a verification script that compares its output with the original.
 - [bffmpeg](https://github.com/ChargingTrex/bffmpeg) - Pure-Blood zero-FFI media CLI and library for WAV/PCM audio, ISO BMFF/MP4 probing and PCM muxing, and image filtering.
 - [bgit](https://github.com/AzrielTheHellrazor/bgit) - Minimal 3-panel Git TUI written in Blood using pkg/tui, with status, commits, colorized diffs, staging, and a commit modal.
+- [bgraph](https://github.com/kostyk348/bgraph) - Call graph of Blood source files: scans fn definitions and call sites and renders Mermaid, Graphviz DOT, JSON or a standalone HTML page with an inline SVG graph, zero dependencies.
 - [bgrep](https://github.com/anomalyco/blood/blob/dev/apps/bgrep/README.md) - ripgrep-compatible code searcher with install options, a flag reference, and documented limits.
 - [bgzip](https://github.com/ChargingTrex/bgzip) - Pure-Blood zero-FFI RFC 1952 gzip and RFC 1951 DEFLATE/INFLATE library and drop-in CLI with GNU gzip interoperability.
 - [bharness](https://github.com/kostyk348/bharness) - TOML scenario test runner for the tadd terminal daemon in Blood: creates its own OSC 133 session, checks exit codes and output per step, prints text or JSON reports.
@@ -313,7 +315,6 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bjq](https://github.com/anomalyco/blood/blob/dev/apps/bjq/README.md) - jq-compatible JSON processor with documented limits, differences from jq, and conformance and benchmark commands.
 - [bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability.
 - [Bleeding Frog](https://github.com/DreamwareDevelopment/BleedingFrog) - Headless site crawler, 58-rule SEO, GEO, security, performance and CWV auditor, link-graph triage engine, and 12-tool stdio MCP server written in Blood.
-- [bmuse](https://github.com/kostyk348/bmuse) - Static site generator for the Lost Tech Museum in Blood: data/*.json to hub, digest pages with anchors, search index and client-side search page, deterministic output, zero dependencies.
 - [blood-dav](https://github.com/blood-labs/blood-dav) - Experimental WebDAV server written in Blood for testing sync clients with files on disk or in memory.
 - [blood-gateway](https://github.com/lestercrafton/blood-gateway) - Zero-dependency AI agent MCP guardrail gateway that composes 9 zero-capability Blood WebAssembly engines (including blood-sizer) as a stdio/HTTP proxy, CLI, and 7-tool read-only MCP server.
 - [blood-route](https://github.com/lestercrafton/blood-route) - Offline Blood CLI that checks whether an agent can reuse a reviewed intent label or needs more evidence, a model or human review.
@@ -337,17 +338,22 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Makes videos from code, with a preview, an editor in the browser, and MP4 export, written in Blood.
 - [bloodywasm-optimizer](https://github.com/ilyasakin/bloodywasm-optimizer) - Pure-Blood WebAssembly binary optimizer with a wasm-opt-compatible native CLI, self-hosting zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages.
 - [bloopsub](https://github.com/fathiraz/bloopsub) - A lightweight in-memory Google Cloud Pub/Sub emulator written in Blood supporting gRPC and REST for local development and tests.
+- [bmail](https://github.com/kostyk348/bmail) - Gmail API client in Blood: OAuth2 refresh, profile, message list, MIME send with RFC 2047 subjects and attachments, consent URL and code exchange; replaces a Python mailer on the same credential files.
+- [bmuse](https://github.com/kostyk348/bmuse) - Static site generator for the Lost Tech Museum in Blood: data/*.json to hub, digest pages with anchors, search index and client-side search page, deterministic output, zero dependencies.
 - [boapi](https://github.com/immannino/boapi) - Spec-first OpenAPI 3.0 and 3.1 to Blood generator producing JSON models, `@derive(http.Api)` servers, typed SDK clients, and breaking-change diffs.
 - [bouze](https://github.com/sebastienros/bouze) - Parallel static site generator written in pure Blood with YAML workflows, Liquid templates, Markdown diagrams and MathML, MiniSearch indexing, link checks, and a built-in HTTP server.
 - [bpcap](https://github.com/sn41lz/bpcap) - Zero-dependency `.pcap` and `.pcapng` streaming network packet analyzer, automated triage CLI, and MCP server written in Blood.
 - [bpdf](https://github.com/sn41lz/bpdf) - Zero-dependency PDF-to-Markdown, plain-text, metadata, full-text search CLI and MCP server written in Blood.
 - [bport](https://github.com/gonzalogjuka/bport) - Shows which program is using a port on Windows and closes it after asking, with a ready-made executable and build steps.
-- [bshrink](https://github.com/gonzalogjuka/bshrink) - Makes a folder of JPEG photos take less space on Windows without changing the originals, with a ready-made executable and build steps.
 - [bscreen](https://github.com/kostyk348/bscreen) - Visual regression runner in Blood: blood-browser screenshots, pkg/image pixel diff with tolerance, coral overlay images, TOML suites and Markdown reports.
+- [bshrink](https://github.com/gonzalogjuka/bshrink) - Makes a folder of JPEG photos take less space on Windows without changing the originals, with a ready-made executable and build steps.
 - [bsqlc](https://github.com/immannino/bsqlc) - Deterministic SQL-to-Blood code generator and static query vet tool for PostgreSQL, MySQL, and SQLite schemas.
-- [bsvg](https://github.com/kostyk348/bsvg) - SVG generator in Blood with zero dependencies: neon banners, 14 geometric icons, bar and line charts, and badge pills, deterministic output.
+- [bstudio](https://github.com/kostyk348/bstudio) - Neuromancer-style agent deck: one self-contained HTML dashboard built from tadd sessions and OSC 133 blocks, the Lost Tech Museum archive, the buring mail ring and bsup units; zero dependencies, static snapshot.
+- [bsup](https://github.com/kostyk348/bsup) - Systemd-shaped supervisor for agent units: TOML unit files, start/stop/restart, status, logs and a one-shot monitor pass that restarts dead units by policy (always, on-failure, no).
+- [bsvg](https://github.com/kostyk348/bsvg) - SVG generator in Blood with zero dependencies: animated banners, 20 icons, multi-series bar and line charts, sparkline, bars, heatmap, flow, deck, 1280x640 social cards, art badges, 12 font presets plus --font, and Signalis/Dead Space RIG banner and badge styles.
 - [btadd](https://github.com/kostyk348/btadd) - Blood CLI client for the tadd terminal daemon that runs commands in panes, reads the OSC 133 command-block journal, prints snapshots, and searches pane output over its Unix-socket JSON-RPC.
 - [btree](https://github.com/ishaan-jindal/btree) - A tree(1) rewrite in pure Blood.
+- [buring](https://github.com/kostyk348/buring) - Agent mail with an io_uring-shaped ring: submit SQEs, reap completions into per-agent mailboxes and receive with a read cursor, peek and stats over append-only JSONL files.
 - [bwatch](https://github.com/AzrielTheHellrazor/bwatch) - Cross-platform file watcher and command runner written in Blood on top of pkg/watch, with extension filtering, debounce, and gitignore support.
 - [bweb](https://github.com/kostyk348/bweb) - Blood CLI and stdio MCP server for the blood-browser HTTP page API, returning Markdown, text, links, structured extracts, JavaScript results, and PNG screenshots.
 - [bwho](https://github.com/gonzalogjuka/bwho) - Shows which program is using a file or folder on Windows and closes it after asking, with a ready-made executable and build steps.
