@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 291,
+  "total": 300,
   "categories": [
     {
       "id": "official",
@@ -18,17 +18,17 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 14
+      "count": 15
     },
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 128
+      "count": 133
     },
     {
       "id": "editors",
       "title": "Editor & IDE",
-      "count": 6
+      "count": 8
     },
     {
       "id": "cli-tools",
@@ -43,7 +43,7 @@
     {
       "id": "benchmarks",
       "title": "Benchmarks & Verification",
-      "count": 13
+      "count": 14
     },
     {
       "id": "community",
@@ -247,6 +247,20 @@
       "github": {
         "owner": "aewing",
         "repo": "blood-runes"
+      }
+    },
+    {
+      "name": "blood-embedded",
+      "slug": "blood-embedded",
+      "url": "https://github.com/Saie12/blood-embedded",
+      "description": "Bare-metal ARM Cortex-M4F toolkit, HAL, peripheral register map, host simulator, and STM32 NUCLEO-F446RE examples for unmodified Blood 0.0.27 using LLVM IR retargeting (MIT, pre-alpha).",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Saie12",
+        "repo": "blood-embedded"
       }
     },
     {
@@ -586,6 +600,20 @@
       }
     },
     {
+      "name": "blood-bag",
+      "slug": "blood-bag",
+      "url": "https://github.com/jramirez-codes/blood-bag",
+      "description": "Embeds a folder of files in a Blood program as generated source, with compression, HTTP serving and a CI check that the code is current (pre-alpha, built with Blood `0.0.28`).",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jramirez-codes",
+        "repo": "blood-bag"
+      }
+    },
+    {
       "name": "blood-bank",
       "slug": "blood-bank",
       "url": "https://github.com/JustAGuy3103/blood-bank",
@@ -835,6 +863,20 @@
       "github": {
         "owner": "hyavari",
         "repo": "blood-milenage"
+      }
+    },
+    {
+      "name": "blood-mssql",
+      "slug": "blood-mssql",
+      "url": "https://github.com/culpritsql/blood-mssql",
+      "description": "SQL Server driver written in pure Blood with a TDS 8.0 codec, streaming queries and bulk copy.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "culpritsql",
+        "repo": "blood-mssql"
       }
     },
     {
@@ -1118,6 +1160,20 @@
       }
     },
     {
+      "name": "Bloodory",
+      "slug": "bloodory",
+      "url": "https://github.com/Mahdikalantari555/Bloodory",
+      "description": "Local-first, Blood-native memory engine for AI agents with explicit scope authorization, immutable version history, provenance, and deterministic JSON export.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Mahdikalantari555",
+        "repo": "Bloodory"
+      }
+    },
+    {
       "name": "BloodTorch",
       "slug": "bloodtorch",
       "url": "https://github.com/tribaxat/blood-torch",
@@ -1129,6 +1185,20 @@
       "github": {
         "owner": "tribaxat",
         "repo": "blood-torch"
+      }
+    },
+    {
+      "name": "BloodTorch (Mahdikalantari555)",
+      "slug": "bloodtorch-mahdikalantari555",
+      "url": "https://github.com/Mahdikalantari555/BloodTorch",
+      "description": "Small CPU tensor runtime with arena-tape autograd, attention and minGRU fused ops, and a tiny single binary.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Mahdikalantari555",
+        "repo": "BloodTorch"
       }
     },
     {
@@ -1255,6 +1325,20 @@
       "github": {
         "owner": "dallas-ng",
         "repo": "bsoup"
+      }
+    },
+    {
+      "name": "Capillary",
+      "slug": "capillary",
+      "url": "https://github.com/Mahdikalantari555/capillary",
+      "description": "Geospatial infrastructure library for raster and vector Earth-observation data, with its own GeoTIFF reader and writer, spectral indices with explicit validity, zonal statistics, and a Python wrapper, with no GDAL, PROJ, or GEOS dependency.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Mahdikalantari555",
+        "repo": "capillary"
       }
     },
     {
@@ -1395,20 +1479,6 @@
       "github": {
         "owner": "infinitytmbots",
         "repo": "discord.blood"
-      }
-    },
-    {
-      "name": "discord_rpc",
-      "slug": "discord-rpc",
-      "url": "https://github.com/nntechnn/discord_rpc",
-      "description": "Discord RPC (Discord Rich Presence) client written in Blood.",
-      "category": "packages",
-      "section": "Standard Library & Packages",
-      "origin": "community",
-      "host": "github.com",
-      "github": {
-        "owner": "nntechnn",
-        "repo": "discord_rpc"
       }
     },
     {
@@ -1692,6 +1762,20 @@
       }
     },
     {
+      "name": "Markula",
+      "slug": "markula",
+      "url": "https://github.com/magimetal/markula",
+      "description": "Extracts Markdown and article metadata from HTML, as a Blood library, command-line tool and MCP server (alpha).",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "magimetal",
+        "repo": "markula"
+      }
+    },
+    {
       "name": "Matron",
       "slug": "matron",
       "url": "https://github.com/devgyurak/matron",
@@ -1905,7 +1989,7 @@
       "name": "Rubro",
       "slug": "rubro",
       "url": "https://github.com/caionunespn/rubro",
-      "description": "Early alpha UI components for Blood Native apps, copied into the app as source files by a command.",
+      "description": "Early alpha UI components for Blood Native and blood-web apps, copied into the app as source files by a command.",
       "category": "packages",
       "section": "Standard Library & Packages",
       "origin": "community",
@@ -2235,6 +2319,34 @@
       "github": {
         "owner": "blazee5",
         "repo": "lancet"
+      }
+    },
+    {
+      "name": "Serum IDE",
+      "slug": "serum-ide",
+      "url": "https://github.com/CoreyRo/Serum",
+      "description": "Native code editor written in Blood for Windows and Linux with a project explorer, syntax highlighting, and a three-way merge editor.",
+      "category": "editors",
+      "section": "Editor & IDE",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "CoreyRo",
+        "repo": "Serum"
+      }
+    },
+    {
+      "name": "Sinus",
+      "slug": "sinus",
+      "url": "https://github.com/CoreyRo/Sinus",
+      "description": "Desktop workspace written in Blood for coordinating local coding agents, reviewing Git changes, and editing files on Windows and Linux.",
+      "category": "editors",
+      "section": "Editor & IDE",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "CoreyRo",
+        "repo": "Sinus"
       }
     },
     {
@@ -3925,6 +4037,20 @@
       "github": {
         "owner": "csa7mdm",
         "repo": "blood-lab"
+      }
+    },
+    {
+      "name": "blood-vectors",
+      "slug": "blood-vectors",
+      "url": "https://github.com/monerostar/blood-vectors",
+      "description": "Versioned corpus of small Blood programs with mechanically generated expected tree-sitter parse trees and captured blood 0.0.26 check and lint outcomes.",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "monerostar",
+        "repo": "blood-vectors"
       }
     },
     {
