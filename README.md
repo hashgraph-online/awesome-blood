@@ -283,6 +283,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 ## Editor & IDE
 
+- [CodeRed](https://github.com/quanliew28/CodeRed) - Native code editor for macOS and Linux written in Blood, modelled on VS Code, with its shortcuts, settings names and language server support (early version).
 - [Editor Support](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - Official index of Blood syntax grammars and editor integrations for TextMate-compatible editors, Zed, Neovim, and Tree-sitter.
 - [ij-blood](https://github.com/jonnyzzz/ij-blood) - Blood language support for IntelliJ IDEA, Android Studio and other IntelliJ-based IDEs, with highlighting, completion, rename and compiler errors.
 - [Lancet](https://github.com/blazee5/lancet) - Code editor for macOS on Apple Silicon written in Blood, with a piece-table buffer for very large files, multiple cursors, and support for VS Code themes and keybindings (first version).
