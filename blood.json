@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 319,
+  "total": 320,
   "categories": [
     {
       "id": "official",
@@ -43,7 +43,7 @@
     {
       "id": "benchmarks",
       "title": "Benchmarks & Verification",
-      "count": 14
+      "count": 15
     },
     {
       "id": "community",
@@ -4331,6 +4331,20 @@
       "github": {
         "owner": "xsa-dev",
         "repo": "bloodtrade"
+      }
+    },
+    {
+      "name": "CAAC",
+      "slug": "caac",
+      "url": "https://github.com/lazy9sascha/contract-as-a-code",
+      "description": "CLI that locks the `requires`, `ensures`, types and helper functions in Blood code after the owner accepts them, and blocks a change to them; written in Rust (experimental, tested on Blood `0.0.28`).",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "lazy9sascha",
+        "repo": "contract-as-a-code"
       }
     },
     {
