@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 302,
+  "total": 303,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 76
+      "count": 77
     },
     {
       "id": "examples",
@@ -2935,6 +2935,20 @@
       "github": {
         "owner": "ilyasakin",
         "repo": "bloodywasm-optimizer"
+      }
+    },
+    {
+      "name": "bloopsub",
+      "slug": "bloopsub",
+      "url": "https://github.com/fathiraz/bloopsub",
+      "description": "A lightweight in-memory Google Cloud Pub/Sub emulator written in Blood supporting gRPC and REST for local development and tests.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "fathiraz",
+        "repo": "bloopsub"
       }
     },
     {
