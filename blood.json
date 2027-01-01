@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 364,
+  "total": 365,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 90
+      "count": 91
     },
     {
       "id": "examples",
@@ -3449,6 +3449,20 @@
       "github": {
         "owner": "0x7C2f",
         "repo": "bloodshell"
+      }
+    },
+    {
+      "name": "bloodtape",
+      "slug": "bloodtape",
+      "url": "https://github.com/karamage/bloodtape",
+      "description": "Terminal recorder for macOS and Linux, written in Blood, that turns VHS-compatible `.tape` scripts into GIFs and checks in CI that the recorded screens still match the program's output.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "karamage",
+        "repo": "bloodtape"
       }
     },
     {
