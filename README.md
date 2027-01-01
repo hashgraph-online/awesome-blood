@@ -257,6 +257,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Gnats](https://github.com/bkroeze/blood-gnats) - NATS client and cli written in pure blood, covering most of golang client, with full performance diagnostics of blood vs go clients in many scenarios.
 - [graphql-blood](https://github.com/bl42/graphql-blood) - Experimental GraphQL server library for Blood with typed resolvers, DataLoader batching, and HTTP routing.
 - [Heme](https://github.com/carlosxfelipe/heme) - FastAPI-inspired HTTP API framework for Blood with compile-time OpenAPI 3.1 schemas and Scalar docs.
+- [Heme (useCallback)](https://github.com/useCallback/heme) - Machine learning library: tensors and autograd, LLM training and LoRA fine-tuning, CPU inference with an OpenAI-compatible server, safetensors/GGUF/ONNX, tokenizers and DataFrames.
 - [hemocharts](https://github.com/fcaravaca/hemocharts) - Data visualization library for Blood with 35 chart types and a zero-dependency core.
 - [hemocyte](https://github.com/Fred-grais/hemocyte) - Background job library for Blood that keeps jobs in the application's own PostgreSQL or SQLite database, with retries, delays, and transactional enqueueing.
 - [holidays](https://github.com/dazaun/holidays-blood) - Pre-alpha library that calculates the public holidays and working days of 36 countries and their regions, compared line by line with the Python package it ports.
