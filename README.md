@@ -301,6 +301,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Spatter](https://github.com/rvcas/spatter) - A Drizzle-like type-safe SQL query builder for Blood.
 - [Standard Library](https://github.com/anomalyco/blood/blob/dev/std/README.md) - Core standard library source and layout for collections, text, math, compression, host services, concurrency, runtime, and testing.
 - [stdnum](https://github.com/commondevelopernp/blood-stdnum) - Native Blood port of python-stdnum for parsing, validating and formatting standard numbers and codes.
+- [tasmota_cli](https://github.com/yedoma-labs/tasmota-cli) - Find Tasmota devices on your network and calibrate their voltage, current and power readings, from the terminal or your AI agent (MCP).
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API client generated from the official API description, on Blood's unaudited TLS.
 - [tensorblood](https://github.com/KhalidAlnujaidi/tensorblood) - Pre-alpha deep learning library written in Blood (v0.1.0) with CPU-only VAE and MHA kernels, a zero-FFI pure core, and an opt-in Accelerate adapter.
 - [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood) - Early port of the Three.js r188 API to Blood on WebGPU, for browser WebAssembly and native Linux apps.
