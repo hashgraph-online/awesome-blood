@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 353,
+  "total": 359,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 164
+      "count": 165
     },
     {
       "id": "editors",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 85
+      "count": 87
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 41
+      "count": 44
     },
     {
       "id": "benchmarks",
@@ -1181,6 +1181,20 @@
       "github": {
         "owner": "mehdifanai",
         "repo": "blood-policy"
+      }
+    },
+    {
+      "name": "blood-pptx",
+      "slug": "blood-pptx",
+      "url": "https://github.com/madebyaris/blood-pptx",
+      "description": "Library and CLI to create, read, edit, and preview PowerPoint files in native Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "madebyaris",
+        "repo": "blood-pptx"
       }
     },
     {
@@ -3578,6 +3592,20 @@
       }
     },
     {
+      "name": "bspell",
+      "slug": "bspell",
+      "url": "https://github.com/JeraldPascual/bspell",
+      "description": "Code-aware spell checker written in Blood with camelCase and snake_case identifier splitting, suggestion ranking, and custom dictionaries.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JeraldPascual",
+        "repo": "bspell"
+      }
+    },
+    {
       "name": "bsqlc",
       "slug": "bsqlc",
       "url": "https://github.com/immannino/bsqlc",
@@ -3942,6 +3970,20 @@
       }
     },
     {
+      "name": "sift",
+      "slug": "sift",
+      "url": "https://github.com/JeraldPascual/sift",
+      "description": "Fuzzy finder for piped stdin and directory listings written in Blood, with ranked scoring, non-interactive filtering, and prebuilt Windows releases.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JeraldPascual",
+        "repo": "sift"
+      }
+    },
+    {
       "name": "switcher",
       "slug": "switcher",
       "url": "https://github.com/theoryzhenkov/repo.switcher",
@@ -4232,6 +4274,20 @@
       }
     },
     {
+      "name": "Bloodmark",
+      "slug": "bloodmark",
+      "url": "https://github.com/adetxt/bloodmark",
+      "description": "A native macOS notes app written in Blood that works on plain Markdown folders, with links, search, a graph, canvases, tables, maps and PDF export.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "adetxt",
+        "repo": "bloodmark"
+      }
+    },
+    {
       "name": "BloodMesh",
       "slug": "bloodmesh",
       "url": "https://github.com/saahiyo/BloodMesh",
@@ -4428,6 +4484,20 @@
       }
     },
     {
+      "name": "GPUVista",
+      "slug": "gpuvista",
+      "url": "https://github.com/madewithblood/gpuvista-oss",
+      "description": "Self-hostable GPU cloud price and availability tracker written in Blood, with a web dashboard, read-only API, and PostgreSQL history.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "madewithblood",
+        "repo": "gpuvista-oss"
+      }
+    },
+    {
       "name": "Hemoglobird",
       "slug": "hemoglobird",
       "url": "https://github.com/NikanZeyaei/hemoglobird",
@@ -4579,6 +4649,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "tinyflow",
+      "slug": "tinyflow",
+      "url": "https://github.com/JeraldPascual/tinyflow",
+      "description": "Offline push-to-talk dictation app for Windows 11 written in Blood with TinyASR C FFI, a layered Win32 floating waveform HUD, live tray model switching, and custom vocabulary biasing.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JeraldPascual",
+        "repo": "tinyflow"
       }
     },
     {
