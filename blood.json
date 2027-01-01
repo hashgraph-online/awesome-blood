@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 365,
+  "total": 367,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 167
+      "count": 168
     },
     {
       "id": "editors",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 44
+      "count": 45
     },
     {
       "id": "benchmarks",
@@ -2598,6 +2598,20 @@
       }
     },
     {
+      "name": "Synapse",
+      "slug": "synapse",
+      "url": "https://github.com/Desarius-Games/Synapse",
+      "description": "Transformer engine written in Blood and CUDA with checkpoint restart, LoRA and QLoRA training, and text generation.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Desarius-Games",
+        "repo": "Synapse"
+      }
+    },
+    {
       "name": "telegram-bot.blood",
       "slug": "telegram-bot-blood",
       "url": "https://github.com/distortriver/telegram-bot.blood",
@@ -4677,6 +4691,20 @@
       "github": {
         "owner": "louishuyng",
         "repo": "muoi"
+      }
+    },
+    {
+      "name": "OmniaUI Blood Starter Kit",
+      "slug": "omniaui-blood-starter-kit",
+      "url": "https://github.com/Birdycom/omniaui-blood-starter-kit",
+      "description": "Experimental starter kit for server-rendered web apps in Blood, with HTML templates, UI components, inline SVG icons and a contact form.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Birdycom",
+        "repo": "omniaui-blood-starter-kit"
       }
     },
     {
