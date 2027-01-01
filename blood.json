@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 341,
+  "total": 346,
   "categories": [
     {
       "id": "official",
@@ -18,12 +18,12 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 15
+      "count": 18
     },
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 160
+      "count": 161
     },
     {
       "id": "editors",
@@ -53,7 +53,7 @@
     {
       "id": "media",
       "title": "Articles & Media",
-      "count": 4
+      "count": 5
     }
   ],
   "resources": [
@@ -390,6 +390,20 @@
       }
     },
     {
+      "name": "flakecraft",
+      "slug": "flakecraft",
+      "url": "https://github.com/jnjolstad/flakecraft",
+      "description": "Nix flake and CLI that provide a pinned Blood compiler with Clang and wasm-ld through nix develop or nix run.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jnjolstad",
+        "repo": "flakecraft"
+      }
+    },
+    {
       "name": "Freshblood",
       "slug": "freshblood",
       "url": "https://github.com/Thorx373/freshblood",
@@ -401,6 +415,34 @@
       "github": {
         "owner": "Thorx373",
         "repo": "freshblood"
+      }
+    },
+    {
+      "name": "setup-blood",
+      "slug": "setup-blood",
+      "url": "https://github.com/jnjolstad/setup-blood",
+      "description": "GitHub Action and CLI that install a checksum-verified Blood compiler from a project pin and generate a CI matrix.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jnjolstad",
+        "repo": "setup-blood"
+      }
+    },
+    {
+      "name": "skillmatch",
+      "slug": "skillmatch",
+      "url": "https://github.com/jnjolstad/skillmatch",
+      "description": "CLI that synchronizes a project's coding-agent skill with its pinned Blood compiler and fails checks when the copy is stale.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jnjolstad",
+        "repo": "skillmatch"
       }
     },
     {
@@ -2249,6 +2291,20 @@
       "github": {
         "owner": "satyakwok",
         "repo": "partial_json"
+      }
+    },
+    {
+      "name": "payforge",
+      "slug": "payforge",
+      "url": "https://github.com/jnjolstad/payforge",
+      "description": "Stripe client for Blood that creates Checkout Sessions and Payment Links, manages products and prices, and verifies webhook signatures.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jnjolstad",
+        "repo": "payforge"
       }
     },
     {
@@ -4788,6 +4844,16 @@
       "section": "Articles & Media",
       "origin": "community",
       "host": "techmeasured.com"
+    },
+    {
+      "name": "This Week in Blood",
+      "slug": "this-week-in-blood",
+      "url": "https://blood.njolstad.no",
+      "description": "Independent weekly roundup of Blood releases, breaking changes, community projects and code examples.",
+      "category": "media",
+      "section": "Articles & Media",
+      "origin": "community",
+      "host": "blood.njolstad.no"
     },
     {
       "name": "Ziverge Agentic Languages Analysis",
