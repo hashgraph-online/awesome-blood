@@ -2486,8 +2486,8 @@
       }
     },
     {
-      "name": "serum",
-      "slug": "serum",
+      "name": "SerumUI",
+      "slug": "serumui",
       "url": "https://github.com/rishabhx29/serumui",
       "description": "Copy-paste UI component library and registry for the Blood programming language.",
       "category": "packages",
