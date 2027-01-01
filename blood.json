@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 340,
+  "total": 352,
   "categories": [
     {
       "id": "official",
@@ -18,12 +18,12 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 15
+      "count": 19
     },
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 160
+      "count": 163
     },
     {
       "id": "editors",
@@ -33,17 +33,17 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 84
+      "count": 85
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 40
+      "count": 41
     },
     {
       "id": "benchmarks",
       "title": "Benchmarks & Verification",
-      "count": 15
+      "count": 17
     },
     {
       "id": "community",
@@ -53,7 +53,7 @@
     {
       "id": "media",
       "title": "Articles & Media",
-      "count": 4
+      "count": 5
     }
   ],
   "resources": [
@@ -236,6 +236,16 @@
       }
     },
     {
+      "name": "Blood Repro",
+      "slug": "blood-repro",
+      "url": "https://blood-repro.fly.dev/",
+      "description": "Hosted multi-version Blood compiler workbench and CLI that runs code across releases (`v0.0.21` to `v0.0.29`), cross-checks `api-diff.txt`, delta-shrinks failures, and generates GitHub issue permalinks.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "blood-repro.fly.dev"
+    },
+    {
       "name": "Blood Runes",
       "slug": "blood-runes",
       "url": "https://github.com/aewing/blood-runes",
@@ -390,6 +400,20 @@
       }
     },
     {
+      "name": "flakecraft",
+      "slug": "flakecraft",
+      "url": "https://github.com/jnjolstad/flakecraft",
+      "description": "Nix flake and CLI that provide a pinned Blood compiler with Clang and wasm-ld through nix develop or nix run.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jnjolstad",
+        "repo": "flakecraft"
+      }
+    },
+    {
       "name": "Freshblood",
       "slug": "freshblood",
       "url": "https://github.com/Thorx373/freshblood",
@@ -401,6 +425,34 @@
       "github": {
         "owner": "Thorx373",
         "repo": "freshblood"
+      }
+    },
+    {
+      "name": "setup-blood",
+      "slug": "setup-blood",
+      "url": "https://github.com/jnjolstad/setup-blood",
+      "description": "GitHub Action and CLI that install a checksum-verified Blood compiler from a project pin and generate a CI matrix.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jnjolstad",
+        "repo": "setup-blood"
+      }
+    },
+    {
+      "name": "skillmatch",
+      "slug": "skillmatch",
+      "url": "https://github.com/jnjolstad/skillmatch",
+      "description": "CLI that synchronizes a project's coding-agent skill with its pinned Blood compiler and fails checks when the copy is stale.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jnjolstad",
+        "repo": "skillmatch"
       }
     },
     {
@@ -2252,6 +2304,20 @@
       }
     },
     {
+      "name": "payforge",
+      "slug": "payforge",
+      "url": "https://github.com/jnjolstad/payforge",
+      "description": "Stripe client for Blood that creates Checkout Sessions and Payment Links, manages products and prices, and verifies webhook signatures.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jnjolstad",
+        "repo": "payforge"
+      }
+    },
+    {
       "name": "Phonehome",
       "slug": "phonehome",
       "url": "https://github.com/ebastos/phonehome",
@@ -2319,6 +2385,20 @@
       "github": {
         "owner": "leomariga",
         "repo": "redfacet"
+      }
+    },
+    {
+      "name": "Rubrica",
+      "slug": "rubrica",
+      "url": "https://github.com/caionunespn/rubrica",
+      "description": "Early component catalog for Blood Native apps, with stories written in Blood that open in the browser and in Expo Go, and an accessibility test of each one.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "caionunespn",
+        "repo": "rubrica"
       }
     },
     {
@@ -2417,6 +2497,20 @@
       "github": {
         "owner": "rishabhx29",
         "repo": "serumui"
+      }
+    },
+    {
+      "name": "simpulse",
+      "slug": "simpulse",
+      "url": "https://github.com/gernot-ohner/simpulse",
+      "description": "Discrete-event simulation library with the resource types, events and interrupts of SimPy in SimPy's order of events, plus random-number streams, replications and confidence intervals.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "gernot-ohner",
+        "repo": "simpulse"
       }
     },
     {
@@ -3694,6 +3788,20 @@
       }
     },
     {
+      "name": "liquid-blood",
+      "slug": "liquid-blood",
+      "url": "https://github.com/Abaans/liquid-blood",
+      "description": "Native liquid glass renderer for macOS and Linux, written in Blood, that bends and lights what is behind a shape, with a command line tool and an MCP server.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Abaans",
+        "repo": "liquid-blood"
+      }
+    },
+    {
       "name": "llms-lint",
       "slug": "llms-lint",
       "url": "https://github.com/xsa-dev/llms-lint",
@@ -3943,6 +4051,20 @@
       "github": {
         "owner": "isturiz",
         "repo": "zoxblood"
+      }
+    },
+    {
+      "name": "AI_ANT",
+      "slug": "ai-ant",
+      "url": "https://github.com/gitchrisqueen/ai-ant",
+      "description": "Ant colony simulation first written in Java in 2009, rewritten in Blood and compiled to WebAssembly to run in the browser.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "gitchrisqueen",
+        "repo": "ai-ant"
       }
     },
     {
@@ -4600,6 +4722,20 @@
       }
     },
     {
+      "name": "BloodBench",
+      "slug": "bloodbench",
+      "url": "https://github.com/fulcrumstudios/bloodbench",
+      "description": "Multi-model coding benchmark and Blood-versus-Rust comparison suite measuring release-pinned `SKILL.md` lift, compiler-feedback self-repair, and heuristic failure traps (pre-alpha, tested on Blood `v0.0.29`).",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "fulcrumstudios",
+        "repo": "bloodbench"
+      }
+    },
+    {
       "name": "BloodTrade",
       "slug": "bloodtrade",
       "url": "https://github.com/xsa-dev/bloodtrade",
@@ -4681,6 +4817,20 @@
       "github": {
         "owner": "aadct",
         "repo": "qr2953"
+      }
+    },
+    {
+      "name": "Sanguine-TL",
+      "slug": "sanguine-tl",
+      "url": "https://github.com/ANRGUSC/sanguine-tl",
+      "description": "Research model checker written in Blood with exact state exploration, safety and reachability, LTL with fairness, CTL and CTL*, and replayable witnesses (pre-alpha, tested on Blood 0.0.28).",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ANRGUSC",
+        "repo": "sanguine-tl"
       }
     },
     {
@@ -4774,6 +4924,16 @@
       "section": "Articles & Media",
       "origin": "community",
       "host": "techmeasured.com"
+    },
+    {
+      "name": "This Week in Blood",
+      "slug": "this-week-in-blood",
+      "url": "https://blood.njolstad.no",
+      "description": "Independent weekly roundup of Blood releases, breaking changes, community projects and code examples.",
+      "category": "media",
+      "section": "Articles & Media",
+      "origin": "community",
+      "host": "blood.njolstad.no"
     },
     {
       "name": "Ziverge Agentic Languages Analysis",
