@@ -221,7 +221,6 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-web-md](https://github.com/raquezha/blood-web-md) - Experimental Markdown-to-HTML library for Blood-web, adding footnotes and native multi-language code highlighting.
 - [blood_faker](https://github.com/Punit-Choudhary/blood_faker) - Synthetic test data library for Blood with seeded, repeatable generators for people, addresses, companies, internet names, text, and money that also work in property tests.
 - [blood_iconify](https://github.com/vinny/blood-iconify) - Pure Blood port of Iconify: IconifyJSON parsing, alias resolution, transforms, SVG rendering, and offline caching.
-- [blood_pact](https://github.com/KerbonautKole/blood-pact) - A package of beginner-level blood functions for simple encryption.
 - [Bloodbank](https://github.com/danielgtmn/bloodbank) - Experimental distributed document database written in Blood, modelled after Azure Cosmos DB, with Raft replication and an automatic index on every field.
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - A Discord library for Blood.
 - [Bloodline](https://github.com/anything-that-has-blood/bloodline) - Pre-alpha web framework for Blood where layers wrap request handlers, with packages for sessions, login, databases and background jobs, and tests that call the app without a server.
@@ -441,6 +440,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Blood Tank](https://github.com/CyrisXD/blood-tank) - Tilt-controlled fluid simulation for homebrew-enabled PS5 consoles, with physics, software rendering and sound written in Blood and a small C layer for the console's screen, controller and speakers.
 - [blood-erp](https://github.com/JellyPork/blood-erp) - Experimental ERP on PostgreSQL with accounting, stock, sales, purchases and browser pages, which other repositories can extend with modules.
 - [blood-showcase](https://github.com/faisalhacks/blood-showcase) - Interactive browser showcase mirroring `blood-robotics`, `blood-iot`, and `blood-infer` algorithms alongside reproducible benchmark charts.
+- [blood_pact](https://github.com/KerbonautKole/blood-pact) - Beginner exercises in bit conversion and simple ciphers for pre-alpha Blood, unsuitable for protecting sensitive data.
 - [BloodBar](https://github.com/byshamlu/BloodBar) - macOS menu bar monitor written in Blood for CPU, memory, disk, network and battery, with CPU use drawn as dripping blood.
 - [blooddoom](https://github.com/ilyasakin/blooddoom) - DOOM .wad engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.
 - [Blooddraw](https://github.com/anything-that-has-blood/blooddraw) - Whiteboard for hand-drawn diagrams that people and AI agents edit together, with a server, command-line tool and WebAssembly drawing code written in Blood.
