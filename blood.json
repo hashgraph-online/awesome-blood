@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 351,
+  "total": 352,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 84
+      "count": 85
     },
     {
       "id": "examples",
@@ -3785,6 +3785,20 @@
       "github": {
         "owner": "nicosuave",
         "repo": "iceblood"
+      }
+    },
+    {
+      "name": "liquid-blood",
+      "slug": "liquid-blood",
+      "url": "https://github.com/Abaans/liquid-blood",
+      "description": "Native liquid glass renderer for macOS and Linux, written in Blood, that bends and lights what is behind a shape, with a command line tool and an MCP server.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Abaans",
+        "repo": "liquid-blood"
       }
     },
     {
