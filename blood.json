@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 353,
+  "total": 356,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 164
+      "count": 165
     },
     {
       "id": "editors",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 41
+      "count": 43
     },
     {
       "id": "benchmarks",
@@ -1181,6 +1181,20 @@
       "github": {
         "owner": "mehdifanai",
         "repo": "blood-policy"
+      }
+    },
+    {
+      "name": "blood-pptx",
+      "slug": "blood-pptx",
+      "url": "https://github.com/madebyaris/blood-pptx",
+      "description": "Library and CLI to create, read, edit, and preview PowerPoint files in native Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "madebyaris",
+        "repo": "blood-pptx"
       }
     },
     {
@@ -4232,6 +4246,20 @@
       }
     },
     {
+      "name": "Bloodmark",
+      "slug": "bloodmark",
+      "url": "https://github.com/adetxt/bloodmark",
+      "description": "A native macOS notes app written in Blood that works on plain Markdown folders, with links, search, a graph, canvases, tables, maps and PDF export.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "adetxt",
+        "repo": "bloodmark"
+      }
+    },
+    {
       "name": "BloodMesh",
       "slug": "bloodmesh",
       "url": "https://github.com/saahiyo/BloodMesh",
@@ -4425,6 +4453,20 @@
       "github": {
         "owner": "maulanashalihin",
         "repo": "fondasi-blood-cf"
+      }
+    },
+    {
+      "name": "GPUVista",
+      "slug": "gpuvista",
+      "url": "https://github.com/madewithblood/gpuvista-oss",
+      "description": "Self-hostable GPU cloud price and availability tracker written in Blood, with a web dashboard, read-only API, and PostgreSQL history.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "madewithblood",
+        "repo": "gpuvista-oss"
       }
     },
     {
