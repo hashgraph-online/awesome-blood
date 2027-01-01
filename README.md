@@ -208,6 +208,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-solana](https://github.com/emberet/blood-solana) - Experimental, unaudited Solana library for addresses, legacy, v0 and v1 transactions, token accounts, JSON-RPC and live streams, with no signing or keys.
 - [blood-spark](https://github.com/com-vitthalmirji/blood-spark) - Pure Blood client for Apache Spark Connect with DataFrame queries and typed Arrow results.
 - [blood-supercluster](https://github.com/y0u-0/blood-supercluster) - Map point clustering for browsers and Node: Mapbox's supercluster with its loading rewritten in Blood, as WebAssembly or a native library.
+- [blood-tx-events](https://github.com/ZenWave360/blood-tx-events) - Declarative transactions and a durable event bus for Blood, on SQLite and PostgreSQL.
 - [blood-vad](https://github.com/y0u-0/blood-vad) - Voice activity detection for browsers and servers: Silero VAD in Blood, as WebAssembly or a native library.
 - [blood-wayland](https://github.com/Levi1Queda/blood-wayland) - Wayland library and XML protocol scanner written in Blood, for native Linux windows and Wayland servers.
 - [blood-web-md](https://github.com/raquezha/blood-web-md) - Experimental Markdown-to-HTML library for Blood-web, adding footnotes and native multi-language code highlighting.
