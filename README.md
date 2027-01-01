@@ -366,6 +366,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bloodscent](https://github.com/sergeakeen/bloodscent) - Offline full-text search for PDF, Office, email and text files with its own index, as a command line for Linux and Windows, a Windows app, and an MCP server, built from source.
 - [bloodsend](https://github.com/AzrielTheHellrazor/bloodsend) - LocalSend v2.1 compatible LAN file transfer engine, CLI, 3-panel TUI, and Android app written in Blood with sendfile streaming, parallel transfers, partial-file resume, and BLAKE3 verification.
 - [BloodShell](https://github.com/0x7C2f/bloodshell) - Terminal emulator for Wayland on Linux written in Blood with GPU rendering through wgpu-native.
+- [bloodtape](https://github.com/karamage/bloodtape) - Terminal recorder for macOS and Linux, written in Blood, that turns VHS-compatible `.tape` scripts into GIFs and checks in CI that the recorded screens still match the program's output.
 - [BloodVessel](https://github.com/z99wE/BloodVessel) - Experimental container tool written in Blood that checks OCI image digests and sizes, stores blobs by content and assembles root filesystems without a daemon.
 - [Bloody](https://github.com/Fred-grais/bloody) - Interactive console for Blood projects that compiles and runs each typed line with the project's own code in reach.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Makes videos from code, with a preview, an editor in the browser, and MP4 export, written in Blood.
