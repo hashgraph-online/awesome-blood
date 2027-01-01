@@ -463,6 +463,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [fast-anything-blood](https://github.com/ChargingTrex/fast-anything-blood) - Agent skill and interleaved benchmarking harness for profiling Blood workloads and porting CPU-bound hotspots to verified Blood cdylib or wasm32 modules (Blood 0.0.26, pre-alpha).
 - [palimpsest](https://github.com/sn41lz/palimpsest) - Benchmark for continual learning in Blood that compares verification methods for integer neural network updates.
 - [QR2953](https://github.com/aadct/qr2953) - Reproducible freestanding WebAssembly size and speed benchmark comparing Blood 0.0.25, Rust, and Zig against the 2,953-byte QR v40-L limit.
+- [Sanguine-TL](https://github.com/ANRGUSC/sanguine-tl) - Research model checker written in Blood with exact state exploration, safety and reachability, LTL with fairness, CTL and CTL*, and replayable witnesses (pre-alpha, tested on Blood 0.0.28).
 - [Verification Library](https://github.com/anomalyco/blood/blob/dev/pkg/verify/README.md) - Pure Blood property-based, differential, simulation, model-checking, conformance, refinement, liveness, and concurrency exploration engines.
 - [WebAssembly Benchmarks](https://github.com/anomalyco/blood/blob/dev/bench/wasm/README.md) - Six-workload Blood-versus-Rust freestanding wasm comparison with parity checks, anti-cheat gates, and size accounting.
 
