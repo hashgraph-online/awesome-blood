@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 359,
+  "total": 361,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 87
+      "count": 89
     },
     {
       "id": "examples",
@@ -3424,6 +3424,20 @@
       }
     },
     {
+      "name": "BloodTest",
+      "slug": "bloodtest",
+      "url": "https://github.com/Lior-Altarescu/bloodtest",
+      "description": "Native Blood CLI for replaying AI responses, comparing prompts, and checking regressions in CI.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Lior-Altarescu",
+        "repo": "bloodtest"
+      }
+    },
+    {
       "name": "BloodVessel",
       "slug": "bloodvessel",
       "url": "https://github.com/z99wE/BloodVessel",
@@ -3491,6 +3505,20 @@
       "github": {
         "owner": "fathiraz",
         "repo": "bloopsub"
+      }
+    },
+    {
+      "name": "bnuc",
+      "slug": "bnuc",
+      "url": "https://github.com/sumant1122/bnuc",
+      "description": "Minimalist zero-daemon Linux micro-VM container engine for Apple Silicon macOS built on Virtualization.framework, running isolated Alpine Linux sandboxes for AI agents with optional virtio-fs mounts, NAT networking, and interactive TTY shells.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "sumant1122",
+        "repo": "bnuc"
       }
     },
     {
