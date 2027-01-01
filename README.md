@@ -177,6 +177,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-contacts](https://github.com/JustAGuy3103/blood-contacts) - Reads vCard 2.1, 3.0 and 4.0 address books, joins duplicate contacts and writes vCard, CSV or JSON.
 - [blood-dev-engines](https://github.com/mehdifanai/blood-dev-engines) - Pre-alpha libraries for graph layout, dependency resolution and development tools.
 - [blood-diameter](https://github.com/hyavari/blood-diameter) - Diameter (RFC 6733) message decoder, encoder and builder for Blood with `caps: []`, lookup by AVP name, and a reproducible benchmark against the Node and Go libraries.
+- [blood-dsa](https://github.com/SAQUIBSTUDY/blood-dsa) - Zero-dependency, property-tested data structures and algorithms library for pre-alpha Blood (`v0.0.30`).
 - [blood-edf](https://github.com/mehdifanai/blood-edf) - Pre-alpha parser for EDF and BDF biosignal files with spectral analysis for nonclinical use.
 - [blood-edict](https://github.com/ahmethacibalgil/blood-edict) - Pre-alpha authorization library for Blood with default-deny role and attribute rules, HTTP and MCP adapters, and policy checks built on `pkg/verify`.
 - [blood-einvoice](https://github.com/JustAGuy3103/blood-einvoice) - Reads UBL and CII electronic invoices and checks 46 rules of EN 16931 and XRechnung.
