@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 376,
+  "total": 381,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 171
+      "count": 173
     },
     {
       "id": "editors",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 45
+      "count": 48
     },
     {
       "id": "benchmarks",
@@ -621,6 +621,20 @@
       "github": {
         "owner": "orhun",
         "repo": "batatui"
+      }
+    },
+    {
+      "name": "bkdl",
+      "slug": "bkdl",
+      "url": "https://github.com/nekaro-org/bkdl",
+      "description": "Zero-dependency KDL 2.0 parser, printer and format-preserving editor for Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nekaro-org",
+        "repo": "bkdl"
       }
     },
     {
@@ -2035,6 +2049,20 @@
       "github": {
         "owner": "bl42",
         "repo": "graphql-blood"
+      }
+    },
+    {
+      "name": "HemaWire",
+      "slug": "hemawire",
+      "url": "https://github.com/whoisclebs/hemawire",
+      "description": "Decode JSON and TOON into the same Blood model, preserve 64-bit integer IDs and report errors by field path.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "whoisclebs",
+        "repo": "hemawire"
       }
     },
     {
@@ -4348,6 +4376,20 @@
       }
     },
     {
+      "name": "BiopsyDB",
+      "slug": "biopsydb",
+      "url": "https://github.com/alibakhtiari/biopsydb",
+      "description": "Native GPU SQLite and PostgreSQL desktop client written in Blood using ui, ui.app, and first-party sql packages, with keyset pagination, a 2D ER schema canvas, CSV/JSON/SQL export, and compiler-enforced Safe Mode.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "alibakhtiari",
+        "repo": "biopsydb"
+      }
+    },
+    {
       "name": "Bleedr",
       "slug": "bleedr",
       "url": "https://github.com/Dukko/bleedr",
@@ -4722,6 +4764,20 @@
       }
     },
     {
+      "name": "Hematome",
+      "slug": "hematome",
+      "url": "https://github.com/alibakhtiari/hematome",
+      "description": "Local-first native GPU Markdown knowledge base and wiki-link note editor written in Blood for macOS and Linux, with split GFM preview, backlinks, full-text and tag search, and 2D radial and force-directed graph views.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "alibakhtiari",
+        "repo": "hematome"
+      }
+    },
+    {
       "name": "Hemoglobird",
       "slug": "hemoglobird",
       "url": "https://github.com/NikanZeyaei/hemoglobird",
@@ -4887,6 +4943,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "SutureGit",
+      "slug": "suturegit",
+      "url": "https://github.com/alibakhtiari/suturegit",
+      "description": "Native GPU Git desktop client written in Blood using git, ui, and ui.app, with line and hunk staging, side-by-side diffs, a 2D commit graph, interactive rebase, and a 3-way conflict resolver.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "alibakhtiari",
+        "repo": "suturegit"
       }
     },
     {
