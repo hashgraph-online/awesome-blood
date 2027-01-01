@@ -18,9 +18,9 @@
     "scan-contributions.yml/scan": "contents=read",
     "scan-contributions.yml/publish": "actions=read contents=read pull-requests=write statuses=write",
     "update-index.yml/build": "contents=read",
-    "update-index.yml/merge": "actions=write contents=write pull-requests=write statuses=read",
+    "update-index.yml/merge": "actions=write statuses=read",
     "update-scanner.yml/try": "contents=read",
-    "update-scanner.yml/merge": "actions=write contents=write pull-requests=write statuses=read"
+    "update-scanner.yml/merge": "actions=write statuses=read"
   },
   "withoutToken": [
     "check-installs.yml/install",
