@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 361,
+  "total": 362,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 165
+      "count": 166
     },
     {
       "id": "editors",
@@ -495,6 +495,20 @@
       "github": {
         "owner": "phren0logy",
         "repo": "blood-affinity"
+      }
+    },
+    {
+      "name": "aho_corasick",
+      "slug": "aho-corasick",
+      "url": "https://github.com/fateastolfo/aho_corasick",
+      "description": "A pure, zero-capability Aho-Corasick multi-pattern string matcher and deterministic secret scrubber for Blood that searches and redacts many secrets in a single linear pass.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "fateastolfo",
+        "repo": "aho_corasick"
       }
     },
     {
