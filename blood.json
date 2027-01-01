@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 359,
+  "total": 360,
   "categories": [
     {
       "id": "official",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 87
+      "count": 88
     },
     {
       "id": "examples",
@@ -3421,6 +3421,20 @@
       "github": {
         "owner": "0x7C2f",
         "repo": "bloodshell"
+      }
+    },
+    {
+      "name": "BloodTest",
+      "slug": "bloodtest",
+      "url": "https://github.com/Lior-Altarescu/bloodtest",
+      "description": "Native Blood CLI for replaying AI responses, comparing prompts, and checking regressions in CI.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Lior-Altarescu",
+        "repo": "bloodtest"
       }
     },
     {
