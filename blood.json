@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 349,
+  "total": 351,
   "categories": [
     {
       "id": "official",
@@ -18,7 +18,7 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 18
+      "count": 19
     },
     {
       "id": "packages",
@@ -43,7 +43,7 @@
     {
       "id": "benchmarks",
       "title": "Benchmarks & Verification",
-      "count": 16
+      "count": 17
     },
     {
       "id": "community",
@@ -234,6 +234,16 @@
         "owner": "anomalyco",
         "repo": "blood"
       }
+    },
+    {
+      "name": "Blood Repro",
+      "slug": "blood-repro",
+      "url": "https://blood-repro.fly.dev/",
+      "description": "Hosted multi-version Blood compiler workbench and CLI that runs code across releases (`v0.0.21` to `v0.0.29`), cross-checks `api-diff.txt`, delta-shrinks failures, and generates GitHub issue permalinks.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "blood-repro.fly.dev"
     },
     {
       "name": "Blood Runes",
@@ -4695,6 +4705,20 @@
       "github": {
         "owner": "monerostar",
         "repo": "blood-vectors"
+      }
+    },
+    {
+      "name": "BloodBench",
+      "slug": "bloodbench",
+      "url": "https://github.com/fulcrumstudios/bloodbench",
+      "description": "Multi-model coding benchmark and Blood-versus-Rust comparison suite measuring release-pinned `SKILL.md` lift, compiler-feedback self-repair, and heuristic failure traps (pre-alpha, tested on Blood `v0.0.29`).",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "fulcrumstudios",
+        "repo": "bloodbench"
       }
     },
     {
