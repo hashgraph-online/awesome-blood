@@ -233,6 +233,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bloort](https://github.com/leomariga/bloort) - Simple yes/no and pick-from-a-list prompts for command-line programs, in pure Blood.
 - [Blust](https://github.com/amragaey/blust) - Pre-alpha Express-style web framework for Blood with optional middleware packages and OpenAPI docs.
 - [blxl](https://github.com/Kyza/blxl) - JPEG XL codec in Blood, with decoder, encoder, command-line tools and a WebAssembly converter.
+- [boldjoh](https://github.com/yedoma-labs/boldjoh) - Shows what expires next: signing certificates, provisioning profiles, TLS certificates, domains and your own dates.
 - [bson.blood](https://github.com/infinitytmbots/bson.blood) - Pure-Blood BSON encoder, decoder, and MongoDB Extended JSON library.
 - [bsoup](https://github.com/dallas-ng/bsoup) - Port of Python's Beautiful Soup that parses, searches, edits and prints HTML and XML.
 - [Capillary](https://github.com/Mahdikalantari555/capillary) - Geospatial infrastructure library for raster and vector Earth-observation data, with its own GeoTIFF reader and writer, spectral indices with explicit validity, zonal statistics, and a Python wrapper, with no GDAL, PROJ, or GEOS dependency.
