@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 340,
+  "total": 341,
   "categories": [
     {
       "id": "official",
@@ -43,7 +43,7 @@
     {
       "id": "benchmarks",
       "title": "Benchmarks & Verification",
-      "count": 15
+      "count": 16
     },
     {
       "id": "community",
@@ -4681,6 +4681,20 @@
       "github": {
         "owner": "aadct",
         "repo": "qr2953"
+      }
+    },
+    {
+      "name": "Sanguine-TL",
+      "slug": "sanguine-tl",
+      "url": "https://github.com/ANRGUSC/sanguine-tl",
+      "description": "Research model checker written in Blood with exact state exploration, safety and reachability, LTL with fairness, CTL and CTL*, and replayable witnesses (pre-alpha, tested on Blood 0.0.28).",
+      "category": "benchmarks",
+      "section": "Benchmarks & Verification",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ANRGUSC",
+        "repo": "sanguine-tl"
       }
     },
     {
