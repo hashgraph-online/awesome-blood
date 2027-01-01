@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 346,
+  "total": 349,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 161
+      "count": 163
     },
     {
       "id": "editors",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 40
+      "count": 41
     },
     {
       "id": "benchmarks",
@@ -2378,6 +2378,20 @@
       }
     },
     {
+      "name": "Rubrica",
+      "slug": "rubrica",
+      "url": "https://github.com/caionunespn/rubrica",
+      "description": "Early component catalog for Blood Native apps, with stories written in Blood that open in the browser and in Expo Go, and an accessibility test of each one.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "caionunespn",
+        "repo": "rubrica"
+      }
+    },
+    {
       "name": "Rubro",
       "slug": "rubro",
       "url": "https://github.com/caionunespn/rubro",
@@ -2473,6 +2487,20 @@
       "github": {
         "owner": "rishabhx29",
         "repo": "serumui"
+      }
+    },
+    {
+      "name": "simpulse",
+      "slug": "simpulse",
+      "url": "https://github.com/gernot-ohner/simpulse",
+      "description": "Discrete-event simulation library with the resource types, events and interrupts of SimPy in SimPy's order of events, plus random-number streams, replications and confidence intervals.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "gernot-ohner",
+        "repo": "simpulse"
       }
     },
     {
@@ -3999,6 +4027,20 @@
       "github": {
         "owner": "isturiz",
         "repo": "zoxblood"
+      }
+    },
+    {
+      "name": "AI_ANT",
+      "slug": "ai-ant",
+      "url": "https://github.com/gitchrisqueen/ai-ant",
+      "description": "Ant colony simulation first written in Java in 2009, rewritten in Blood and compiled to WebAssembly to run in the browser.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "gitchrisqueen",
+        "repo": "ai-ant"
       }
     },
     {
