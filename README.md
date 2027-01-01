@@ -303,6 +303,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [UI Package](https://github.com/anomalyco/blood/blob/dev/pkg/ui/README.md) - Native GPU UI library with layout, text, controls, accessibility, animation, desktop, mobile, and browser hosts.
 - [Vein (HTTP framework)](https://github.com/psnwd/vein) - HTTP framework for Blood with typed routing, middleware, streaming, SSE and WebSockets.
 - [VeinDB](https://github.com/bubbis-poncho/veindb) - An embedded multi-model database written in Blood with SQL, Cypher, full-text search, and vector indexing.
+- [veintap](https://github.com/Traves-Theberge/veintap) - Early development tool that lets you pick an element a Blood app draws and copies the file, line and function that drew it, ready to paste into a coding agent.
 - [Vespera Game Engine](https://github.com/sijanstu/vespera-engine) - A dual-core game engine for Blood: deterministic simulation compiled to WebAssembly with a WebGL2 renderer.
 - [workers-blood](https://github.com/slovakian/workers-blood) - Cloudflare Workers SDK, WIT RPC code generator, and Wasm build CLI rewritten from workers-rs in Blood.
 
