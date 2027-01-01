@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 376,
+  "total": 385,
   "categories": [
     {
       "id": "official",
@@ -18,12 +18,12 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 19
+      "count": 20
     },
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 171
+      "count": 174
     },
     {
       "id": "editors",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 97
+      "count": 98
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 45
+      "count": 49
     },
     {
       "id": "benchmarks",
@@ -428,6 +428,20 @@
       }
     },
     {
+      "name": "run-blood",
+      "slug": "run-blood",
+      "url": "https://github.com/jakiestfu/run-blood",
+      "description": "Compiles Blood to WebAssembly in the browser from HTML script tags or ahead of time with Node and Vite.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "jakiestfu",
+        "repo": "run-blood"
+      }
+    },
+    {
       "name": "setup-blood",
       "slug": "setup-blood",
       "url": "https://github.com/jnjolstad/setup-blood",
@@ -621,6 +635,20 @@
       "github": {
         "owner": "orhun",
         "repo": "batatui"
+      }
+    },
+    {
+      "name": "bkdl",
+      "slug": "bkdl",
+      "url": "https://github.com/nekaro-org/bkdl",
+      "description": "Zero-dependency KDL 2.0 parser, printer and format-preserving editor for Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "nekaro-org",
+        "repo": "bkdl"
       }
     },
     {
@@ -1083,6 +1111,20 @@
       "github": {
         "owner": "JustAGuy3103",
         "repo": "blood-knuckle"
+      }
+    },
+    {
+      "name": "blood-libraries",
+      "slug": "blood-libraries",
+      "url": "https://github.com/DaGruMan/blood-libraries",
+      "description": "Pre-alpha Blood packages for searching notes, rolling dice, recognizing names, saving drafts, generating people and maps, and running tabletop games.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "DaGruMan",
+        "repo": "blood-libraries"
       }
     },
     {
@@ -2035,6 +2077,20 @@
       "github": {
         "owner": "bl42",
         "repo": "graphql-blood"
+      }
+    },
+    {
+      "name": "HemaWire",
+      "slug": "hemawire",
+      "url": "https://github.com/whoisclebs/hemawire",
+      "description": "Decode JSON and TOON into the same Blood model, preserve 64-bit integer IDs and report errors by field path.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "whoisclebs",
+        "repo": "hemawire"
       }
     },
     {
@@ -3858,6 +3914,20 @@
       }
     },
     {
+      "name": "Cadaver",
+      "slug": "cadaver",
+      "url": "https://github.com/Archee-Studio/cadaver",
+      "description": "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Archee-Studio",
+        "repo": "cadaver"
+      }
+    },
+    {
       "name": "ccsync",
       "slug": "ccsync",
       "url": "https://github.com/aoprisan/ccsync/tree/main/blood",
@@ -4348,6 +4418,20 @@
       }
     },
     {
+      "name": "BiopsyDB",
+      "slug": "biopsydb",
+      "url": "https://github.com/alibakhtiari/biopsydb",
+      "description": "Native GPU SQLite and PostgreSQL desktop client written in Blood using ui, ui.app, and first-party sql packages, with keyset pagination, a 2D ER schema canvas, CSV/JSON/SQL export, and compiler-enforced Safe Mode.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "alibakhtiari",
+        "repo": "biopsydb"
+      }
+    },
+    {
       "name": "Bleedr",
       "slug": "bleedr",
       "url": "https://github.com/Dukko/bleedr",
@@ -4425,6 +4509,20 @@
       "github": {
         "owner": "faisalhacks",
         "repo": "blood-showcase"
+      }
+    },
+    {
+      "name": "blood_pact",
+      "slug": "blood-pact",
+      "url": "https://github.com/KerbonautKole/blood-pact",
+      "description": "Beginner exercises in bit conversion and simple ciphers for pre-alpha Blood, unsuitable for protecting sensitive data.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "KerbonautKole",
+        "repo": "blood-pact"
       }
     },
     {
@@ -4722,6 +4820,20 @@
       }
     },
     {
+      "name": "Hematome",
+      "slug": "hematome",
+      "url": "https://github.com/alibakhtiari/hematome",
+      "description": "Local-first native GPU Markdown knowledge base and wiki-link note editor written in Blood for macOS and Linux, with split GFM preview, backlinks, full-text and tag search, and 2D radial and force-directed graph views.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "alibakhtiari",
+        "repo": "hematome"
+      }
+    },
+    {
       "name": "Hemoglobird",
       "slug": "hemoglobird",
       "url": "https://github.com/NikanZeyaei/hemoglobird",
@@ -4887,6 +4999,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "SutureGit",
+      "slug": "suturegit",
+      "url": "https://github.com/alibakhtiari/suturegit",
+      "description": "Native GPU Git desktop client written in Blood using git, ui, and ui.app, with line and hunk staging, side-by-side diffs, a 2D commit graph, interactive rebase, and a 3-way conflict resolver.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "alibakhtiari",
+        "repo": "suturegit"
       }
     },
     {
