@@ -75,11 +75,11 @@ jobs:
     if: needs.build.outputs.changed != ''
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    environment: automation
     permissions:
       actions: write
-      contents: write
-      pull-requests: write
       statuses: read
+      id-token: write
     env:
       BRANCH: automation/blood-index
       GH_REPO: ${{ github.repository }}
@@ -93,37 +93,58 @@ jobs:
           name: index
           path: new
 
+      - name: Sign in as the release app
+        id: app
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.HOL_RELEASE_APP_CLIENT_ID }}
+          permission-contents: write
+          permission-pull-requests: write
+
       # A run that stopped halfway leaves its branch behind. Start it again from main.
       - name: Commit it to a branch
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
         run: |
           set -euo pipefail
           main=$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)
           if [ "$(gh api "repos/$GH_REPO/contents/README.md?ref=$main" --jq .sha)" != "$README" ]; then echo "main moved on"; exit 0; fi
           gh api -X DELETE "repos/$GH_REPO/git/refs/heads/$BRANCH" 2>/dev/null || true
           gh api "repos/$GH_REPO/git/refs" -f "ref=refs/heads/$BRANCH" -f "sha=$main" --jq .ref
-          gh api -X PUT "repos/$GH_REPO/contents/blood.json" -f "branch=$BRANCH" -f "message=$TITLE" -f "content=$(base64 -w 0 new/blood.json)" \
+          base64 -w 0 new/blood.json > new/blood.json.b64
+          gh api -X PUT "repos/$GH_REPO/contents/blood.json" -f "branch=$BRANCH" -f "message=$TITLE" -F "content=@new/blood.json.b64" \
             -f "sha=$(gh api "repos/$GH_REPO/contents/blood.json?ref=$BRANCH" --jq .sha)" --jq '"HEAD_SHA=" + .commit.sha' >> "$GITHUB_ENV"
 
       - name: Open the pull request
         if: env.HEAD_SHA != ''
         env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           set -euo pipefail
           url=$(gh pr create --base main --head "$BRANCH" --title "$TITLE" --body "Rebuilds the index from README.md. [This run]($RUN) wrote it.")
           echo "PR=${url##*/}" >> "$GITHUB_ENV"
 
-      # A pull request opened with this token starts no workflow, so the required check is asked for.
-      - name: Merge it once the required check has passed
+      - name: Wait for the required check
         if: env.HEAD_SHA != ''
         run: |
           set -euo pipefail
-          gh workflow run require-repo-star.yml -f "pr_number=$PR"
           for _ in $(seq 60); do
             state=$(gh api "repos/$GH_REPO/commits/$HEAD_SHA/status" --jq '[.statuses[] | select(.context == "Repository Star Requirement")][0].state')
             if [ "$state" = success ]; then break; fi
             sleep 10
           done
+
+      - name: Merge it
+        if: env.HEAD_SHA != ''
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: |
+          set -euo pipefail
           if [ "$(gh api "repos/$GH_REPO/contents/README.md" --jq .sha)" != "$README" ]; then gh pr close "$PR" --delete-branch; exit 0; fi
           gh pr merge "$PR" --squash --delete-branch --match-head-commit "$HEAD_SHA" --subject "$TITLE (#$PR)" --body ""
-          gh workflow run scan-catalog.yml
+          echo "MERGED=true" >> "$GITHUB_ENV"
+
+      - name: Scan the list with it now
+        if: env.MERGED != ''
+        run: gh workflow run scan-catalog.yml
