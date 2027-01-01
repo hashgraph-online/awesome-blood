@@ -200,6 +200,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-onnx](https://github.com/psyb0t/blood-onnx) - ONNX Runtime bindings for Blood that build ONNX models from graph, tensor and operator types and run them on CPU or CUDA from the library or a CLI.
 - [blood-osm](https://github.com/JustAGuy3103/blood-osm) - Finds things in OpenStreetMap .osm.pbf files by their tags and writes GeoJSON or CSV.
 - [blood-policy](https://github.com/mehdifanai/blood-policy) - Pre-alpha policy evaluator for agent tools with Cedar-inspired rules and a WebAssembly demo.
+- [blood-pptx](https://github.com/madebyaris/blood-pptx) - Library and CLI to create, read, edit, and preview PowerPoint files in native Blood.
 - [blood-pqc](https://github.com/psyb0t/blood-pqc) - ML-KEM key encapsulation and ML-DSA signatures for Blood through OpenSSL 3.5, covering all three NIST parameter sets, with interoperability tests and no independent audit.
 - [blood-print](https://github.com/JustAGuy3103/blood-print) - Prints on network printers through IPP, shows their state and follows jobs, without a driver.
 - [blood-proctail](https://github.com/magimetal/blood-proctail) - Runs a command and keeps a bounded tail of its output, with the exit status, discarded byte count, timeout and cancellation.
