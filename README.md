@@ -235,6 +235,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blxl](https://github.com/Kyza/blxl) - JPEG XL codec in Blood, with decoder, encoder, command-line tools and a WebAssembly converter.
 - [bson.blood](https://github.com/infinitytmbots/bson.blood) - Pure-Blood BSON encoder, decoder, and MongoDB Extended JSON library.
 - [bsoup](https://github.com/dallas-ng/bsoup) - Port of Python's Beautiful Soup that parses, searches, edits and prints HTML and XML.
+- [bzf](https://github.com/nasaomar165/bzf) - Command-line fuzzy finder porting the core of fzf to Blood, with slab storage, cancellable parallel ranking, and prebuilt Linux x86-64 binaries.
 - [Capillary](https://github.com/Mahdikalantari555/capillary) - Geospatial infrastructure library for raster and vector Earth-observation data, with its own GeoTIFF reader and writer, spectral indices with explicit validity, zonal statistics, and a Python wrapper, with no GDAL, PROJ, or GEOS dependency.
 - [capnp-blood](https://github.com/Hebilicious/capnp-blood) - Pure-Blood Cap'n Proto wire format, framing, and Level 1 RPC runtime.
 - [cicatrix](https://github.com/elcoosp/cicatrix) - Incremental computation engine for Blood: memoized queries with dependency scars, red-green validation, early cutoff, durable CIC1 caches and an explainable trace.
