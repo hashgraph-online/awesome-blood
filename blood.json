@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 367,
+  "total": 370,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 168
+      "count": 170
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 91
+      "count": 92
     },
     {
       "id": "examples",
@@ -862,6 +862,20 @@
       }
     },
     {
+      "name": "blood-dsa",
+      "slug": "blood-dsa",
+      "url": "https://github.com/SAQUIBSTUDY/blood-dsa",
+      "description": "Zero-dependency, property-tested data structures and algorithms library for pre-alpha Blood (`v0.0.30`).",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "SAQUIBSTUDY",
+        "repo": "blood-dsa"
+      }
+    },
+    {
       "name": "blood-edf",
       "slug": "blood-edf",
       "url": "https://github.com/mehdifanai/blood-edf",
@@ -1083,6 +1097,20 @@
       "github": {
         "owner": "simciudev",
         "repo": "blood-mail"
+      }
+    },
+    {
+      "name": "blood-map",
+      "slug": "blood-map",
+      "url": "https://github.com/chungjung-d/blood-map",
+      "description": "MapLibre-compatible map renderer written from scratch, with labels, 3D buildings, terrain and a globe, drawn on the CPU (pre-alpha).",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "chungjung-d",
+        "repo": "blood-map"
       }
     },
     {
@@ -3242,6 +3270,20 @@
       }
     },
     {
+      "name": "Blood-Read",
+      "slug": "blood-read",
+      "url": "https://github.com/iam-saiteja/Blood-Read",
+      "description": "Zero-dependency document-to-Markdown and JSON AST parser for PDF, DOCX, XLSX, PPTX, EPUB, HTML, CSV, and TSV with native CLI, zero-import WebAssembly, and MCP server targets.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "iam-saiteja",
+        "repo": "Blood-Read"
+      }
+    },
+    {
       "name": "blood-route",
       "slug": "blood-route",
       "url": "https://github.com/lestercrafton/blood-route",
@@ -3539,7 +3581,7 @@
       "name": "BloodyMary",
       "slug": "bloodymary",
       "url": "https://github.com/seed-blocks/BloodyMary",
-      "description": "Pre-release animation engine for AI agents written in Blood that turns a JSON scene with characters, type and sound into a video and reports faults in the movement.",
+      "description": "Pre-release character animation and rigging engine for AI agents written in Blood that turns a JSON scene with characters, type and sound into a video and reports faults in the movement.",
       "category": "cli-tools",
       "section": "Command-Line Tools",
       "origin": "community",
