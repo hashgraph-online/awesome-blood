@@ -407,6 +407,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 ## Examples & Demos
 
+- [AI_ANT](https://github.com/gitchrisqueen/ai-ant) - Ant colony simulation first written in Java in 2009, rewritten in Blood and compiled to WebAssembly to run in the browser.
 - [Bleedr](https://github.com/Dukko/bleedr) - Bleedr — Tinder-swipe RSS reader built in Blood Native for Miniflux, Karakeep, and an AI-agent reading taste MCP server.
 - [Blood By Example](https://bloodbyexample.com/) - Blood by Example is a hands-on tutorial for the Blood programming language, using annotated example programs.
 - [BLOOD Screeners](https://github.com/xsa-dev/blood-screeners-pages) - Browser demo using Blood compiled to WebAssembly to calculate cross-exchange bid/ask spreads and track signal thresholds.
