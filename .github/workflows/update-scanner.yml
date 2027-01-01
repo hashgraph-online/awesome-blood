@@ -120,11 +120,11 @@ jobs:
     if: needs.try.outputs.version != ''
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    environment: automation
     permissions:
       actions: write
-      contents: write
-      pull-requests: write
       statuses: read
+      id-token: write
     env:
       BRANCH: automation/blood-scanner-${{ needs.try.outputs.version }}
       GH_REPO: ${{ github.repository }}
@@ -137,8 +137,18 @@ jobs:
           name: scanner-release
           path: new
 
+      - name: Sign in as the release app
+        id: app
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.HOL_RELEASE_APP_CLIENT_ID }}
+          permission-contents: write
+          permission-pull-requests: write
+
       # A run that stopped halfway leaves its branch behind. Start it again from main.
       - name: Commit it to a branch
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
         run: |
           set -euo pipefail
           main=$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)
@@ -152,6 +162,7 @@ jobs:
 
       - name: Open the pull request
         env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           set -euo pipefail
@@ -159,17 +170,19 @@ jobs:
           url=$(gh pr create --base main --head "$BRANCH" --title "$TITLE" --body "$body")
           echo "PR=${url##*/}" >> "$GITHUB_ENV"
 
-      # A pull request opened with this token starts no workflow, so the required check is asked for.
-      - name: Merge it once the required check has passed
+      - name: Wait for the required check
         run: |
           set -euo pipefail
-          gh workflow run require-repo-star.yml -f "pr_number=$PR"
           for _ in $(seq 60); do
             state=$(gh api "repos/$GH_REPO/commits/$HEAD_SHA/status" --jq '[.statuses[] | select(.context == "Repository Star Requirement")][0].state')
             if [ "$state" = success ]; then break; fi
             sleep 10
           done
-          gh pr merge "$PR" --squash --delete-branch --match-head-commit "$HEAD_SHA" --subject "$TITLE (#$PR)" --body ""
+
+      - name: Merge it
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: gh pr merge "$PR" --squash --delete-branch --match-head-commit "$HEAD_SHA" --subject "$TITLE (#$PR)" --body ""
 
       - name: Scan the list and the open pull requests with it now
         run: |
