@@ -445,6 +445,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Claude Code sync and backup CLI written in Blood, with git sync, encrypted archives, profiles, and a TUI.
 - [Coldblood](https://github.com/0motionguy/coldblood) - Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.
 - [Cyclops](https://github.com/jimnguyendev/cyclops) - Headless browser for AI agents that runs and verifies action plans, with layout and painting in Blood and JavaScript execution in V8.
+- [dracua](https://github.com/georgesamuelson/dracua) - Background-first desktop and isolated browser control driver for AI agents written in Blood, with a 3-tool stdio MCP server, a local Unix-socket daemon, a pure C11 ABI, and a macOS menu-bar host.
 - [ferrorod](https://github.com/heywindy/ferrorod) - Spark Connect server that runs PySpark tests without a JVM, for macOS and Linux.
 - [Fibril](https://github.com/phren0logy/blood-fibril) - Local tag catalogue and search tool for organizing files, links and drafts across applications.
 - [garrote](https://github.com/hu553in/garrote) - Blood command-line tool that stops processes by name, port or process ID with configurable signal escalation.
