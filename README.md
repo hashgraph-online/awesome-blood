@@ -486,9 +486,12 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [BiopsyDB](https://github.com/alibakhtiari/biopsydb) - Native GPU SQLite and PostgreSQL desktop client written in Blood using ui, ui.app, and first-party sql packages, with keyset pagination, a 2D ER schema canvas, CSV/JSON/SQL export, and compiler-enforced Safe Mode.
 - [Bleedr](https://github.com/Dukko/bleedr) - Bleedr — Tinder-swipe RSS reader built in Blood Native for Miniflux, Karakeep, and an AI-agent reading taste MCP server.
 - [Blood By Example](https://bloodbyexample.com/) - Blood by Example is a hands-on tutorial for the Blood programming language, using annotated example programs.
+- [Blood Navigator](https://github.com/osblood/blood_navigator) - Native GPU desktop shell and app launcher written in Blood with BloodHeroUI, featuring file management, a Books reader, browser tabs, and local AI assistant support.
+- [Blood Office](https://github.com/osblood/blood_office) - Native word processor, spreadsheet, presentation, and PDF suite written in Blood.
 - [Blood Paint](https://github.com/RebSheb/blood-paint) - Retro and modern pixel paint app written in pure Blood and compiled to a zero-import WebAssembly binary with layers, brush styles, shapes, filters, and dual UI skins.
 - [BLOOD Screeners](https://github.com/xsa-dev/blood-screeners-pages) - Browser demo using Blood compiled to WebAssembly to calculate cross-exchange bid/ask spreads and track signal thresholds.
 - [Blood Tank](https://github.com/CyrisXD/blood-tank) - Tilt-controlled fluid simulation for homebrew-enabled PS5 consoles, with physics, software rendering and sound written in Blood and a small C layer for the console's screen, controller and speakers.
+- [Blood Voice](https://github.com/osblood/blood_voice) - Pure-Blood offline speech-to-text (hvoice, tinyasr + Silero VAD) and text-to-speech (htts) inference engine on CPU.
 - [blood-erp](https://github.com/JellyPork/blood-erp) - Experimental ERP on PostgreSQL with accounting, stock, sales, purchases and browser pages, which other repositories can extend with modules.
 - [blood-showcase](https://github.com/faisalhacks/blood-showcase) - Interactive browser showcase mirroring `blood-robotics`, `blood-iot`, and `blood-infer` algorithms alongside reproducible benchmark charts.
 - [blood_pact](https://github.com/KerbonautKole/blood-pact) - Beginner exercises in bit conversion and simple ciphers for pre-alpha Blood, unsuitable for protecting sensitive data.
@@ -517,6 +520,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Hematome](https://github.com/alibakhtiari/hematome) - Local-first native GPU Markdown knowledge base and wiki-link note editor written in Blood for macOS and Linux, with split GFM preview, backlinks, full-text and tag search, and 2D radial and force-directed graph views.
 - [Hemoglobird](https://github.com/NikanZeyaei/hemoglobird) - One-tap arcade game written in Blood for the web, Linux, Windows, Android and iOS, with one fixed-step simulation shared by every platform.
 - [hemoglyph](https://github.com/Abaans/hemoglyph) - Free, open source icon maker for humans and AI agents, written in Blood.
+- [Hero Blood OS](https://github.com/osblood/blood_release) - Self-contained local desktop workspace distribution bundling 19 Blood applications for Linux x86_64 and macOS Apple Silicon arm64.
 - [Hyssop](https://github.com/nathanhoulamy/hyssop) - PDF reader for macOS with Vim motions, highlights and notes, written in Blood with a small Objective-C layer.
 - [Keshi](https://github.com/cloudyonthemic/keshi) - Push-to-talk dictation app for macOS written in Blood with a small Swift layer, using Apple's on-device speech recognition and language model.
 - [KindleDrop](https://github.com/shekarsiri/kindledrop) - macOS app written in Blood with a C and Objective-C layer that browses, sends, converts, sorts and cleans up books on a Kindle Scribe connected by USB.
