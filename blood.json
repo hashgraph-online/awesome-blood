@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 385,
+  "total": 388,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 174
+      "count": 175
     },
     {
       "id": "editors",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 98
+      "count": 99
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 49
+      "count": 50
     },
     {
       "id": "benchmarks",
@@ -1377,6 +1377,20 @@
       "github": {
         "owner": "mehdifanai",
         "repo": "blood-science-kit"
+      }
+    },
+    {
+      "name": "blood-scoped-fs",
+      "slug": "blood-scoped-fs",
+      "url": "https://github.com/CoreyRo/blood-scoped-fs",
+      "description": "Blood library that lets a host grant a component a byte-limited read of one file or access to a selected storage slot.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "CoreyRo",
+        "repo": "blood-scoped-fs"
       }
     },
     {
@@ -3060,6 +3074,20 @@
       }
     },
     {
+      "name": "astringent",
+      "slug": "astringent",
+      "url": "https://github.com/JoanDuarte/astringent",
+      "description": "Shortens LLM prompts locally on Apple Silicon Macs by running Microsoft's LLMLingua-2 model on the CPU.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "JoanDuarte",
+        "repo": "astringent"
+      }
+    },
+    {
       "name": "bawk",
       "slug": "bawk",
       "url": "https://github.com/anomalyco/blood/blob/dev/apps/bawk2/README.md",
@@ -4649,6 +4677,20 @@
       "github": {
         "owner": "ilyasakin",
         "repo": "bloodquake"
+      }
+    },
+    {
+      "name": "bloodrhymes",
+      "slug": "bloodrhymes",
+      "url": "https://github.com/missionctrlbiz/bloodrhymes",
+      "description": "Lyric studio demonstrating Blood phonetic analysis in WebAssembly and a native Windows library, with optional external language models.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "missionctrlbiz",
+        "repo": "bloodrhymes"
       }
     },
     {
