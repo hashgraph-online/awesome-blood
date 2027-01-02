@@ -141,6 +141,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Bloodproof](https://github.com/LfJohnVo/bloodproof) - Four agent skills for Blood that cover HTTP and SQL services, effects, verification and upgrades, with example packages that CI checks on a pinned release.
 - [BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified one-line installers.
 - [Compiler Source](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Self-hosting Blood compiler implementation with a pipeline map covering parsing, checking, ownership, code generation, linking, diagnostics, linting, and LSP.
+- [curdle](https://github.com/RefuseOdd/curdle) - Release obfuscator for the Blood programming language (string hiding, control-flow flattening, bytecode VM).
 - [errpath](https://github.com/jagreehal/errpath-blood) - CLI that draws the error paths of Blood functions as statecharts, one chart per function, and traces an error through calls to where it starts.
 - [flakecraft](https://github.com/jnjolstad/flakecraft) - Nix flake and CLI that provide a pinned Blood compiler with Clang and wasm-ld through nix develop or nix run.
 - [Freshblood](https://github.com/Thorx373/freshblood) - GitHub Action that updates a Blood project to each new release with `blood rewrite`, runs its checks and tests, and opens a pull request reporting the result.
