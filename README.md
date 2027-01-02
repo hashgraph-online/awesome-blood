@@ -283,6 +283,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [holidays](https://github.com/dazaun/holidays-blood) - Pre-alpha library that calculates the public holidays and working days of 36 countries and their regions, compared line by line with the Python package it ports.
 - [html-sanitizer.blood](https://github.com/distortriver/html-sanitizer.blood) - Allowlist HTML sanitizer for untrusted input, tested against known XSS payloads and not independently audited.
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Formats and parses human-readable numbers, byte sizes, durations, and relative times in Blood.
+- [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web framework for Blood where one API definition gives the server, an OpenAPI document, MCP tools, a CLI and typed clients, with unaudited sign-in and cryptography and not for production use.
 - [jsonschema-blood](https://github.com/Hebilicious/jsonschema-blood) - JSON Schema Draft 2020-12 validator written in Blood with arbitrary-precision decimals, multi-document registries, format assertions, and ECMA-262 regular expressions.
 - [Kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework for Blood with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.
 - [lastra](https://github.com/tedin7/lastra) - Pure-Blood DICOM Part 10 reader, window/level RGBA8 renderer, and PHI anonymizer with a WebAssembly target, not for clinical diagnosis.
@@ -300,6 +301,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [mqtt.blood](https://github.com/infinitytmbots/mqtt.blood) - MQTT 5 and 3.1.1 client library for Blood language.
 - [netexpress](https://github.com/tedin7/netexpress) - Pure-Blood streaming NeTEx public-transport timetable reader and GTFS writer library and CLI with `caps: []` and zero FFI.
 - [nldate](https://github.com/JellyPork/blood-nldate) - Experimental library that finds dates, times and ranges in English and Spanish text.
+- [noble-blood](https://github.com/tunnckoCoreHQ/noble-blood) - Unaudited cryptography library for Blood with hashes, signatures, encryption, key derivation and post-quantum key exchange, in pure Blood or through AWS-LC, and not for production use.
 - [Notation Durable](https://github.com/notationlabs/durable) - Durable workflow execution backed by bsqlite.
 - [Octet](https://github.com/SilentBless/octet) - Generates a zero-copy reader and a writer that fills in lengths and checksums from one binary layout.
 - [opendrive_xml](https://github.com/Ftoy99/opendrive_xml) - Work with ASAM OpenDRIVE maps: read .xodr, follow its roads, and build lanes with links, road edges, signs, lights and parking places.
