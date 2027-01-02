@@ -393,6 +393,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bgzip](https://github.com/ChargingTrex/bgzip) - Pure-Blood zero-FFI RFC 1952 gzip and RFC 1951 DEFLATE/INFLATE library and drop-in CLI with GNU gzip interoperability.
 - [bigjson](https://github.com/blazee5/bigjson) - Terminal JSON viewer for files larger than memory, with a foldable tree, text search, and path copying, tested on macOS.
 - [biopsy](https://github.com/AhmetSIRIM/biopsy) - Inspector for Android APK files with the commands and output of Google's apkanalyzer.
+- [bitblood](https://github.com/rogersau/bitblood) - BitTorrent client and daemon written in pure Blood, with Transmission RPC and qBittorrent Web API compatibility and media streaming.
 - [bjq](https://github.com/anomalyco/blood/blob/dev/apps/bjq/README.md) - jq-compatible JSON processor with documented limits, differences from jq, and conformance and benchmark commands.
 - [bldstat](https://github.com/joeneldeasis/bldstat) - Early-stage system monitor for Linux and macOS written in Blood, with a live terminal screen and reports in the style of df, free, iostat, mpstat, pidstat, sar and vnstat.
 - [bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability.
