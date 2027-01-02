@@ -241,6 +241,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bloodmq](https://github.com/t-tiger/bloodmq) - Job queue for Blood on Redis or Valkey that shares queues with BullMQ v6, with a dashboard and an in-memory store for tests.
 - [Bloodory](https://github.com/Mahdikalantari555/Bloodory) - Local-first, Blood-native memory engine for AI agents with explicit scope authorization, immutable version history, provenance, and deterministic JSON export.
 - [BloodPlot](https://github.com/dataprofessor/bloodplot) - Charting library for Blood that exports SVG charts and interactive, self-contained HTML files.
+- [bloodstream](https://github.com/aashsach/bloodstream) - Real-time voice agents in Blood.
 - [BloodTorch](https://github.com/tribaxat/blood-torch) - Train small GPTs in Blood on CPU or CUDA, with no Python or PyTorch.
 - [BloodTorch (Mahdikalantari555)](https://github.com/Mahdikalantari555/BloodTorch) - Small CPU tensor runtime with arena-tape autograd, attention and minGRU fused ops, and a tiny single binary.
 - [bloody-agents](https://github.com/hlix-ai/bloody-agents) - Blood-native framework for durable agents, workflows, and graphs that runs the same code natively and on Cloudflare Workers, Vercel, Netlify, and Deno.
