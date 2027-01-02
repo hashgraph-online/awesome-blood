@@ -330,6 +330,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 ## Editor & IDE
 
 - [Editor Support](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - Official index of Blood syntax grammars and editor integrations for TextMate-compatible editors, Zed, Neovim, and Tree-sitter.
+- [Fleam Code Editor](https://github.com/anartz/Fleam-Code-Editor) - Development environment for Blood, written in Blood, to edit, check, test, run and debug projects on Linux, Windows and macOS.
 - [ij-blood](https://github.com/jonnyzzz/ij-blood) - Blood language support for IntelliJ IDEA, Android Studio and other IntelliJ-based IDEs, with highlighting, completion, rename and compiler errors.
 - [Lancet](https://github.com/blazee5/lancet) - Code editor for macOS on Apple Silicon written in Blood, with a piece-table buffer for very large files, multiple cursors, and support for VS Code themes and keybindings (first version).
 - [Serum IDE](https://github.com/CoreyRo/Serum) - Native code editor written in Blood for Windows and Linux with a project explorer, syntax highlighting, and a three-way merge editor.
