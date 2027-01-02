@@ -295,6 +295,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Plasma](https://github.com/hlix-ai/plasma) - FastAPI-inspired web framework written natively in Blood.
 - [procnet](https://github.com/ebastos/blood-procnet) - Process and TCP socket introspection for macOS (libproc) and Linux (/proc), in the spirit of gopsutil.
 - [progress_bar](https://github.com/satyakwok/progress_bar) - Experimental library for progress bars and spinners in the terminal.
+- [pulse](https://github.com/rbobillot/pulse) - Pre-1.0 actor library for Blood where each actor owns its state, handles one message at a time from its mailbox, and shares a few threads with thousands of others.
 - [redfacet](https://github.com/leomariga/redfacet) - 3D processing library for point clouds and triangle meshes, with registration, segmentation, surface reconstruction and an OpenGL viewer.
 - [Rubrica](https://github.com/caionunespn/rubrica) - Early component catalog for Blood Native apps, with stories written in Blood that open in the browser and in Expo Go, and an accessibility test of each one.
 - [Rubro](https://github.com/caionunespn/rubro) - Early alpha UI components for Blood Native and blood-web apps, copied into the app as source files by a command.
