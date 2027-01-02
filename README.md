@@ -476,6 +476,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [pdfblood](https://github.com/ohernandezdev/pdfblood) - Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms.
 - [Plasmin](https://github.com/ebastos/plasmin) - BitTorrent client with a CLI, background daemon, browser UI, Mainline DHT, and a qBittorrent-compatible Web API v2, written in Blood.
 - [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen.
+- [Sanguis](https://github.com/mrsage-AI/sanguis) - A browser written in Blood for AI agents, with a CLI and an MCP server.
 - [sift](https://github.com/JeraldPascual/sift) - Fuzzy finder for piped stdin and directory listings written in Blood, with ranked scoring, non-interactive filtering, and prebuilt Windows releases.
 - [sippiir](https://github.com/yedoma-labs/sippiir) - Pre-alpha disk usage tool that lists development caches and can move selected build artifacts to the trash.
 - [switcher](https://github.com/theoryzhenkov/repo.switcher) - Keyboard-driven floating switcher for Zellij sessions, windows, projects, and apps on macOS, built on Ghostty and AeroSpace.
