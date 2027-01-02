@@ -396,6 +396,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bpdf](https://github.com/sn41lz/bpdf) - Zero-dependency PDF-to-Markdown, plain-text, metadata, full-text search CLI and MCP server written in Blood.
 - [bport](https://github.com/gonzalogjuka/bport) - Shows which program is using a port on Windows and closes it after asking, with a ready-made executable and build steps.
 - [broute](https://github.com/vilmerfrost/broute) - A multi-provider model router written in Blood that picks a model, account and effort for a task and watches for spin loops.
+- [brsync](https://github.com/isturiz/brsync) - rsync written in Blood that speaks the rsync wire protocol with stock rsync.
 - [bshrink](https://github.com/gonzalogjuka/bshrink) - Makes a folder of JPEG photos take less space on Windows without changing the originals, with a ready-made executable and build steps.
 - [bspell](https://github.com/JeraldPascual/bspell) - Code-aware spell checker written in Blood with camelCase and snake_case identifier splitting, suggestion ranking, and custom dictionaries.
 - [bsqlc](https://github.com/immannino/bsqlc) - Deterministic SQL-to-Blood code generator and static query vet tool for PostgreSQL, MySQL, and SQLite schemas.
