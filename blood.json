@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 391,
+  "total": 393,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 175
+      "count": 176
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 100
+      "count": 101
     },
     {
       "id": "examples",
@@ -2808,6 +2808,20 @@
       }
     },
     {
+      "name": "Tokiobleeds",
+      "slug": "tokiobleeds",
+      "url": "https://github.com/yuriharrison/Tokiobleeds",
+      "description": "Blood library for nonblocking TCP connections, per-connection deadlines and bounded parallel jobs.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "yuriharrison",
+        "repo": "Tokiobleeds"
+      }
+    },
+    {
       "name": "trabecule",
       "slug": "trabecule",
       "url": "https://github.com/elcoosp/trabecule",
@@ -3435,6 +3449,20 @@
       "github": {
         "owner": "lestercrafton",
         "repo": "blood-sizer"
+      }
+    },
+    {
+      "name": "blood-spider",
+      "slug": "blood-spider",
+      "url": "https://github.com/mstuart/blood-spider",
+      "description": "Extract typed data, catch selector drift and resume web crawls with a Blood library and CLI.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mstuart",
+        "repo": "blood-spider"
       }
     },
     {
