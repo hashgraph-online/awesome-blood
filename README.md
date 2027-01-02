@@ -164,6 +164,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bkdl](https://github.com/nekaro-org/bkdl) - Zero-dependency KDL 2.0 parser, printer and format-preserving editor for Blood.
 - [BLADE](https://github.com/ryuzcorp/blade) - Experimental, unaudited Blood runtime for Durable Objects that runs JavaScript with Bless, intended only for trusted code on private systems.
 - [bladmin](https://github.com/adam-dziuk/bladmin) - Experimental library that generates admin panels with lists, search, filters and forms from Blood structs.
+- [Blood Animate](https://github.com/PlayzAe/blood-animate) - 490 animated UI components, 3D scenes, and WGSL shaders for Blood v0.0.28 with live WebAssembly/WebGPU previews and a zero-dependency npx CLI.
 - [Blood Engine](https://github.com/4cecoder/bloodengine) - Early-stage 3D game engine written in Blood for Apple silicon Macs, with rollback netcode, physics, cloth, crowds of animated people and a walkable seaside Rio town.
 - [Blood Native](https://github.com/erkamyaman/blood-native) - Early-alpha library for iOS and Android apps in Blood, drawn with native views through React Native's Fabric renderer and run with Expo.
 - [Blood Oath (auth library)](https://github.com/baronunread/blood-oath) - Pre-alpha authentication library for Blood with e-mail and password, passkeys, two-factor, GitHub sign-in, sessions, organizations and API keys on SQLite or PostgreSQL, built on Blood's unaudited cryptography and TLS.
