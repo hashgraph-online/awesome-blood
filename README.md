@@ -185,6 +185,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-contacts](https://github.com/JustAGuy3103/blood-contacts) - Reads vCard 2.1, 3.0 and 4.0 address books, joins duplicate contacts and writes vCard, CSV or JSON.
 - [blood-dev-engines](https://github.com/mehdifanai/blood-dev-engines) - Pre-alpha libraries for graph layout, dependency resolution and development tools.
 - [blood-diameter](https://github.com/hyavari/blood-diameter) - Diameter (RFC 6733) message decoder, encoder and builder for Blood with `caps: []`, lookup by AVP name, and a reproducible benchmark against the Node and Go libraries.
+- [blood-docx](https://github.com/aloki-alok/blood-docx) - Converts Word, Excel and PowerPoint files to Markdown and HTML, as packages for Python, Node.js and the browser and as a command-line program.
 - [blood-dotenv](https://github.com/sujitkr268/blood-dotenv) - Minimal .env file parser library and CLI for Blood 0.0.30.
 - [blood-dsa](https://github.com/SAQUIBSTUDY/blood-dsa) - Zero-dependency, property-tested data structures and algorithms library for pre-alpha Blood (`v0.0.30`).
 - [blood-edf](https://github.com/mehdifanai/blood-edf) - Pre-alpha parser for EDF and BDF biosignal files with spectral analysis for nonclinical use.
