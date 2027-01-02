@@ -524,6 +524,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [First Blood](https://github.com/hummusonrails/first-blood) - Interactive Arbitrum Sepolia feed-timing demo using the same Blood WebAssembly event matcher on both feeds, with replayable timings and a TypeScript benchmark.
 - [fondasi-blood-cf](https://github.com/maulanashalihin/fondasi-blood-cf) - Fullstack Blood app (auth, todos/notes, JSON API) compiled to WebAssembly and deployed on Cloudflare Workers with a Durable Object for DO SQLite storage.
 - [GPUVista](https://github.com/madewithblood/gpuvista-oss) - Self-hostable GPU cloud price and availability tracker written in Blood, with a web dashboard, read-only API, and PostgreSQL history.
+- [Heart in Blood](https://github.com/AKSAATHWIK/heart-in-blood) - Interactive beating heart of 7,000 cells, compiled to WebAssembly and drawn to a canvas in the browser.
 - [Hematome](https://github.com/alibakhtiari/hematome) - Local-first native GPU Markdown knowledge base and wiki-link note editor written in Blood for macOS and Linux, with split GFM preview, backlinks, full-text and tag search, and 2D radial and force-directed graph views.
 - [Hemoglobird](https://github.com/NikanZeyaei/hemoglobird) - One-tap arcade game written in Blood for the web, Linux, Windows, Android and iOS, with one fixed-step simulation shared by every platform.
 - [hemoglyph](https://github.com/Abaans/hemoglyph) - Free, open source icon maker for humans and AI agents, written in Blood.
