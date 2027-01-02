@@ -313,7 +313,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [phonema-mic](https://github.com/tedin7/phonema-mic) - Pure-Blood glue package connecting the `mic` microphone package and `phonema` Whisper speech-to-text engine.
 - [pinch](https://github.com/tedin7/pinch) - Pure-Blood certified rational interval arithmetic, polynomial, and claim-verification library built on Blood's `rational` package.
 - [Plasma](https://github.com/hlix-ai/plasma) - FastAPI-inspired web framework written natively in Blood.
-- [Plasmaflow](https://github.com/ctrlaltship/plasmaflow) - Build durable workflows that wait for approval and resume from SQLite or PostgreSQL after a worker restarts.
+- [Plasmaflow](https://github.com/ctrlaltship/plasmaflow) - Blood SDK and runtime for durable workflows with typed steps, approval waits and replay from SQLite or PostgreSQL.
 - [procnet](https://github.com/ebastos/blood-procnet) - Process and TCP socket introspection for macOS (libproc) and Linux (/proc), in the spirit of gopsutil.
 - [progress_bar](https://github.com/satyakwok/progress_bar) - Experimental library for progress bars and spinners in the terminal.
 - [redfacet](https://github.com/leomariga/redfacet) - 3D processing library for point clouds and triangle meshes, with registration, segmentation, surface reconstruction and an OpenGL viewer.
