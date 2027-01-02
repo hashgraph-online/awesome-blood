@@ -247,6 +247,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Circulation](https://github.com/phren0logy/blood-circulation) - Local-first replication library for synchronizing append-only lists between peers without a central server.
 - [clot](https://github.com/elcoosp/clot) - Native Blood ORM with typed queries, relations, versioned migrations, and a CLI on top of spatter and sql.
 - [coag](https://github.com/elcoosp/coag) - Campaign engine for Blood's property-testing and fuzzing stack with a persistent minimised corpus, parallel coverage-guided campaigns, and replayable `bt1_` witnesses.
+- [consul-blood](https://github.com/anartz/consul-blood) - Pre-alpha Consul client with a key-value store, locks, service registration, health and blocking reads; its HTTPS relies on Blood's unaudited TLS.
 - [Czernina](https://github.com/immannino/czernina) - DuckDB adapter for the Blood `sql` package, using a C shim over `libduckdb`.
 - [dag.blood](https://github.com/calionauta/dag.blood) - Durable DAG and cyclic-graph workflow engine and agent governance runtime for Blood, backed by SQLite with an embedded Datastar v1 dashboard.
 - [datastar.blood](https://github.com/calionauta/datastar.blood) - Zero-dependency Datastar v1 SDK for Blood with an embedded v1.0.5 client bundle, typed attribute builders, and a built-in linter.
@@ -255,6 +256,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [discord.blood](https://github.com/infinitytmbots/discord.blood) - Modular Discord API v10 bot library for Blood with typed events, slash commands, sharding, Opus/DAVE voice, Redis scaling, and offline testing for Blood language.
 - [discord_rpc](https://github.com/mrunup/discord_rpc) - Discord RPC (Discord Rich Presence) client written in Blood.
 - [ebook](https://github.com/rezhajulio/blood-ebook) - EPUB and CBZ parsing, search and CFI library for Blood.
+- [escpos-blood](https://github.com/anartz/escpos-blood) - Pre-alpha library that builds ESC/POS receipts with text, images, barcodes and QR codes; not yet tested on a physical printer.
 - [evm](https://github.com/AlifRetro19/blood-evm) - Read-only EVM JSON-RPC client for block number, native balance, and ERC-20 balanceOf over HTTP with exact U256 decimal output and no signing or keys.
 - [ferrocal-blood](https://github.com/AzrielTheHellrazor/ferrocal-blood) - Zero-dependency CALPHAD computational thermodynamics, Scheil solidification, ESPEI Bayesian calibration, and KWN precipitation/diffusion suite in pure Blood (0.0.26).
 - [Fibrin](https://github.com/Desarius-Games/Fibrin) - Blood library for UDP transport in real-time multiplayer games, with per-message delivery modes, eight independent flows per peer and a C ABI.
