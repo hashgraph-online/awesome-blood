@@ -171,6 +171,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-a2a](https://github.com/mehdifanai/blood-a2a) - Pre-alpha Agent2Agent SDK with agent card validation and task state tracking.
 - [blood-acp](https://github.com/mehdifanai/blood-acp) - Pre-alpha Agent Client Protocol SDK for Blood with session replay, NDJSON framing and a WebAssembly build.
 - [blood-agent-suite](https://github.com/mehdifanai/blood-agent-suite) - Pre-alpha libraries for agent protocols, state machines and message routing.
+- [blood-auth](https://github.com/zerolith-inc/blood-auth) - Pre-alpha Blood-native authentication and authorization framework with declarative schema migrations, effect-based capabilities, and a generated TypeScript SDK.
 - [blood-bag](https://github.com/jramirez-codes/blood-bag) - Embeds a folder of files in a Blood program as generated source, with compression, HTTP serving and a CI check that the code is current (pre-alpha, built with Blood `0.0.28`).
 - [blood-bank](https://github.com/JustAGuy3103/blood-bank) - Reads CAMT, MT940 and MT942 bank statements into one model and writes CSV.
 - [blood-biosignals](https://github.com/mehdifanai/blood-biosignals) - Pre-alpha libraries for processing synthetic and public biosignals for research, outside clinical use.
