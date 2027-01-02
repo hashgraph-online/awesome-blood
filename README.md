@@ -510,6 +510,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [fondasi-blood-cf](https://github.com/maulanashalihin/fondasi-blood-cf) - Fullstack Blood app (auth, todos/notes, JSON API) compiled to WebAssembly and deployed on Cloudflare Workers with a Durable Object for DO SQLite storage.
 - [GPUVista](https://github.com/madewithblood/gpuvista-oss) - Self-hostable GPU cloud price and availability tracker written in Blood, with a web dashboard, read-only API, and PostgreSQL history.
 - [Hematome](https://github.com/alibakhtiari/hematome) - Local-first native GPU Markdown knowledge base and wiki-link note editor written in Blood for macOS and Linux, with split GFM preview, backlinks, full-text and tag search, and 2D radial and force-directed graph views.
+- [Hemo](https://github.com/dazacode/hemo) - Browser-based animation, music, and video editor written in Blood.
 - [Hemoglobird](https://github.com/NikanZeyaei/hemoglobird) - One-tap arcade game written in Blood for the web, Linux, Windows, Android and iOS, with one fixed-step simulation shared by every platform.
 - [hemoglyph](https://github.com/Abaans/hemoglyph) - Free, open source icon maker for humans and AI agents, written in Blood.
 - [Hyssop](https://github.com/nathanhoulamy/hyssop) - PDF reader for macOS with Vim motions, highlights and notes, written in Blood with a small Objective-C layer.
