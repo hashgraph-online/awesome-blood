@@ -486,6 +486,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [BiopsyDB](https://github.com/alibakhtiari/biopsydb) - Native GPU SQLite and PostgreSQL desktop client written in Blood using ui, ui.app, and first-party sql packages, with keyset pagination, a 2D ER schema canvas, CSV/JSON/SQL export, and compiler-enforced Safe Mode.
 - [Bleedr](https://github.com/Dukko/bleedr) - Bleedr — Tinder-swipe RSS reader built in Blood Native for Miniflux, Karakeep, and an AI-agent reading taste MCP server.
 - [Blood By Example](https://bloodbyexample.com/) - Blood by Example is a hands-on tutorial for the Blood programming language, using annotated example programs.
+- [Blood Client](https://github.com/blood-client/blood-client) - Pre-alpha Solana client with a node, engine and database written in Blood that serves block data over RPC.
 - [Blood Paint](https://github.com/RebSheb/blood-paint) - Retro and modern pixel paint app written in pure Blood and compiled to a zero-import WebAssembly binary with layers, brush styles, shapes, filters, and dual UI skins.
 - [BLOOD Screeners](https://github.com/xsa-dev/blood-screeners-pages) - Browser demo using Blood compiled to WebAssembly to calculate cross-exchange bid/ask spreads and track signal thresholds.
 - [Blood Tank](https://github.com/CyrisXD/blood-tank) - Tilt-controlled fluid simulation for homebrew-enabled PS5 consoles, with physics, software rendering and sound written in Blood and a small C layer for the console's screen, controller and speakers.
