@@ -128,6 +128,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 ## Compiler & Toolchain
 
+- [apheresis](https://github.com/dass-blood/apheresis) - WIT bindings and WASI 0.2 Component Model toolchain compiling Blood 0.0.25 packages to WebAssembly components and typed TypeScript.
 - [Blood Anything](https://github.com/lw-xiong/blood-anything) - CLI that moves code from any language into Blood and verifies each port against the original with replay tests and a gate.
 - [Blood Coding-Agent Skill](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - Official agent instructions and checked examples for writing, testing, and shipping Blood code.
 - [Blood Repro](https://blood-repro.fly.dev/) - Hosted multi-version Blood compiler workbench and CLI that runs code across releases (`v0.0.21` to `v0.0.29`), cross-checks `api-diff.txt`, delta-shrinks failures, and generates GitHub issue permalinks.
