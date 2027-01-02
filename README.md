@@ -253,6 +253,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [datastar.blood](https://github.com/calionauta/datastar.blood) - Zero-dependency Datastar v1 SDK for Blood with an embedded v1.0.5 client bundle, typed attribute builders, and a built-in linter.
 - [dateutil](https://github.com/dazaun/dateutil-blood) - Pre-alpha library that reads written dates in many forms, reads ISO 8601, and does calendar arithmetic, compared with the Python package it ports.
 - [DexPaprika SDK](https://github.com/coinpaprika/dexpaprika-sdk-blood) - Pre-alpha client for the DexPaprika API with typed DEX pools, tokens, candles, indicators and live prices across 30+ chains.
+- [discord-i18n](https://github.com/sv1ffff/discord-i18n) - Discord slash command localization for Blood that also answers each person in their own language, including Arabic, which Discord has no locale for.
 - [discord.blood](https://github.com/infinitytmbots/discord.blood) - Modular Discord API v10 bot library for Blood with typed events, slash commands, sharding, Opus/DAVE voice, Redis scaling, and offline testing for Blood language.
 - [discord_rpc](https://github.com/mrunup/discord_rpc) - Discord RPC (Discord Rich Presence) client written in Blood.
 - [ebook](https://github.com/rezhajulio/blood-ebook) - EPUB and CBZ parsing, search and CFI library for Blood.
