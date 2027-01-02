@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 391,
+  "total": 414,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 175
+      "count": 197
     },
     {
       "id": "editors",
@@ -33,7 +33,7 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 100
+      "count": 101
     },
     {
       "id": "examples",
@@ -498,6 +498,20 @@
       }
     },
     {
+      "name": "accento",
+      "slug": "accento",
+      "url": "https://github.com/tedin7/accento",
+      "description": "Pure-Blood Unicode canonical decomposition (NFD) and accent-insensitive text-folding library with zero dependencies.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "accento"
+      }
+    },
+    {
       "name": "Affinity",
       "slug": "affinity",
       "url": "https://github.com/phren0logy/blood-affinity",
@@ -579,6 +593,20 @@
       "github": {
         "owner": "pichxyaponn",
         "repo": "aortix"
+      }
+    },
+    {
+      "name": "argine",
+      "slug": "argine",
+      "url": "https://github.com/tedin7/argine",
+      "description": "Pre-alpha pure-Blood ALTCHA-compatible SHA-256 proof-of-work challenge generator, solver, and verifier with a WebAssembly target.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "argine"
       }
     },
     {
@@ -1772,6 +1800,34 @@
       }
     },
     {
+      "name": "bussola",
+      "slug": "bussola",
+      "url": "https://github.com/tedin7/bussola",
+      "description": "Pure-Blood RFC 1035 DNS wire codec, RFC 8484 DoH query builder, and SPF, DMARC, and DKIM diagnostic library with a WebAssembly target.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "bussola"
+      }
+    },
+    {
+      "name": "calco",
+      "slug": "calco",
+      "url": "https://github.com/tedin7/calco",
+      "description": "Pure-Blood technical and legacy format toolkit for DXF, STL, Wavefront OBJ, dBASE DBF, and RTF with a separate WebAssembly wrapper.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "calco"
+      }
+    },
+    {
       "name": "Capillary",
       "slug": "capillary",
       "url": "https://github.com/Mahdikalantari555/capillary",
@@ -1797,6 +1853,48 @@
       "github": {
         "owner": "Hebilicious",
         "repo": "capnp-blood"
+      }
+    },
+    {
+      "name": "capsula",
+      "slug": "capsula",
+      "url": "https://github.com/tedin7/capsula",
+      "description": "Pre-alpha Linux mount-namespace, capability-drop, and clean `execve` enclosure bindings for Blood using a C shim and an injectable fake backend for offline tests.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "capsula"
+      }
+    },
+    {
+      "name": "carapace",
+      "slug": "carapace",
+      "url": "https://github.com/tedin7/carapace",
+      "description": "Pure-Blood Android APK, Binary XML (AXML), and DEX header static inspector with `caps: []` and zero FFI.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "carapace"
+      }
+    },
+    {
+      "name": "ceralacca",
+      "slug": "ceralacca",
+      "url": "https://github.com/tedin7/ceralacca",
+      "description": "Pure-Blood ASN.1 DER/BER parser, Base64/PEM codec, CMS/PKCS#7 (`.p7m`) unwrapper, and X.509 v3 inspector for structural parsing only, without signature verification or revocation checks.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "ceralacca"
       }
     },
     {
@@ -1853,6 +1951,20 @@
       "github": {
         "owner": "elcoosp",
         "repo": "coag"
+      }
+    },
+    {
+      "name": "corrente",
+      "slug": "corrente",
+      "url": "https://github.com/tedin7/corrente",
+      "description": "Pure-Blood Miniflux v1 REST API client built on Blood's `http.Client` service seam.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "corrente"
       }
     },
     {
@@ -2220,6 +2332,20 @@
       }
     },
     {
+      "name": "lastra",
+      "slug": "lastra",
+      "url": "https://github.com/tedin7/lastra",
+      "description": "Pure-Blood DICOM Part 10 reader, window/level RGBA8 renderer, and PHI anonymizer with a WebAssembly target, not for clinical diagnosis.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "lastra"
+      }
+    },
+    {
       "name": "libphonenumber.blood",
       "slug": "libphonenumber-blood",
       "url": "https://github.com/distortriver/libphonenumber.blood",
@@ -2231,6 +2357,20 @@
       "github": {
         "owner": "distortriver",
         "repo": "libphonenumber.blood"
+      }
+    },
+    {
+      "name": "libretto",
+      "slug": "libretto",
+      "url": "https://github.com/tedin7/libretto",
+      "description": "Pure-Blood EPUB 2.0 and 3.0 builder, inspector, and Markdown-to-EPUB converter.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "libretto"
       }
     },
     {
@@ -2332,6 +2472,34 @@
       }
     },
     {
+      "name": "monocle",
+      "slug": "monocle",
+      "url": "https://github.com/tedin7/monocle",
+      "description": "Pure-Blood client library for Left to Solve, LTS Wiki, and the Medicine Rare-Diseases knowledge graph with `caps: []`.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "monocle"
+      }
+    },
+    {
+      "name": "monolito",
+      "slug": "monolito",
+      "url": "https://github.com/tedin7/monolito",
+      "description": "Pure-Blood MongoDB client and BSON 1.1 library with SCRAM authentication and no TLS, built on Blood's unaudited cryptography for private networks only.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "monolito"
+      }
+    },
+    {
       "name": "mqtt.blood",
       "slug": "mqtt-blood",
       "url": "https://github.com/infinitytmbots/mqtt.blood",
@@ -2343,6 +2511,20 @@
       "github": {
         "owner": "infinitytmbots",
         "repo": "mqtt.blood"
+      }
+    },
+    {
+      "name": "netexpress",
+      "slug": "netexpress",
+      "url": "https://github.com/tedin7/netexpress",
+      "description": "Pure-Blood streaming NeTEx public-transport timetable reader and GTFS writer library and CLI with `caps: []` and zero FFI.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "netexpress"
       }
     },
     {
@@ -2430,6 +2612,20 @@
       }
     },
     {
+      "name": "parity",
+      "slug": "parity",
+      "url": "https://github.com/tedin7/parity",
+      "description": "Pure-Blood component-by-component UI visual and design-token parity audit library.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "parity"
+      }
+    },
+    {
       "name": "partial_json",
       "slug": "partial-json",
       "url": "https://github.com/satyakwok/partial_json",
@@ -2441,6 +2637,20 @@
       "github": {
         "owner": "satyakwok",
         "repo": "partial_json"
+      }
+    },
+    {
+      "name": "passaporto",
+      "slug": "passaporto",
+      "url": "https://github.com/tedin7/passaporto",
+      "description": "Pre-alpha pure-Blood Google OAuth 2.0 Authorization Code and PKCE (S256) library with signed session cookies and JSON parsing, built on unaudited cryptography.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "passaporto"
       }
     },
     {
@@ -2458,6 +2668,34 @@
       }
     },
     {
+      "name": "pellicola",
+      "slug": "pellicola",
+      "url": "https://github.com/tedin7/pellicola",
+      "description": "Pure-Blood EXIF, IPTC, and XMP metadata reader and lossless stripper for JPEG, PNG, and WebP with a WebAssembly target.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "pellicola"
+      }
+    },
+    {
+      "name": "pgcblock",
+      "slug": "pgcblock",
+      "url": "https://github.com/tedin7/pgcblock",
+      "description": "Pure-Blood columnar micro-block codec (BCBLK2) for PostgreSQL `STORAGE EXTERNAL` slicing and 128-bit additive BLAKE3 multiset hashing.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "pgcblock"
+      }
+    },
+    {
       "name": "Phonehome",
       "slug": "phonehome",
       "url": "https://github.com/ebastos/phonehome",
@@ -2469,6 +2707,48 @@
       "github": {
         "owner": "ebastos",
         "repo": "phonehome"
+      }
+    },
+    {
+      "name": "phonema",
+      "slug": "phonema",
+      "url": "https://github.com/tedin7/phonema",
+      "description": "Pure-Blood Whisper GGML speech-to-text inference engine and mixed-precision Q4_0 model compressor with zero FFI and zero host I/O.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "phonema"
+      }
+    },
+    {
+      "name": "phonema-mic",
+      "slug": "phonema-mic",
+      "url": "https://github.com/tedin7/phonema-mic",
+      "description": "Pure-Blood glue package connecting the `mic` microphone package and `phonema` Whisper speech-to-text engine.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "phonema-mic"
+      }
+    },
+    {
+      "name": "pinch",
+      "slug": "pinch",
+      "url": "https://github.com/tedin7/pinch",
+      "description": "Pure-Blood certified rational interval arithmetic, polynomial, and claim-verification library built on Blood's `rational` package.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "pinch"
       }
     },
     {
@@ -2525,6 +2805,20 @@
       "github": {
         "owner": "leomariga",
         "repo": "redfacet"
+      }
+    },
+    {
+      "name": "rego.blood",
+      "slug": "rego-blood",
+      "url": "https://github.com/moonrockz/rego.blood",
+      "description": "Native Blood library, CLI, and OPA Wasm ABI 1.3 compiler for evaluating a subset of OPA Rego v1 policies with no package dependencies or host capabilities.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "moonrockz",
+        "repo": "rego.blood"
       }
     },
     {
@@ -2805,6 +3099,20 @@
       "github": {
         "owner": "immannino",
         "repo": "tofu"
+      }
+    },
+    {
+      "name": "Tokiobleeds",
+      "slug": "tokiobleeds",
+      "url": "https://github.com/yuriharrison/Tokiobleeds",
+      "description": "Blood library for nonblocking TCP connections, per-connection deadlines and bounded parallel jobs.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "yuriharrison",
+        "repo": "Tokiobleeds"
       }
     },
     {
@@ -3435,6 +3743,20 @@
       "github": {
         "owner": "lestercrafton",
         "repo": "blood-sizer"
+      }
+    },
+    {
+      "name": "blood-spider",
+      "slug": "blood-spider",
+      "url": "https://github.com/mstuart/blood-spider",
+      "description": "Extract typed data, catch selector drift and resume web crawls with a Blood library and CLI.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mstuart",
+        "repo": "blood-spider"
       }
     },
     {
