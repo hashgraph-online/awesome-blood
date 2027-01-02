@@ -165,6 +165,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Avidity](https://github.com/phren0logy/blood-avidity) - Passage ranking library with lexical search and MaxSim reranking over supplied token embeddings.
 - [bacnet.blood](https://github.com/Wobi848/bacnet.blood) - Pre-alpha BACnet/IP client library written in pure Blood that finds building automation devices, reads and writes values, and reads alarms, trend logs and schedules, tested against simulators only.
 - [batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, ported from Ratatui.
+- [Bigatoken](https://github.com/bhavnicksm/bigatoken) - Byte-level BPE tokenizer written in pure Blood, a rewrite of GigaToken.
 - [bkdl](https://github.com/nekaro-org/bkdl) - Zero-dependency KDL 2.0 parser, printer and format-preserving editor for Blood.
 - [BLADE](https://github.com/ryuzcorp/blade) - Experimental, unaudited Blood runtime for Durable Objects that runs JavaScript with Bless, intended only for trusted code on private systems.
 - [bladmin](https://github.com/adam-dziuk/bladmin) - Experimental library that generates admin panels with lists, search, filters and forms from Blood structs.
