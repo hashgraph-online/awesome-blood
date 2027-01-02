@@ -529,8 +529,10 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Starter Examples](https://github.com/anomalyco/blood/tree/dev/skills/blood/examples) - Checked small programs covering output, CLI parsing, I/O, maps, sorting, typed failures, derives, structs, and generics.
 - [SutureGit](https://github.com/alibakhtiari/suturegit) - Native GPU Git desktop client written in Blood using git, ui, and ui.app, with line and hunk staging, side-by-side diffs, a 2D commit graph, interactive rebase, and a 3-way conflict resolver.
 - [tinyflow](https://github.com/JeraldPascual/tinyflow) - Offline push-to-talk dictation app for Windows 11 written in Blood with TinyASR C FFI, a layered Win32 floating waveform HUD, live tray model switching, and custom vocabulary biasing.
+- [Trauma](https://github.com/davidsmorais/trauma) - Meeting recorder for Linux and Windows 11 written in Blood that transcribes, labels speakers and writes summaries on your computer, saved as Markdown.
 - [Vein](https://github.com/goamaan/Vein) - Native macOS file manager written in Blood with split panes, visual disk usage maps and undo history that survives a restart.
 - [Vein for Windows](https://github.com/TryWorld2026/vein) - Windows disk-space visualizer and cleanup tool written in Blood, ported from Leech.
+- [VeinExplorer](https://github.com/davidsmorais/vein) - File explorer for Windows and Linux written in Blood, with tabs and a blood theme, called Omavein on Linux.
 - [Vesper](https://github.com/sefiratech/Vesper) - Browser-based ceremonial ritual sandbox with a sequence engine written in Blood and compiled to WebAssembly.
 - [Zipper B](https://github.com/maulanashalihin/zipperb) - Preview-first macOS archive utility written in Blood, with native ZIP/TAR/GZ support, bsdtar fallback for RAR/7Z, and a headless CLI companion.
 
