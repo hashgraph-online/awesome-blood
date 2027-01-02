@@ -294,6 +294,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [magi-tokenizer](https://github.com/magimetal/magi-tokenizer) - Offline BPE tokenizer for Blood and Rust with bundled vocabularies for six OpenAI encodings, including o200k_base and cl100k_base.
 - [Markula](https://github.com/magimetal/markula) - Extracts Markdown and article metadata from HTML, as a Blood library, command-line tool and MCP server (alpha).
 - [Matron](https://github.com/devgyurak/matron) - Pre-alpha admin package for Blood apps that turns structs deriving `sql.Table` into server-rendered screens to list, search, create, edit and delete rows in SQLite or PostgreSQL, with app-supplied identity and permissions.
+- [Menstrual Blood Engine](https://github.com/ThreeNativeHQ/menstrual-blood) - Early port of the Unity 6000.7 API to Blood, running WebGPU in the browser and native on Linux.
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - Pure-Blood MongoDB client with pooling, replica set failover & transactions for Blood language.
 - [monocle](https://github.com/tedin7/monocle) - Pure-Blood client library for Left to Solve, LTS Wiki, and the Medicine Rare-Diseases knowledge graph with `caps: []`.
 - [monolito](https://github.com/tedin7/monolito) - Pure-Blood MongoDB client and BSON 1.1 library with SCRAM authentication and no TLS, built on Blood's unaudited cryptography for private networks only.
