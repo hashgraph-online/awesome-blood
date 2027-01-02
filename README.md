@@ -167,6 +167,8 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Blood Engine](https://github.com/4cecoder/bloodengine) - Early-stage 3D game engine written in Blood for Apple silicon Macs, with rollback netcode, physics, cloth, crowds of animated people and a walkable seaside Rio town.
 - [Blood Native](https://github.com/erkamyaman/blood-native) - Early-alpha library for iOS and Android apps in Blood, drawn with native views through React Native's Fabric renderer and run with Expo.
 - [Blood Oath (auth library)](https://github.com/baronunread/blood-oath) - Pre-alpha authentication library for Blood with e-mail and password, passkeys, two-factor, GitHub sign-in, sessions, organizations and API keys on SQLite or PostgreSQL, built on Blood's unaudited cryptography and TLS.
+- [Blood Stellar core](https://github.com/bloodstellar/core) - Experimental, unaudited packages that read, check and apply Stellar ledgers, with a server for the history part of Stellar's RPC.
+- [Blood Stellar sdk](https://github.com/bloodstellar/sdk) - Experimental, unaudited library and tools to write, test and deploy Stellar smart contracts in Blood on test networks.
 - [Blood TA](https://github.com/xsa-dev/blood-ta) - Technical analysis library written in Blood that computes selected indicators such as EMA, RSI, and ATR from streaming or historical market data.
 - [blood-a2a](https://github.com/mehdifanai/blood-a2a) - Pre-alpha Agent2Agent SDK with agent card validation and task state tracking.
 - [blood-acp](https://github.com/mehdifanai/blood-acp) - Pre-alpha Agent Client Protocol SDK for Blood with session replay, NDJSON framing and a WebAssembly build.
