@@ -184,6 +184,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-edf](https://github.com/mehdifanai/blood-edf) - Pre-alpha parser for EDF and BDF biosignal files with spectral analysis for nonclinical use.
 - [blood-edict](https://github.com/ahmethacibalgil/blood-edict) - Pre-alpha authorization library for Blood with default-deny role and attribute rules, HTTP and MCP adapters, and policy checks built on `pkg/verify`.
 - [blood-einvoice](https://github.com/JustAGuy3103/blood-einvoice) - Reads UBL and CII electronic invoices and checks 46 rules of EN 16931 and XRechnung.
+- [blood-fec](https://github.com/Zingzy/blood-fec) - Zero-capability (`caps: []`) GF(2^8) Cauchy MDS erasure coding and adaptive Gilbert-Elliott FEC library for Blood, targeting native and zero-import WebAssembly.
 - [blood-fhir](https://github.com/mehdifanai/blood-fhir) - Experimental FHIR R4 validation and de-identification tools for synthetic fixtures only.
 - [blood-gamepad](https://github.com/JustAGuy3103/blood-gamepad) - Reads buttons, sticks and triggers of game controllers on Linux and controls vibration, without C code.
 - [blood-gpio](https://github.com/JustAGuy3103/blood-gpio) - Switches, reads and watches GPIO lines on Raspberry Pi and other Linux boards through the kernel's current interface, without C code.
@@ -224,6 +225,8 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-vad](https://github.com/y0u-0/blood-vad) - Voice activity detection for browsers and servers: Silero VAD in Blood, as WebAssembly or a native library.
 - [blood-wayland](https://github.com/Levi1Queda/blood-wayland) - Wayland library and XML protocol scanner written in Blood, for native Linux windows and Wayland servers.
 - [blood-web-md](https://github.com/raquezha/blood-web-md) - Experimental Markdown-to-HTML library for Blood-web, adding footnotes and native multi-language code highlighting.
+- [blood-webtransport](https://github.com/Zingzy/blood-webtransport) - Experimental HTTP/3 WebTransport server package for Blood (`v0.0.28`) built on unaudited TLS 1.3, QUIC v1, HTTP/3, STUN/ICE, and batched UDP (`sendmmsg`/`sendmsg_x`).
+- [blood-ws-server](https://github.com/Zingzy/blood-ws-server) - Pure-Blood HTTP/1.1 and RFC 6455 WebSocket server package with constant-time token authentication and Origin checks.
 - [blood_faker](https://github.com/Punit-Choudhary/blood_faker) - Synthetic test data library for Blood with seeded, repeatable generators for people, addresses, companies, internet names, text, and money that also work in property tests.
 - [blood_iconify](https://github.com/vinny/blood-iconify) - Pure Blood port of Iconify: IconifyJSON parsing, alias resolution, transforms, SVG rendering, and offline caching.
 - [Bloodbank](https://github.com/danielgtmn/bloodbank) - Experimental distributed document database written in Blood, modelled after Azure Cosmos DB, with Raft replication and an automatic index on every field.
@@ -427,6 +430,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [pagola](https://github.com/maulanashalihin/pagola-pdf) - Native Blood CLI that renders HTML templates filled with JSON data into print-ready PDFs through blood-browser, with 14 templates and design playbooks.
 - [pdfblood](https://github.com/ohernandezdev/pdfblood) - Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms.
 - [Plasmin](https://github.com/ebastos/plasmin) - BitTorrent client with a CLI, background daemon, browser UI, Mainline DHT, and a qBittorrent-compatible Web API v2, written in Blood.
+- [rhage](https://github.com/Zingzy/rhage) - Single-binary 4:4:4 remote desktop server and zero-dependency WebCodecs browser SDK written in Blood (`v0.0.28`), with experimental HTTP/3 WebTransport, Cauchy FEC, and native macOS and Linux capture shims.
 - [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen.
 - [sift](https://github.com/JeraldPascual/sift) - Fuzzy finder for piped stdin and directory listings written in Blood, with ranked scoring, non-interactive filtering, and prebuilt Windows releases.
 - [sippiir](https://github.com/yedoma-labs/sippiir) - Pre-alpha disk usage tool that lists development caches and can move selected build artifacts to the trash.
