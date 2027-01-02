@@ -235,6 +235,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood_iconify](https://github.com/vinny/blood-iconify) - Pure Blood port of Iconify: IconifyJSON parsing, alias resolution, transforms, SVG rendering, and offline caching.
 - [Bloodbank](https://github.com/danielgtmn/bloodbank) - Experimental distributed document database written in Blood, modelled after Azure Cosmos DB, with Raft replication and an automatic index on every field.
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - A Discord library for Blood.
+- [blooddb](https://github.com/krishpranav/blooddb) - Early-stage vector database written in Blood that speaks Qdrant's REST API and works with Qdrant's official Python client, so far run only on Macs with Apple silicon.
 - [BloodFrame](https://github.com/dataprofessor/bloodframe) - Dataframe library for reading CSV files, joining tables and summarizing groups in Blood.
 - [BloodLearn](https://github.com/dataprofessor/bloodlearn) - Machine learning library for training and evaluating regression and classification models in Blood.
 - [Bloodline](https://github.com/anything-that-has-blood/bloodline) - Pre-alpha web framework for Blood where layers wrap request handlers, with packages for sessions, login, databases and background jobs, and tests that call the app without a server.
