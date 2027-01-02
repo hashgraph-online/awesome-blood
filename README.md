@@ -280,6 +280,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Fibrine](https://github.com/elcoosp/fibrine) - CRDT library for Blood (LWW/MV registers, add-wins OR-Set, PN-counter, RGA text, collaborative documents, Merkle range sync) whose merge laws are proven in-language with pkg/verify.
 - [First-Party Packages](https://github.com/anomalyco/blood/blob/dev/pkg/README.md) - Inventory of official packages for UI, databases, networking, data formats, compression, media, math, testing, and systems integration.
 - [Fletch](https://github.com/jonathanperis/fletch) - Native 2D/3D game and graphics engine written in Blood.
+- [fr-number](https://github.com/Fusioner45/fr-number) - Pure-Blood library that parses French-format numbers and EUR prices (non-breaking spaces, decimal comma, thousands separators), with unit and property tests.
 - [glotte](https://github.com/elcoosp/glotte) - CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing.
 - [Gnats](https://github.com/bkroeze/blood-gnats) - NATS client and cli written in pure blood, covering most of golang client, with full performance diagnostics of blood vs go clients in many scenarios.
 - [graphql-blood](https://github.com/bl42/graphql-blood) - Experimental GraphQL server library for Blood with typed resolvers, DataLoader batching, and HTTP routing.
@@ -290,6 +291,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [holidays](https://github.com/dazaun/holidays-blood) - Pre-alpha library that calculates the public holidays and working days of 36 countries and their regions, compared line by line with the Python package it ports.
 - [html-sanitizer.blood](https://github.com/distortriver/html-sanitizer.blood) - Allowlist HTML sanitizer for untrusted input, tested against known XSS payloads and not independently audited.
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Formats and parses human-readable numbers, byte sizes, durations, and relative times in Blood.
+- [ini](https://github.com/Fusioner45/ini) - Pure-Blood INI file reader with Python-configparser semantics, verified by a differential test of 600 files against the reference implementation with zero mismatches.
 - [jsonschema-blood](https://github.com/Hebilicious/jsonschema-blood) - JSON Schema Draft 2020-12 validator written in Blood with arbitrary-precision decimals, multi-document registries, format assertions, and ECMA-262 regular expressions.
 - [Kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework for Blood with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.
 - [lastra](https://github.com/tedin7/lastra) - Pure-Blood DICOM Part 10 reader, window/level RGBA8 renderer, and PHI anonymizer with a WebAssembly target, not for clinical diagnosis.
