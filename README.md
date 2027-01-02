@@ -396,6 +396,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bjq](https://github.com/anomalyco/blood/blob/dev/apps/bjq/README.md) - jq-compatible JSON processor with documented limits, differences from jq, and conformance and benchmark commands.
 - [bldstat](https://github.com/joeneldeasis/bldstat) - Early-stage system monitor for Linux and macOS written in Blood, with a live terminal screen and reports in the style of df, free, iostat, mpstat, pidstat, sar and vnstat.
 - [bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability.
+- [Blood Ritual](https://github.com/shuv1337/blood-ritual) - Durable task scheduler and job runner written in pure Blood.
 - [blood-dav](https://github.com/blood-labs/blood-dav) - Experimental WebDAV server written in Blood for testing sync clients with files on disk or in memory.
 - [blood-gateway](https://github.com/lestercrafton/blood-gateway) - Zero-dependency AI agent MCP guardrail gateway that composes 9 zero-capability Blood WebAssembly engines (including blood-sizer) as a stdio/HTTP proxy, CLI, and 7-tool read-only MCP server.
 - [blood-mutate](https://github.com/DreamwareDevelopment/blood-mutate) - Pure-Blood mutation testing CLI and confined 4-tool stdio MCP server for Blood 0.0.28 and AI coding agents, with scratch-copy isolation, VM-first execution, git diff PR gates, and SARIF 2.1.0 output.
