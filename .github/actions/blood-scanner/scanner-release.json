@@ -1,24 +1,27 @@
 {
-  "version": "0.20.1",
-  "commit": "479e742c16b4064e4eb8587f9dd21118a6f65258",
+  "version": "0.21.0",
+  "commit": "5575f2635907a4acaabb3ab9286a337090965ddc",
   "files": {
     "Linux-X64": {
       "name": "blood-scanner-linux-x86_64",
-      "sha256": "b4b11824e1946066c329b97e5bbd4ce9ea505d5eb5e74b5ec97d168d8749cecc",
-      "onlineSha256": "251b80f4021657f190d47df0e887317d1094644816a16b07c277c7c681b58c9d",
-      "listSha256": "ba1031bce884f4eb53050f99c28ac4c9dd68f6a9e67caff88099f2ea6d136c5f"
+      "sha256": "bcb24a836a4e2edabb0afef7672a264efc7f4cb7b0d21c73a2310be007a3011d",
+      "onlineSha256": "cd7d81ca9b39a8859bf1fe3a38fbe8dc95ed780c47b77526e3bf24370dfc0510",
+      "listSha256": "5136f0173b6b1337fabde33e1489bb369dfe28d4bb5009b9ad22f9420a0730af",
+      "fixesSha256": "a44d4747b9969247bd27e350a263a8cdf7ee3267a63fd24cd8d329c8ba7d1e07"
     },
     "Linux-ARM64": {
       "name": "blood-scanner-linux-arm64",
-      "sha256": "74d1a015ab93e2b2dcd12dad67a065ad237f81e3c0aadcd07dcfe9b7d5b423ed",
-      "onlineSha256": "794387fa5c349567e279424c134f7b9e82ae3c9a77fc5399deb47334d3a2cab3",
-      "listSha256": "29f8752e2d06908604850c54232239349596c33eca314a6d8453803eb16a4be1"
+      "sha256": "b80ebf004de02e7f6e00f457f4e409396ec366cd3787c90262a9d27ec069fb7b",
+      "onlineSha256": "349f378d184f49b193789b79909e254224c7649e46d0b4785ea3483d0c79554d",
+      "listSha256": "2462dae08aab34b44a0d46f4b601c8a3ddd78dbc76dbd0e84e05cdd1ddd04503",
+      "fixesSha256": "40dccf6d6b820a638f8252954c4882d3f4bd26f7a4cc11bbc8c612c09ed3bdbb"
     },
     "macOS-ARM64": {
       "name": "blood-scanner-macos-arm64",
-      "sha256": "5441a8ce0cfd4211047cbf44b36638a870cbd8aec0d972ef0eb9e67c4d312add",
-      "onlineSha256": "6a41deb5c79ca7c504bb1a613f6fe90c8b54b1346e9d4fd1d93ce3831be56a0b",
-      "listSha256": "907e96ef7fa1c69a746a5126b54ec7e77997d3540ed15cf34803f6f5e5d8d884"
+      "sha256": "5284fd102215ff9c1e66a4f0e0c77c8f8da16a371bc2f9da23f4e1e617b21df3",
+      "onlineSha256": "449f5f971224fd9b7c738c688b4e0ebafc6126ca09c407b3218dc433f38789f7",
+      "listSha256": "3d4b0151046c18ace7d7efa0b57edcac2a7ec7b34d79dccdfc07c45b644de814",
+      "fixesSha256": "eb90666b75b11d73e3ac2d7d5c7fd6bb44d86fa7e8ffff3b75f18fcd10f9db9a"
     }
   }
 }

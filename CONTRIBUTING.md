@@ -160,7 +160,7 @@ Without the program you can still open a pull request that edits `README.md`. Th
 - Never check out fork code in a `pull_request_target` workflow. Take the pin of its tools from the default branch.
 - Never pass contributor-controlled text to a shell, JavaScript evaluation, or HTML rendering path.
 - Treat report artifacts as untrusted input even when they were generated earlier in the same workflow.
-- Do not add secrets to validation workflows. The automation is designed to use only the ordinary `GITHUB_TOKEN`.
+- Do not add secrets to workflows. Most use only the ordinary `GITHUB_TOKEN`. `update-index.yml` and `update-scanner.yml` open their pull requests as the release app, which trusts those two files on `main` and hands out a token that expires, so no key is stored.
 - Do not weaken these rules without documenting the trust boundary in the workflow file.
 
 ## When you finish
