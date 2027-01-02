@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 414,
+  "total": 425,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 197
+      "count": 208
     },
     {
       "id": "editors",
@@ -2934,6 +2934,48 @@
       }
     },
     {
+      "name": "setaccio-html",
+      "slug": "setaccio-html",
+      "url": "https://github.com/tedin7/setaccio-html",
+      "description": "Pure-Blood deterministic HTML-to-Markdown, main-content, table, and metadata extractor with `caps: []` and zero dependencies.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "setaccio-html"
+      }
+    },
+    {
+      "name": "sigillo",
+      "slug": "sigillo",
+      "url": "https://github.com/tedin7/sigillo",
+      "description": "Pre-alpha Linux Landlock LSM (ABI v1-v6) self-sandboxing bindings for Blood using a C shim and an injectable fake backend for tests.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "sigillo"
+      }
+    },
+    {
+      "name": "sillaba",
+      "slug": "sillaba",
+      "url": "https://github.com/tedin7/sillaba",
+      "description": "Pure-Blood SentencePiece Unigram tokenizer for XLM-RoBERTa, multilingual E5, and BGE-M3 models with `caps: []` and Blood's `proto` package.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "sillaba"
+      }
+    },
+    {
       "name": "simpulse",
       "slug": "simpulse",
       "url": "https://github.com/gernot-ohner/simpulse",
@@ -2962,6 +3004,34 @@
       }
     },
     {
+      "name": "soglia",
+      "slug": "soglia",
+      "url": "https://github.com/tedin7/soglia",
+      "description": "Pure-Blood zero-I/O speech segment gate, pre-roll PCM ring buffer, and fuzzy Italian and English wake-word matcher.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "soglia"
+      }
+    },
+    {
+      "name": "sonora",
+      "slug": "sonora",
+      "url": "https://github.com/tedin7/sonora",
+      "description": "Pure-Blood zero-I/O Gemini Live API wire codec, Hibernate/Resume state machine, and budget meter.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "sonora"
+      }
+    },
+    {
       "name": "Spatter",
       "slug": "spatter",
       "url": "https://github.com/rvcas/spatter",
@@ -2973,6 +3043,20 @@
       "github": {
         "owner": "rvcas",
         "repo": "spatter"
+      }
+    },
+    {
+      "name": "squillo",
+      "slug": "squillo",
+      "url": "https://github.com/tedin7/squillo",
+      "description": "Pre-alpha pure-Blood Web Push library implementing RFC 8291 (`aes128gcm`) and RFC 8292 (VAPID), built on Blood's unaudited cryptography and TLS.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "squillo"
       }
     },
     {
@@ -3001,6 +3085,20 @@
       "github": {
         "owner": "commondevelopernp",
         "repo": "blood-stdnum"
+      }
+    },
+    {
+      "name": "striscia",
+      "slug": "striscia",
+      "url": "https://github.com/tedin7/striscia",
+      "description": "Pure-Blood EAN-13, EAN-8, UPC-A, Code 128, and GS1-128 barcode encoder with SVG and bitmap output and a WebAssembly target.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "striscia"
       }
     },
     {
@@ -3116,6 +3214,20 @@
       }
     },
     {
+      "name": "torchio",
+      "slug": "torchio",
+      "url": "https://github.com/tedin7/torchio",
+      "description": "Pure-Blood PDF 1.7 writer, lossless MediaBox cropper, metadata stripper, and ToUnicode CMap decoder with a separate WebAssembly wrapper.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "torchio"
+      }
+    },
+    {
       "name": "trabecule",
       "slug": "trabecule",
       "url": "https://github.com/elcoosp/trabecule",
@@ -3127,6 +3239,20 @@
       "github": {
         "owner": "elcoosp",
         "repo": "trabecule"
+      }
+    },
+    {
+      "name": "tratto",
+      "slug": "tratto",
+      "url": "https://github.com/tedin7/tratto",
+      "description": "Pure-Blood raster-to-SVG and ASCII DXF contour vectorizer with median-cut quantization, RDP simplification, cubic Bezier smoothing, and a WebAssembly target.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "tratto"
       }
     },
     {
@@ -3155,6 +3281,20 @@
       "github": {
         "owner": "anomalyco",
         "repo": "blood"
+      }
+    },
+    {
+      "name": "valet",
+      "slug": "valet",
+      "url": "https://github.com/tedin7/valet",
+      "description": "Pure-Blood state machine library for Google Colab GPU allocation and orphan reconciliation with `caps: []`.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "valet"
       }
     },
     {
@@ -3225,6 +3365,20 @@
       "github": {
         "owner": "sijanstu",
         "repo": "vespera-engine"
+      }
+    },
+    {
+      "name": "vetro",
+      "slug": "vetro",
+      "url": "https://github.com/tedin7/vetro",
+      "description": "Pure-Blood server-rendered web design system with light/dark themes, escaped HTML helpers, and GuideSpec HTML and JSON-LD rendering.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "tedin7",
+        "repo": "vetro"
       }
     },
     {
