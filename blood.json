@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 425,
+  "total": 430,
   "categories": [
     {
       "id": "official",
@@ -18,12 +18,12 @@
     {
       "id": "toolchain",
       "title": "Compiler & Toolchain",
-      "count": 20
+      "count": 21
     },
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 208
+      "count": 210
     },
     {
       "id": "editors",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 101
+      "count": 102
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 51
+      "count": 52
     },
     {
       "id": "benchmarks",
@@ -369,6 +369,20 @@
       "github": {
         "owner": "z99wE",
         "repo": "BloodSugar"
+      }
+    },
+    {
+      "name": "bloodsurge",
+      "slug": "bloodsurge",
+      "url": "https://github.com/Ancorro/bloodsurge",
+      "description": "Self-hosted, agent-first tensor and numerical compute compiler written in Blood that lowers tensor graphs into CUDA/PTX GPU and zero-heap SIMD CPU kernels.",
+      "category": "toolchain",
+      "section": "Compiler & Toolchain",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "Ancorro",
+        "repo": "bloodsurge"
       }
     },
     {
@@ -848,6 +862,20 @@
       }
     },
     {
+      "name": "blood-clinical-neuro",
+      "slug": "blood-clinical-neuro",
+      "url": "https://github.com/mehdifanai/blood-clinical-neuro",
+      "description": "Pre-alpha libraries for synthetic neuroimaging, HL7v2 redaction, tremor PSD, calibration, PK/PD and sequence QC examples for educational, nonclinical use.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mehdifanai",
+        "repo": "blood-clinical-neuro"
+      }
+    },
+    {
       "name": "blood-codemode",
       "slug": "blood-codemode",
       "url": "https://github.com/magimetal/blood-codemode",
@@ -999,6 +1027,20 @@
       "github": {
         "owner": "mehdifanai",
         "repo": "blood-fhir"
+      }
+    },
+    {
+      "name": "blood-formal-specs",
+      "slug": "blood-formal-specs",
+      "url": "https://github.com/mehdifanai/blood-formal-specs",
+      "description": "Pre-alpha libraries for stratified Datalog, Petri nets, JMESPath, OpenFeature, CVSS v3.1/v4.0 scoring and defensive OSCAL compliance auditing.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "mehdifanai",
+        "repo": "blood-formal-specs"
       }
     },
     {
@@ -4446,6 +4488,20 @@
       }
     },
     {
+      "name": "Coldblood",
+      "slug": "coldblood",
+      "url": "https://github.com/0motionguy/coldblood",
+      "description": "Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "0motionguy",
+        "repo": "coldblood"
+      }
+    },
+    {
       "name": "Cyclops",
       "slug": "cyclops",
       "url": "https://github.com/jimnguyendev/cyclops",
@@ -4986,6 +5042,20 @@
       "section": "Examples & Demos",
       "origin": "community",
       "host": "bloodbyexample.com"
+    },
+    {
+      "name": "Blood Paint",
+      "slug": "blood-paint",
+      "url": "https://github.com/RebSheb/blood-paint",
+      "description": "Retro and modern pixel paint app written in pure Blood and compiled to a zero-import WebAssembly binary with layers, brush styles, shapes, filters, and dual UI skins.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "RebSheb",
+        "repo": "blood-paint"
+      }
     },
     {
       "name": "BLOOD Screeners",
