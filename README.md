@@ -281,6 +281,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [glotte](https://github.com/elcoosp/glotte) - CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing.
 - [Gnats](https://github.com/bkroeze/blood-gnats) - NATS client and cli written in pure blood, covering most of golang client, with full performance diagnostics of blood vs go clients in many scenarios.
 - [graphql-blood](https://github.com/bl42/graphql-blood) - Experimental GraphQL server library for Blood with typed resolvers, DataLoader batching, and HTTP routing.
+- [Hematite](https://github.com/desboisGIT/hematite) - Experimental array library for Blood with NumPy-style f32 and f64 tensors, broadcasting, statistics and linear algebra.
 - [HemaWire](https://github.com/whoisclebs/hemawire) - Decode JSON and TOON into the same Blood model, preserve 64-bit integer IDs and report errors by field path.
 - [Heme](https://github.com/carlosxfelipe/heme) - FastAPI-inspired HTTP API framework for Blood with compile-time OpenAPI 3.1 schemas and Scalar docs.
 - [hemocharts](https://github.com/fcaravaca/hemocharts) - Data visualization library for Blood with 35 chart types and a zero-dependency core.
