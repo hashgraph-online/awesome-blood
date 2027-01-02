@@ -538,6 +538,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [SpatterShot](https://github.com/ahmethacibalgil/spattershot) - Screenshot tool for macOS, Windows and Linux that finds sensitive text with on-device OCR and redacts it, written mostly in Blood with native platform bridges.
 - [Starter Examples](https://github.com/anomalyco/blood/tree/dev/skills/blood/examples) - Checked small programs covering output, CLI parsing, I/O, maps, sorting, typed failures, derives, structs, and generics.
 - [SutureGit](https://github.com/alibakhtiari/suturegit) - Native GPU Git desktop client written in Blood using git, ui, and ui.app, with line and hunk staging, side-by-side diffs, a 2D commit graph, interactive rebase, and a 3-way conflict resolver.
+- [Tidebar](https://github.com/TryWorld2026/tidebar) - Experimental Windows 11 taskbar and desktop shell written in Blood, ported from Smooth, with taskbar islands, Start search and pinned tiles, quick settings and clipboard panels.
 - [tinyflow](https://github.com/JeraldPascual/tinyflow) - Offline push-to-talk dictation app for Windows 11 written in Blood with TinyASR C FFI, a layered Win32 floating waveform HUD, live tray model switching, and custom vocabulary biasing.
 - [Vein](https://github.com/goamaan/Vein) - Native macOS file manager written in Blood with split panes, visual disk usage maps and undo history that survives a restart.
 - [Vein for Windows](https://github.com/TryWorld2026/vein) - Windows disk-space visualizer and cleanup tool written in Blood, ported from Leech.
