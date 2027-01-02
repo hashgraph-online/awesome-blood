@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 431,
+  "total": 433,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 210
+      "count": 211
     },
     {
       "id": "editors",
@@ -38,7 +38,7 @@
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 52
+      "count": 53
     },
     {
       "id": "benchmarks",
@@ -3116,6 +3116,20 @@
       }
     },
     {
+      "name": "stain",
+      "slug": "stain",
+      "url": "https://github.com/escherize/stain",
+      "description": "Pure-Blood zero-dependency, zero-I/O server-side syntax highlighter supporting 50+ languages with CSS-class HTML output.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "escherize",
+        "repo": "stain"
+      }
+    },
+    {
       "name": "Standard Library",
       "slug": "standard-library",
       "url": "https://github.com/anomalyco/blood/blob/dev/std/README.md",
@@ -5265,6 +5279,20 @@
       "github": {
         "owner": "ilyasakin",
         "repo": "bloodquake"
+      }
+    },
+    {
+      "name": "BloodQuake (WinQuake/GLQuake port)",
+      "slug": "bloodquake-winquake-glquake-port",
+      "url": "https://github.com/MikeCase/BloodQuake",
+      "description": "Single-player Quake 1 port written in Blood, with the engine transliterated from WinQuake and GLQuake, a QuakeC VM, server physics and a renderer that aims for GLQuake parity, reading your own Quake data.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "MikeCase",
+        "repo": "BloodQuake"
       }
     },
     {
