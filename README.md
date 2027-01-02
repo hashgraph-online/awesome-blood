@@ -360,6 +360,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [workers-blood](https://github.com/slovakian/workers-blood) - Cloudflare Workers SDK, WIT RPC code generator, and Wasm build CLI rewritten from workers-rs in Blood.
 
 ## Editor & IDE
+
 - [Blood Notebook](https://github.com/siraj-samsudeen/blood-notebook) - Pre-alpha Jupyter-style notebook written in Blood, with Blood, SQL and text cells kept in a plain Markdown file, a live kernel and a browser page.
 - [Editor Support](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - Official index of Blood syntax grammars and editor integrations for TextMate-compatible editors, Zed, Neovim, and Tree-sitter.
 - [ij-blood](https://github.com/jonnyzzz/ij-blood) - Blood language support for IntelliJ IDEA, Android Studio and other IntelliJ-based IDEs, with highlighting, completion, rename and compiler errors.
