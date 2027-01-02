@@ -472,7 +472,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [tfscan-blood](https://github.com/shramanb113/tfscan-blood) - Checkov-compatible scanner that runs 375 AWS Terraform checks, written in Blood.
 - [tourniquet](https://github.com/Andrea-Cavallo/tourniquet) - Local code index for JavaScript and TypeScript repositories that finds definitions, callers and the impact of a change, usable as a CLI or an MCP server for coding agents.
 - [Urubu](https://github.com/ebastos/urubu) - Finds dead code, duplication, and complex functions in Blood projects and compares changes against a Git revision.
-- [veinsearch](https://github.com/manav4u/veinsearch) - Pure-Blood local Context7 docs vault (`bsqlite`, 48 built-in aliases), one-shot cited deep research, keyless metasearch, structured extraction, and automatic `blood-browser` SPA escalation over CLI, SearXNG HTTP, and MCP.
+- [veinsearch](https://github.com/manav4u/veinsearch) - Blood CLI and MCP server for searching local documentation and collecting cited results from web searches.
 - [WikiD](https://github.com/t0dorakis/wikid) - Command-line tool for searching and linting repository Markdown decisions, experiments, and runbooks for coding agents.
 - [zoxblood](https://github.com/isturiz/zoxblood) - Port of zoxide, the cd command that learns which directories you use, written in Blood and sharing zoxide's database.
 
