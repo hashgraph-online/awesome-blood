@@ -498,6 +498,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Bloodify](https://github.com/caionunespn/bloodify) - Music app written in Blood with Blood Native, next to the same app in React Native and measurements of both on one Android phone.
 - [Bloodline (Git client)](https://github.com/islamumarov/Bloodline) - Early-stage desktop Git client for macOS on Apple Silicon written in Blood, with a commit graph, search, and unified and side-by-side diffs.
 - [Bloodmark](https://github.com/adetxt/bloodmark) - A native macOS notes app written in Blood that works on plain Markdown folders, with links, search, a graph, canvases, tables, maps and PDF export.
+- [BloodMC](https://github.com/LarperSirski/BloodMC) - A light Minecraft launcher written in Blood, with Fabric and Quilt support and a built-in Modrinth browser.
 - [BloodMesh](https://github.com/saahiyo/BloodMesh) - Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly.
 - [Bloodopolis](https://github.com/SuarezPM/bloodopolis) - Port of the Micropolis city simulation to Blood and WebAssembly that runs 1,000 cities at once in a browser tab.
 - [bloodquake](https://github.com/ilyasakin/bloodquake) - Quake 1 BSP29 and MDL software renderer and engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.
