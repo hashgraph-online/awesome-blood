@@ -370,6 +370,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Serum IDE](https://github.com/CoreyRo/Serum) - Native code editor written in Blood for Windows and Linux with a project explorer, syntax highlighting, and a three-way merge editor.
 - [Sinus](https://github.com/CoreyRo/Sinus) - Desktop workspace written in Blood for coordinating local coding agents, reviewing Git changes, and editing files on Windows and Linux.
 - [Tree-sitter Grammar Mirror](https://github.com/anomalyco/tree-sitter-blood) - Generated parser mirror used by editor integrations that need a directly compilable Tree-sitter grammar.
+- [tree-sitter-blood](https://github.com/Graphify-Labs/tree-sitter-blood) - Tree-sitter grammar for the Blood programming language, with Python bindings.
 
 - [Vein (code editor)](https://github.com/karamage/vein) - Native macOS AI code editor for the Blood programming language, written in Blood, with compiler-checked agent edits.
 - [vein.code](https://github.com/californiaAlmonds/vein-code) - Lightweight agentic IDE being built in Blood (v0.1 in development; native ui, approval-first agent).
