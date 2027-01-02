@@ -140,6 +140,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Bloodpack](https://github.com/ananjaemin/bloodpack) - Standalone React Native bundler written in pure Blood.
 - [Bloodproof](https://github.com/LfJohnVo/bloodproof) - Four agent skills for Blood that cover HTTP and SQL services, effects, verification and upgrades, with example packages that CI checks on a pinned release.
 - [BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified one-line installers.
+- [bloodsurge](https://github.com/Ancorro/bloodsurge) - Self-hosted, agent-first tensor and numerical compute compiler written in Blood that lowers tensor graphs into CUDA/PTX GPU and zero-heap SIMD CPU kernels.
 - [Compiler Source](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Self-hosting Blood compiler implementation with a pipeline map covering parsing, checking, ownership, code generation, linking, diagnostics, linting, and LSP.
 - [errpath](https://github.com/jagreehal/errpath-blood) - CLI that draws the error paths of Blood functions as statecharts, one chart per function, and traces an error through calls to where it starts.
 - [flakecraft](https://github.com/jnjolstad/flakecraft) - Nix flake and CLI that provide a pinned Blood compiler with Clang and wasm-ld through nix develop or nix run.
