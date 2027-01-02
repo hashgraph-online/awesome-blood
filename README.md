@@ -229,6 +229,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood_faker](https://github.com/Punit-Choudhary/blood_faker) - Synthetic test data library for Blood with seeded, repeatable generators for people, addresses, companies, internet names, text, and money that also work in property tests.
 - [blood_iconify](https://github.com/vinny/blood-iconify) - Pure Blood port of Iconify: IconifyJSON parsing, alias resolution, transforms, SVG rendering, and offline caching.
 - [Bloodbank](https://github.com/danielgtmn/bloodbank) - Experimental distributed document database written in Blood, modelled after Azure Cosmos DB, with Raft replication and an automatic index on every field.
+- [bloodbit](https://github.com/anything-that-has-blood/bloodbit) - Pre-1.0 2D and 3D game engine for Blood, designed for coding agents, with physics, animation, sound and multiplayer, for Linux, macOS, Windows and the browser.
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - A Discord library for Blood.
 - [Bloodline](https://github.com/anything-that-has-blood/bloodline) - Pre-alpha web framework for Blood where layers wrap request handlers, with packages for sessions, login, databases and background jobs, and tests that call the app without a server.
 - [bloodmq](https://github.com/t-tiger/bloodmq) - Job queue for Blood on Redis or Valkey that shares queues with BullMQ v6, with a dashboard and an in-memory store for tests.
