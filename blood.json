@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 431,
+  "total": 440,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 210
+      "count": 216
     },
     {
       "id": "editors",
@@ -33,12 +33,12 @@
     {
       "id": "cli-tools",
       "title": "Command-Line Tools",
-      "count": 102
+      "count": 104
     },
     {
       "id": "examples",
       "title": "Examples & Demos",
-      "count": 52
+      "count": 53
     },
     {
       "id": "benchmarks",
@@ -1660,6 +1660,34 @@
       }
     },
     {
+      "name": "BloodFrame",
+      "slug": "bloodframe",
+      "url": "https://github.com/dataprofessor/bloodframe",
+      "description": "Dataframe library for reading CSV files, joining tables and summarizing groups in Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "dataprofessor",
+        "repo": "bloodframe"
+      }
+    },
+    {
+      "name": "BloodLearn",
+      "slug": "bloodlearn",
+      "url": "https://github.com/dataprofessor/bloodlearn",
+      "description": "Machine learning library for training and evaluating regression and classification models in Blood.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "dataprofessor",
+        "repo": "bloodlearn"
+      }
+    },
+    {
       "name": "Bloodline",
       "slug": "bloodline",
       "url": "https://github.com/anything-that-has-blood/bloodline",
@@ -1699,6 +1727,20 @@
       "github": {
         "owner": "Mahdikalantari555",
         "repo": "Bloodory"
+      }
+    },
+    {
+      "name": "BloodPlot",
+      "slug": "bloodplot",
+      "url": "https://github.com/dataprofessor/bloodplot",
+      "description": "Charting library for Blood that exports SVG charts and interactive, self-contained HTML files.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "dataprofessor",
+        "repo": "bloodplot"
       }
     },
     {
@@ -2147,6 +2189,20 @@
       "github": {
         "owner": "AlifRetro19",
         "repo": "blood-evm"
+      }
+    },
+    {
+      "name": "FeatBit Blood Server SDK",
+      "slug": "featbit-blood-server-sdk",
+      "url": "https://github.com/featbit/blood-autopilot",
+      "description": "Server-side SDK for evaluating feature flags locally and rolling out changes to a percentage of tenants.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "featbit",
+        "repo": "blood-autopilot"
       }
     },
     {
@@ -2822,6 +2878,20 @@
       }
     },
     {
+      "name": "Plasmaflow",
+      "slug": "plasmaflow",
+      "url": "https://github.com/ctrlaltship/plasmaflow",
+      "description": "Blood SDK and runtime for durable workflows with typed steps, approval waits and replay from SQLite or PostgreSQL.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "ctrlaltship",
+        "repo": "plasmaflow"
+      }
+    },
+    {
       "name": "procnet",
       "slug": "procnet",
       "url": "https://github.com/ebastos/blood-procnet",
@@ -3113,6 +3183,20 @@
       "github": {
         "owner": "tedin7",
         "repo": "squillo"
+      }
+    },
+    {
+      "name": "stain",
+      "slug": "stain",
+      "url": "https://github.com/escherize/stain",
+      "description": "Pure-Blood zero-dependency, zero-I/O server-side syntax highlighter supporting 50+ languages with CSS-class HTML output.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "escherize",
+        "repo": "stain"
       }
     },
     {
@@ -4950,6 +5034,20 @@
       }
     },
     {
+      "name": "Unbleed",
+      "slug": "unbleed",
+      "url": "https://github.com/pranavappecharla/unbleed",
+      "description": "Runs a command or coding agent, lists the files it changed, and undoes those changes while keeping later edits, for Linux and Apple silicon Macs.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "pranavappecharla",
+        "repo": "unbleed"
+      }
+    },
+    {
       "name": "Urubu",
       "slug": "urubu",
       "url": "https://github.com/ebastos/urubu",
@@ -4961,6 +5059,20 @@
       "github": {
         "owner": "ebastos",
         "repo": "urubu"
+      }
+    },
+    {
+      "name": "veinsearch",
+      "slug": "veinsearch",
+      "url": "https://github.com/manav4u/veinsearch",
+      "description": "Blood CLI and MCP server for searching local documentation and collecting cited results from web searches.",
+      "category": "cli-tools",
+      "section": "Command-Line Tools",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "manav4u",
+        "repo": "veinsearch"
       }
     },
     {
@@ -5265,6 +5377,20 @@
       "github": {
         "owner": "ilyasakin",
         "repo": "bloodquake"
+      }
+    },
+    {
+      "name": "BloodQuake (WinQuake/GLQuake port)",
+      "slug": "bloodquake-winquake-glquake-port",
+      "url": "https://github.com/MikeCase/BloodQuake",
+      "description": "Single-player Quake 1 port written in Blood, with the engine transliterated from WinQuake and GLQuake, a QuakeC VM, server physics and a renderer that aims for GLQuake parity, reading your own Quake data.",
+      "category": "examples",
+      "section": "Examples & Demos",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "MikeCase",
+        "repo": "BloodQuake"
       }
     },
     {
