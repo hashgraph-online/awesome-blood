@@ -295,6 +295,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [monocle](https://github.com/tedin7/monocle) - Pure-Blood client library for Left to Solve, LTS Wiki, and the Medicine Rare-Diseases knowledge graph with `caps: []`.
 - [monolito](https://github.com/tedin7/monolito) - Pure-Blood MongoDB client and BSON 1.1 library with SCRAM authentication and no TLS, built on Blood's unaudited cryptography for private networks only.
 - [mqtt.blood](https://github.com/infinitytmbots/mqtt.blood) - MQTT 5 and 3.1.1 client library for Blood language.
+- [MuhammadSadiyev/heme](https://github.com/MuhammadSadiyev/heme) - Pre-alpha full-stack framework for Blood with 30 zero-FFI Wasm-ready packages, auth, admin exports, SSE live patches, SQL job queues, and a CLI.
 - [netexpress](https://github.com/tedin7/netexpress) - Pure-Blood streaming NeTEx public-transport timetable reader and GTFS writer library and CLI with `caps: []` and zero FFI.
 - [nldate](https://github.com/JellyPork/blood-nldate) - Experimental library that finds dates, times and ranges in English and Spanish text.
 - [Notation Durable](https://github.com/notationlabs/durable) - Durable workflow execution backed by bsqlite.
