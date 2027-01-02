@@ -295,6 +295,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [procnet](https://github.com/ebastos/blood-procnet) - Process and TCP socket introspection for macOS (libproc) and Linux (/proc), in the spirit of gopsutil.
 - [progress_bar](https://github.com/satyakwok/progress_bar) - Experimental library for progress bars and spinners in the terminal.
 - [redfacet](https://github.com/leomariga/redfacet) - 3D processing library for point clouds and triangle meshes, with registration, segmentation, surface reconstruction and an OpenGL viewer.
+- [rego.blood](https://github.com/moonrockz/rego.blood) - Native Blood library, CLI, and OPA Wasm ABI 1.3 compiler for evaluating a subset of OPA Rego v1 policies with no package dependencies or host capabilities.
 - [Rubrica](https://github.com/caionunespn/rubrica) - Early component catalog for Blood Native apps, with stories written in Blood that open in the browser and in Expo Go, and an accessibility test of each one.
 - [Rubro](https://github.com/caionunespn/rubro) - Early alpha UI components for Blood Native and blood-web apps, copied into the app as source files by a command.
 - [SANG](https://github.com/96Ems/SANG) - Game engine library for 2.5D and 3D games written in Blood, with deterministic fixed-timestep simulation, glTF loading and GPU rendering.
