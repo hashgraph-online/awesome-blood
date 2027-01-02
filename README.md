@@ -385,6 +385,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bloodtape](https://github.com/karamage/bloodtape) - Terminal recorder for macOS and Linux, written in Blood, that turns VHS-compatible `.tape` scripts into GIFs and checks in CI that the recorded screens still match the program's output.
 - [BloodTest](https://github.com/Lior-Altarescu/bloodtest) - Native Blood CLI for replaying AI responses, comparing prompts, and checking regressions in CI.
 - [BloodVessel](https://github.com/z99wE/BloodVessel) - Experimental container tool written in Blood that checks OCI image digests and sizes, stores blobs by content and assembles root filesystems without a daemon.
+- [bloodwall](https://github.com/yanstd888/bloodwall) - Experimental local coding-agent firewall for redacting secrets in tool output, guarding credential paths, and scanning MCP and skill configurations.
 - [Bloody](https://github.com/Fred-grais/bloody) - Interactive console for Blood projects that compiles and runs each typed line with the project's own code in reach.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Makes videos from code, with a preview, an editor in the browser, and MP4 export, written in Blood.
 - [BloodyMary](https://github.com/seed-blocks/BloodyMary) - Pre-release character animation and rigging engine for AI agents written in Blood that turns a JSON scene with characters, type and sound into a video and reports faults in the movement.
