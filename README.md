@@ -165,6 +165,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [BLADE](https://github.com/ryuzcorp/blade) - Experimental, unaudited Blood runtime for Durable Objects that runs JavaScript with Bless, intended only for trusted code on private systems.
 - [bladmin](https://github.com/adam-dziuk/bladmin) - Experimental library that generates admin panels with lists, search, filters and forms from Blood structs.
 - [Blood Engine](https://github.com/4cecoder/bloodengine) - Early-stage 3D game engine written in Blood for Apple silicon Macs, with rollback netcode, physics, cloth, crowds of animated people and a walkable seaside Rio town.
+- [Blood Meridian](https://github.com/joneslloyd/blood-meridian) - A drop-in Blood port of Meridian that tracks upstream releases; use your Claude Code subscription in OpenCode.
 - [Blood Native](https://github.com/erkamyaman/blood-native) - Early-alpha library for iOS and Android apps in Blood, drawn with native views through React Native's Fabric renderer and run with Expo.
 - [Blood Oath (auth library)](https://github.com/baronunread/blood-oath) - Pre-alpha authentication library for Blood with e-mail and password, passkeys, two-factor, GitHub sign-in, sessions, organizations and API keys on SQLite or PostgreSQL, built on Blood's unaudited cryptography and TLS.
 - [Blood TA](https://github.com/xsa-dev/blood-ta) - Technical analysis library written in Blood that computes selected indicators such as EMA, RSI, and ATR from streaming or historical market data.
