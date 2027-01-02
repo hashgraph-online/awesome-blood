@@ -440,6 +440,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 
 ## Examples & Demos
 
+- [Accord](https://github.com/sergiobuilds/accord) - Pre-alpha self-hosted planner, multi-agent project ledger, and team Markdown wiki with a Blood v0.0.30 PostgreSQL 16 and 9-tool Streamable HTTP MCP backend (using crypto.awslc FFI and reverse-proxy TLS) and a React 19 web UI.
 - [AI_ANT](https://github.com/gitchrisqueen/ai-ant) - Ant colony simulation first written in Java in 2009, rewritten in Blood and compiled to WebAssembly to run in the browser.
 - [BiopsyDB](https://github.com/alibakhtiari/biopsydb) - Native GPU SQLite and PostgreSQL desktop client written in Blood using ui, ui.app, and first-party sql packages, with keyset pagination, a 2D ER schema canvas, CSV/JSON/SQL export, and compiler-enforced Safe Mode.
 - [Bleedr](https://github.com/Dukko/bleedr) - Bleedr — Tinder-swipe RSS reader built in Blood Native for Miniflux, Karakeep, and an AI-agent reading taste MCP server.
