@@ -266,6 +266,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [ebook](https://github.com/rezhajulio/blood-ebook) - EPUB and CBZ parsing, search and CFI library for Blood.
 - [evm](https://github.com/AlifRetro19/blood-evm) - Read-only EVM JSON-RPC client for block number, native balance, and ERC-20 balanceOf over HTTP with exact U256 decimal output and no signing or keys.
 - [ferrocal-blood](https://github.com/AzrielTheHellrazor/ferrocal-blood) - Zero-dependency CALPHAD computational thermodynamics, Scheil solidification, ESPEI Bayesian calibration, and KWN precipitation/diffusion suite in pure Blood (0.0.26).
+- [ferry](https://github.com/amerhafian/bloodferry) - Two-pane terminal app for copying many files at once between local folders, SSH, SFTP, FTP, SMB and WebDAV.
 - [Fibrin](https://github.com/Desarius-Games/Fibrin) - Blood library for UDP transport in real-time multiplayer games, with per-message delivery modes, eight independent flows per peer and a C ABI.
 - [Fibrine](https://github.com/elcoosp/fibrine) - CRDT library for Blood (LWW/MV registers, add-wins OR-Set, PN-counter, RGA text, collaborative documents, Merkle range sync) whose merge laws are proven in-language with pkg/verify.
 - [First-Party Packages](https://github.com/anomalyco/blood/blob/dev/pkg/README.md) - Inventory of official packages for UI, databases, networking, data formats, compression, media, math, testing, and systems integration.
