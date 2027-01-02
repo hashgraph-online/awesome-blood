@@ -450,6 +450,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-showcase](https://github.com/faisalhacks/blood-showcase) - Interactive browser showcase mirroring `blood-robotics`, `blood-iot`, and `blood-infer` algorithms alongside reproducible benchmark charts.
 - [blood_pact](https://github.com/KerbonautKole/blood-pact) - Beginner exercises in bit conversion and simple ciphers for pre-alpha Blood, unsuitable for protecting sensitive data.
 - [BloodBar](https://github.com/byshamlu/BloodBar) - macOS menu bar monitor written in Blood for CPU, memory, disk, network and battery, with CPU use drawn as dripping blood.
+- [Bloodcast](https://github.com/alexeira/bloodcast) - Native screen recorder for macOS and Windows written in Blood that turns clicks into zooms that follow your pointer.
 - [blooddoom](https://github.com/ilyasakin/blooddoom) - DOOM .wad engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.
 - [Blooddraw](https://github.com/anything-that-has-blood/blooddraw) - Whiteboard for hand-drawn diagrams that people and AI agents edit together, with a server, command-line tool and WebAssembly drawing code written in Blood.
 - [Bloodify](https://github.com/caionunespn/bloodify) - Music app written in Blood with Blood Native, next to the same app in React Native and measurements of both on one Android phone.
