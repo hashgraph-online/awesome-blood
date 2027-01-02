@@ -443,6 +443,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bwho](https://github.com/gonzalogjuka/bwho) - Shows which program is using a file or folder on Windows and closes it after asking, with a ready-made executable and build steps.
 - [Cadaver](https://github.com/Archee-Studio/cadaver) - Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Claude Code sync and backup CLI written in Blood, with git sync, encrypted archives, profiles, and a TUI.
+- [clotwall](https://github.com/tedin7/clotwall) - Pre-alpha Blood daemon that the project describes as an intrusion prevention tool using Linux nftables.
 - [Coldblood](https://github.com/0motionguy/coldblood) - Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.
 - [Cyclops](https://github.com/jimnguyendev/cyclops) - Headless browser for AI agents that runs and verifies action plans, with layout and painting in Blood and JavaScript execution in V8.
 - [ferrorod](https://github.com/heywindy/ferrorod) - Spark Connect server that runs PySpark tests without a JVM, for macOS and Linux.
@@ -456,21 +457,28 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Hemostat](https://github.com/MO22BARY/hemostat) - Record and replay proxy for HTTP, PostgreSQL and Redis that reports differences between builds and reduces failing recordings to a minimal sequence of requests.
 - [hookvein](https://github.com/doable-team/hookvein) - Development-only webhook relay that stores requests in local SQLite for replay and uses unaudited TLS.
 - [Iceblood](https://github.com/nicosuave/iceblood) - Analytical SQL query engine for Apache Iceberg tables on object storage, written in Blood.
+- [ksearch](https://github.com/tedin7/ksearch) - Markdown full-text search engine and interactive knowledge-graph HTTP server written in Blood.
 - [liquid-blood](https://github.com/Abaans/liquid-blood) - Native liquid glass renderer for macOS and Linux, written in Blood, that bends and lights what is behind a shape, with a command line tool and an MCP server.
 - [llms-lint](https://github.com/xsa-dev/llms-lint) - Offline CLI written in Blood that checks documentation for stale paths, flags and symbols, detects repeated paragraphs and estimates token usage.
 - [Marrow](https://github.com/phren0logy/blood-marrow) - Keyboard-first Linux scratchpad for capturing text, resuming edits and saving drafts to a local inbox.
 - [Model Router for Blood](https://github.com/Vyeche/ModelRouter/tree/main/blood) - Experimental Blood MCP server that lets an AI app send text jobs to ModelRouter's queue for local models, without a way to send them to the cloud.
+- [mrouter](https://github.com/tedin7/mrouter) - Multi-port LoRA-switching HTTP/1.1 LLM router and non-blocking epoll TCP port forwarder written in Blood.
 - [Mumbles Ask](https://github.com/Vyeche/Mumbles/tree/main/agents/blood) - Experimental command-line tool and MCP server that lets AI agents ask a person one short question, answered by voice on Linux with Mumbles and a Ulanzi Vibe Key.
 - [ninelives-away](https://github.com/Vyeche/NineLives/blob/main/tools/away/README.md) - Read-only report of which kitty terminal tabs finished, failed, or waited for you while you were away, with build steps and tests.
 - [pagola](https://github.com/maulanashalihin/pagola-pdf) - Native Blood CLI that renders HTML templates filled with JSON data into print-ready PDFs through blood-browser, with 14 templates and design playbooks.
 - [pdfblood](https://github.com/ohernandezdev/pdfblood) - Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms.
+- [pharos](https://github.com/tedin7/pharos) - Pre-alpha Lighthouse-style web auditor written in Blood with CLI, WebAssembly, and MCP targets.
 - [Plasmin](https://github.com/ebastos/plasmin) - BitTorrent client with a CLI, background daemon, browser UI, Mainline DHT, and a qBittorrent-compatible Web API v2, written in Blood.
+- [polso](https://github.com/tedin7/polso) - Interactive Linux process viewer in the spirit of htop, written in Blood with the `terminal` package.
 - [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen.
 - [sift](https://github.com/JeraldPascual/sift) - Fuzzy finder for piped stdin and directory listings written in Blood, with ranked scoring, non-interactive filtering, and prebuilt Windows releases.
 - [sippiir](https://github.com/yedoma-labs/sippiir) - Pre-alpha disk usage tool that lists development caches and can move selected build artifacts to the trash.
+- [sonda](https://github.com/tedin7/sonda) - Multi-protocol healthcheck prober CLI and daemon written in pure Blood supporting HTTP, TCP, Redis, PostgreSQL, and MongoDB.
+- [stallwatch](https://github.com/tedin7/stallwatch) - Progress-aware Linux process supervisor, stall detector, and pre-kill forensic autopsy CLI written in Blood.
 - [switcher](https://github.com/theoryzhenkov/repo.switcher) - Keyboard-driven floating switcher for Zellij sessions, windows, projects, and apps on macOS, built on Ghostty and AeroSpace.
 - [Switchyard](https://github.com/aadct/switchyard) - Loopback TCP/HTTP chaos proxy written in Blood 0.0.25 with a live railway-interlocking web panel (pre-alpha, local-dev only, no TLS).
 - [tahlil](https://github.com/AhmetSIRIM/tahlil) - Checks the Blood version and the locked packages of a project against advisories published on GitHub, and shows what the packages may do.
+- [tardigrade](https://github.com/tedin7/tardigrade) - Blood monitor for slow database queries and web pages that the project describes as read-only.
 - [tasmota-cli](https://github.com/yedoma-labs/tasmota-cli) - Pre-alpha command-line tool for Tasmota devices that can change calibration settings and install firmware, with a dry-run option to preview changes.
 - [Terminal Launcher MCP](https://github.com/Vyeche/TerminalLauncher/tree/main/tools/tl-mcp) - Experimental Blood MCP server that lists saved terminal sessions and opens them by name, which runs their configured commands and returns the launcher's own messages, not terminal output.
 - [tfscan-blood](https://github.com/shramanb113/tfscan-blood) - Checkov-compatible scanner that runs 375 AWS Terraform checks, written in Blood.
@@ -506,6 +514,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [BloodTray](https://github.com/PranshuBasak/BloodTray) - Windows tray utility written in Blood with tools for images, video, audio, text, screen capture and files.
 - [BloodTV](https://github.com/isbkch/bloodtv) - IPTV player for macOS and Android TV powered by a shared Blood core, with M3U and Xtream Codes playlists and a TV guide.
 - [BloodyNotch](https://github.com/kpostaagasi/bloodynotch) - macOS notch app written in Blood with an Objective-C bridge for music, calendar, files and volume that also puts windows away and brings them back at a chosen time.
+- [chiaro](https://github.com/tedin7/chiaro) - Offline voice note transcriber and translator Android app written in Blood using the `phonema` Whisper inference package.
 - [Cuelight](https://github.com/Chinteyley/Cuelight) - Film studio for macOS written in Blood with an Objective-C and Metal host, where each film is a Blood program that the cue command draws, lights and scores.
 - [Drip](https://github.com/kriai/drip) - Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself.
 - [EasyRacer Examples](https://github.com/anomalyco/blood/tree/dev/examples/easyracer) - Fifteen structured-concurrency scenarios implemented with Blood tasks, cancellation, and HTTP.
@@ -521,10 +530,12 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Keshi](https://github.com/cloudyonthemic/keshi) - Push-to-talk dictation app for macOS written in Blood with a small Swift layer, using Apple's on-device speech recognition and language model.
 - [KindleDrop](https://github.com/shekarsiri/kindledrop) - macOS app written in Blood with a C and Objective-C layer that browses, sends, converts, sorts and cleans up books on a Kindle Scribe connected by USB.
 - [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - Native Apple Silicon LLM inference engine in Blood and Apple Metal for running up to 16 local agents on one shared prompt.
+- [midollo](https://github.com/tedin7/midollo) - Freestanding Blood kernel subsystems targeting Linux AArch64 `vmlinux` with a compile-time verification SDK.
 - [Muoi](https://github.com/louishuyng/muoi) - Open-source keyboard launcher for macOS written in Blood, a small Raycast alternative for apps, files, clipboard, notes and extensions.
 - [OmniaUI Blood Starter Kit](https://github.com/Birdycom/omniaui-blood-starter-kit) - Experimental starter kit for server-rendered web apps in Blood, with HTML templates, UI components, inline SVG icons and a contact form.
 - [onegig](https://github.com/eladser/onegig) - Browser viewer for JSON files of 1 GB and more, with a size map, tables and full-file search, whose file reader is written in Blood and compiled to WebAssembly.
 - [OpenShelf](https://github.com/Marusame00/OpenShelf) - Self-hosted media server rewritten entirely in Blood, serving files byte-for-byte over HTTP with Range seeking, per-folder sort memory, a web UI and DLNA discovery.
+- [ottagono](https://github.com/tedin7/ottagono) - Pure-Blood GitHub client for Android with ETag caching, unified diffs, Actions CI views, and deep links.
 - [SpatterShot](https://github.com/ahmethacibalgil/spattershot) - Screenshot tool for macOS, Windows and Linux that finds sensitive text with on-device OCR and redacts it, written mostly in Blood with native platform bridges.
 - [Starter Examples](https://github.com/anomalyco/blood/tree/dev/skills/blood/examples) - Checked small programs covering output, CLI parsing, I/O, maps, sorting, typed failures, derives, structs, and generics.
 - [SutureGit](https://github.com/alibakhtiari/suturegit) - Native GPU Git desktop client written in Blood using git, ui, and ui.app, with line and hunk staging, side-by-side diffs, a 2D commit graph, interactive rebase, and a 3-way conflict resolver.
