@@ -179,6 +179,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-bag](https://github.com/jramirez-codes/blood-bag) - Embeds a folder of files in a Blood program as generated source, with compression, HTTP serving and a CI check that the code is current (pre-alpha, built with Blood `0.0.28`).
 - [blood-bank](https://github.com/JustAGuy3103/blood-bank) - Reads CAMT, MT940 and MT942 bank statements into one model and writes CSV.
 - [blood-biosignals](https://github.com/mehdifanai/blood-biosignals) - Pre-alpha libraries for processing synthetic and public biosignals for research, outside clinical use.
+- [blood-brazil-forms-pix](https://github.com/brosmaninho/blood-brazil-forms-pix) - Prototype packages for step-by-step terminal forms on the official `tui` and for building and reading Pix payment codes, used for instant payments in Brazil.
 - [blood-clinical-neuro](https://github.com/mehdifanai/blood-clinical-neuro) - Pre-alpha libraries for synthetic neuroimaging, HL7v2 redaction, tremor PSD, calibration, PK/PD and sequence QC examples for educational, nonclinical use.
 - [blood-codemode](https://github.com/magimetal/blood-codemode) - Runs JavaScript in a child process with the PsychoScript engine and answers its calls to named Blood functions in the parent, with time, heap and message limits.
 - [blood-codex](https://github.com/magimetal/blood-codex) - Experimental library for Apple silicon Macs that signs in with a ChatGPT subscription, lists models and streams Codex replies, with an unaudited OpenSSL integration.
