@@ -136,6 +136,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-esp](https://github.com/nskier/blood-esp) - Bare-metal ESP32-C6 (RV32IMAC) toolchain, peripheral access crate, HAL, Wi-Fi/TCP stack, and hardware benchmarks for stock Blood without ESP-IDF or FreeRTOS.
 - [blood-preflight](https://github.com/lestercrafton/blood-preflight) - Cross-version Blood (`0.0.21` to `0.0.25`) compatibility checker, normalized JSON diagnostic adapter, `package.blood` capability auditor, and cross-language parse-error fix-hint engine (pre-alpha, tested on Blood `0.0.21`).
 - [blood-transfuse](https://github.com/jramirez-codes/blood-transfuse) - Upgrades your Blood project when a new compiler version ships, and tests it before and after.
+- [blood-web](https://github.com/vibesdotdev/blood-web) - Blood's own compiler as WebAssembly in an npm package that checks Blood code and runs its tests in a web page, without a server.
 - [BloodKit — JavaScript & Wasm Release Toolkit](https://github.com/z99wE/BloodKit) - Packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, Vite integration, and CI release validation.
 - [Bloodpack](https://github.com/ananjaemin/bloodpack) - Standalone React Native bundler written in pure Blood.
 - [Bloodproof](https://github.com/LfJohnVo/bloodproof) - Four agent skills for Blood that cover HTTP and SQL services, effects, verification and upgrades, with example packages that CI checks on a pinned release.
@@ -367,6 +368,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Editor Support](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - Official index of Blood syntax grammars and editor integrations for TextMate-compatible editors, Zed, Neovim, and Tree-sitter.
 - [ij-blood](https://github.com/jonnyzzz/ij-blood) - Blood language support for IntelliJ IDEA, Android Studio and other IntelliJ-based IDEs, with highlighting, completion, rename and compiler errors.
 - [Lancet](https://github.com/blazee5/lancet) - Code editor for macOS on Apple Silicon written in Blood, with a piece-table buffer for very large files, multiple cursors, and support for VS Code themes and keybindings (first version).
+- [monaco-blood](https://github.com/aewing/monaco-blood) - npm package that adds Blood syntax highlighting, comment toggling, bracket matching and indentation to the Monaco editor.
 - [Serum IDE](https://github.com/CoreyRo/Serum) - Native code editor written in Blood for Windows and Linux with a project explorer, syntax highlighting, and a three-way merge editor.
 - [Sinus](https://github.com/CoreyRo/Sinus) - Desktop workspace written in Blood for coordinating local coding agents, reviewing Git changes, and editing files on Windows and Linux.
 - [Tree-sitter Grammar Mirror](https://github.com/anomalyco/tree-sitter-blood) - Generated parser mirror used by editor integrations that need a directly compilable Tree-sitter grammar.
@@ -496,6 +498,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blooddoom](https://github.com/ilyasakin/blooddoom) - DOOM .wad engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.
 - [Blooddraw](https://github.com/anything-that-has-blood/blooddraw) - Whiteboard for hand-drawn diagrams that people and AI agents edit together, with a server, command-line tool and WebAssembly drawing code written in Blood.
 - [Bloodify](https://github.com/caionunespn/bloodify) - Music app written in Blood with Blood Native, next to the same app in React Native and measurements of both on one Android phone.
+- [Bloodletter](https://github.com/aewing/bloodletter) - Free course for learning Blood on a website or in a Linux app, with short lessons and exercises that Blood's own compiler checks (early version).
 - [Bloodline (Git client)](https://github.com/islamumarov/Bloodline) - Early-stage desktop Git client for macOS on Apple Silicon written in Blood, with a commit graph, search, and unified and side-by-side diffs.
 - [Bloodmark](https://github.com/adetxt/bloodmark) - A native macOS notes app written in Blood that works on plain Markdown folders, with links, search, a graph, canvases, tables, maps and PDF export.
 - [BloodMesh](https://github.com/saahiyo/BloodMesh) - Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly.
