@@ -413,6 +413,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-route](https://github.com/lestercrafton/blood-route) - Offline Blood CLI that checks whether an agent can reuse a reviewed intent label or needs more evidence, a model or human review.
 - [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static security scanner and trust-scoring CLI for Blood projects, written in Blood itself.
 - [blood-search](https://github.com/lkukec22/blood-search) - A fast web search tool for developers and AI agents written in Blood, usable as a CLI, an MCP server or a SearXNG-compatible HTTP server, with no API keys.
+- [blood-sight](https://github.com/zazmaq/blood-sight) - Pre-alpha Blood 0.0.30 adaptive 3-gear vision and face-recognition NVR sidecar with CPU-first ONNX Runtime C API inference, zero-reencode 7-day rolling MP4 clips, pure-C baseline JPEG encoding, and a loopback dark-mode web UI.
 - [blood-sizer](https://github.com/lestercrafton/blood-sizer) - Deterministic GPU throughput, VRAM, and batch completion-cost workload sizer in Blood with native CLI and zero-capability WebAssembly targets.
 - [blood-spider](https://github.com/mstuart/blood-spider) - Extract typed data, catch selector drift and resume web crawls with a Blood library and CLI.
 - [blood-traces](https://github.com/AgnostAI/blood-traces) - OpenTelemetry trace server and CLI written in Blood that stores agent spans in a single SQLite file and answers questions about them through SQL, a web UI, or an MCP server.
