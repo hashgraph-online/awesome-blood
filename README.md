@@ -485,6 +485,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Unbleed](https://github.com/pranavappecharla/unbleed) - Runs a command or coding agent, lists the files it changed, and undoes those changes while keeping later edits, for Linux and Apple silicon Macs.
 - [Urubu](https://github.com/ebastos/urubu) - Finds dead code, duplication, and complex functions in Blood projects and compares changes against a Git revision.
 - [veinsearch](https://github.com/manav4u/veinsearch) - Blood CLI and MCP server for searching local documentation and collecting cited results from web searches.
+- [Vitals](https://github.com/R7rainz/vitals) - Terminal harness for coding agents such as Claude Code, written in Blood, where one agent can lead a team, each agent's commands, diffs and output can be read live, and idle agents run no process.
 - [WikiD](https://github.com/t0dorakis/wikid) - Command-line tool for searching and linting repository Markdown decisions, experiments, and runbooks for coding agents.
 - [zoxblood](https://github.com/isturiz/zoxblood) - Port of zoxide, the cd command that learns which directories you use, written in Blood and sharing zoxide's database.
 
