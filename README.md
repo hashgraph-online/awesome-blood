@@ -305,6 +305,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [parity](https://github.com/tedin7/parity) - Pure-Blood component-by-component UI visual and design-token parity audit library.
 - [partial_json](https://github.com/satyakwok/partial_json) - Experimental library that reads JSON while it is still arriving, one chunk at a time.
 - [passaporto](https://github.com/tedin7/passaporto) - Pre-alpha pure-Blood Google OAuth 2.0 Authorization Code and PKCE (S256) library with signed session cookies and JSON parsing, built on unaudited cryptography.
+- [paura](https://github.com/nigrosimone/paura) - Experimental HTTP/1.1 server framework for Linux, with routes, middleware, compression and TLS.
 - [payforge](https://github.com/jnjolstad/payforge) - Stripe client for Blood that creates Checkout Sessions and Payment Links, manages products and prices, and verifies webhook signatures.
 - [pellicola](https://github.com/tedin7/pellicola) - Pure-Blood EXIF, IPTC, and XMP metadata reader and lossless stripper for JPEG, PNG, and WebP with a WebAssembly target.
 - [pgcblock](https://github.com/tedin7/pgcblock) - Pure-Blood columnar micro-block codec (BCBLK2) for PostgreSQL `STORAGE EXTERNAL` slicing and 128-bit additive BLAKE3 multiset hashing.
