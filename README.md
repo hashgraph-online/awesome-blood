@@ -496,6 +496,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [BloodMesh](https://github.com/saahiyo/BloodMesh) - Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly.
 - [Bloodopolis](https://github.com/SuarezPM/bloodopolis) - Port of the Micropolis city simulation to Blood and WebAssembly that runs 1,000 cities at once in a browser tab.
 - [bloodquake](https://github.com/ilyasakin/bloodquake) - Quake 1 BSP29 and MDL software renderer and engine written in pure Blood targeting native ANSI terminals and zero-import WebAssembly.
+- [BloodQuake (WinQuake/GLQuake port)](https://github.com/MikeCase/BloodQuake) - Single-player Quake 1 port written in Blood, with the engine transliterated from WinQuake and GLQuake, a QuakeC VM, server physics and a renderer that aims for GLQuake parity, reading your own Quake data.
 - [bloodrhymes](https://github.com/missionctrlbiz/bloodrhymes) - Lyric studio demonstrating Blood phonetic analysis in WebAssembly and a native Windows library, with optional external language models.
 - [Bloodstream Tower Defense](https://github.com/rickthegreatest/bloodstream) - Tower defense game for macOS set inside a human body, with its renderer, lettering and synthesised sound written in Blood.
 - [BloodTray](https://github.com/PranshuBasak/BloodTray) - Windows tray utility written in Blood with tools for images, video, audio, text, screen capture and files.
