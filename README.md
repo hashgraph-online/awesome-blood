@@ -424,6 +424,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bloodmotion](https://github.com/bikinmotion/bloodmotion) - Renders HyperFrames-style HTML, CSS, SVG, canvas and GSAP pages to MP4, WebM, MOV or GIF without a browser, using its own HTML and CSS engine written in Blood.
 - [bloodpdf](https://github.com/ilyasakin/bloodpdf) - Pure-Blood HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages.
 - [Bloodpipe](https://github.com/haemodynamics/bloodpipe) - Pre-release offline CLI written in Blood that reads Apache Spark event logs and reports where a run spent its time, with findings tied to Spark's recorded counters.
+- [bloodpressure](https://github.com/naturalmoods/bloodpressure) - Terminal monitor for Linux that shows memory pressure and which idle AI coding agents to close.
 - [bloodr](https://github.com/oneforall001/bloodr) - Terminal multiplexer written in Blood with detachable sessions, tabs, splits, mouse selection, themes and a socket API.
 - [bloodreq](https://github.com/sn41lz/bloodreq) - Native HTTP/REST/GraphQL client, .http and Postman v2.1 collection runner, concurrent load tester, and embedded local Web UI written in Blood.
 - [bloodscent](https://github.com/sergeakeen/bloodscent) - Offline full-text search for PDF, Office, email and text files with its own index, as a command line for Linux and Windows, a Windows app, and an MCP server, built from source.
